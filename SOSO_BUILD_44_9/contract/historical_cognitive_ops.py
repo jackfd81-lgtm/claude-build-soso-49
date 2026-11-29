@@ -911,7 +911,11 @@ def L01_interpret_goal(
         if missing_fields:
             binding_status = "PARTIALLY_BOUND" if (target_subject or target_predicate) else "AMBIGUOUS"
     elif goal_type == "general_evaluation":
-        if re.search(r"\b(evaluate|verify|reconcile|assess|inspect|check|test|fail|e0\d|handoff|case)\b", gl) or len(g.split()) <= 4:
+        # R003 (D3): explicit candidate hypotheses define what is evaluated,
+        # so a descriptive goal is bound to discriminating them (the same
+        # signal already used above to avoid marking such goals AMBIGUOUS).
+        if (re.search(r"\b(evaluate|verify|reconcile|assess|inspect|check|test|fail|e0\d|handoff|case)\b", gl)
+                or len(g.split()) <= 4 or has_hypotheses):
             binding_status = "FULLY_BOUND"
         else:
             binding_status = "UNSUPPORTED"

@@ -574,7 +574,11 @@ def sufficiency(rows, contradictions, blocked, goal_contract=None, rejected=None
                 _canonical_event(row.get("canonical_event") or row.get("event")),
             )
             grouped[gkey].append(row)
-        if len(grouped) > 1 and goal_type in ("general_evaluation", "evidence_assessment"):
+        # R003 (D4/neg6): a case with candidate hypotheses asks which
+        # candidate holds; a compound per-entity answer does not answer it,
+        # so it falls through to "multiple candidate conclusions" (44.1.0).
+        has_hypotheses = isinstance(goal_contract, dict) and bool(goal_contract.get("has_hypotheses"))
+        if len(grouped) > 1 and goal_type in ("general_evaluation", "evidence_assessment") and not has_hypotheses:
             entity_results = []
             all_clean = True
             for (subj, pred, scp, ev), grows in sorted(grouped.items(), key=lambda x: str(x[0])):

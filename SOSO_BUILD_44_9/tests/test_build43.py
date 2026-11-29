@@ -104,7 +104,12 @@ class LowerOnlyTests(unittest.TestCase):
                 tiers = {i["tier"] for i in case["invocations"]}
                 self.assertEqual(tiers, {"LOWER"})
                 slots = [i["slot_id"] for i in case["invocations"]]
-                self.assertEqual(slots, ["L03", "L04", "L16", "L22", "L17", "L18", "L31"])
+                # R003: Build 44.9 adds same-tier L01 (goal binding) before the
+                # Lower route and L42 (closing state) after it. The cross-tier
+                # U42 review is a governance checkpoint, not an invocation
+                # (tests/test_r003_corrective.py). Exact order still asserted.
+                self.assertEqual(slots, ["L01", "L03", "L04", "L16", "L22", "L17", "L18", "L31", "L42"])
+                self.assertEqual([c["slot_id"] for c in case["governance_checkpoints"]], ["U42"])
 
     def test_lower_only_unresolved_is_an_explicit_outcome(self):
         with tempfile.TemporaryDirectory() as tmp:

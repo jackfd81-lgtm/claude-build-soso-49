@@ -156,6 +156,19 @@ def _tier(slot_id: str) -> str:
     return "LOWER" if slot_id.startswith("L") else "HIGHER"
 
 
+_INDEPENDENT_MODE_TIER = {"lower_only": "LOWER", "higher_only": "HIGHER"}
+
+
+def _is_cross_tier_checkpoint(case: dict[str, Any], slot_id: str) -> bool:
+    """R003 (D2): True when an L01/SAB governance function would cross tiers
+    in an independent mode (lower_only never invokes Higher; higher_only
+    never invokes Lower). Such a call still executes, still gates the
+    outcome and is still journalled as an event; it is listed under
+    ``governance_checkpoints`` instead of as a tier invocation."""
+    own = _INDEPENDENT_MODE_TIER.get(str(case.get("mode") or ""))
+    return own is not None and _tier(slot_id) != own
+
+
 def _auth(case_id: str) -> dict[str, Any]:
     # AUTH:0, as in the 42.1 brief: claims and provenance remain AUTH:0.
     return {"authority": 0, "task_id": f"build43:{case_id}"}
@@ -743,12 +756,22 @@ class Investigation:
             output_ref=output_ref, disposition=disposition,
             branch_reason=branch_reason,
         )
-        case["invocations"].append({
+        record = {
             "slot_id": slot_id, "tier": _tier(slot_id), "status": status,
             "code": code, "handler": handler,
             "input_ref": input_ref, "output_ref": output_ref,
             "case_revision": case["revision"], "role": role,
-        })
+        }
+        if _is_cross_tier_checkpoint(case, slot_id):
+            # R003 (D2): same execution, same gating; recorded as a direct
+            # checkpoint call (the U36/U38/U39/U40/U41 pattern), not as an
+            # invocation of the other tier.
+            case.setdefault("governance_checkpoints", []).append({
+                **record, "execution_mode": "direct_checkpoint_call",
+                "reason": f"cross_tier_in_{case.get('mode')}",
+            })
+        else:
+            case["invocations"].append(record)
         if status == "OK":
             case["outputs"].append({
                 "slot_id": slot_id, "output_ref": output_ref,
@@ -2104,8 +2127,10 @@ class Investigation:
             case["resume_point"] = "sab_u42_closing_gate:u42-failed"
             return False
         u42 = u42_out["result"]
-        case.setdefault("sab_reviews", {})["L42"] = {**l42, "execution_mode": "native_slot_invocation"}
-        case["sab_reviews"]["U42"] = {**u42, "execution_mode": "native_slot_invocation"}
+        case.setdefault("sab_reviews", {})["L42"] = {**l42, "execution_mode": (
+            "direct_checkpoint_call" if _is_cross_tier_checkpoint(case, "L42") else "native_slot_invocation")}
+        case["sab_reviews"]["U42"] = {**u42, "execution_mode": (
+            "direct_checkpoint_call" if _is_cross_tier_checkpoint(case, "U42") else "native_slot_invocation")}
         if not u42.get("qualified_for_completion", False):
             if u42.get("lifecycle") == "HOLD":
                 case["status"] = "HOLD"
@@ -2786,6 +2811,13 @@ class Investigation:
 
     def _mode_higher_only(self, case: dict[str, Any], hypotheses: dict[str, Any],
                           observed: dict[str, Any]) -> dict[str, Any]:
+        # R003 (D1): record what Higher was given, as the joined modes do, so
+        # the L42 closing gate evaluates the inputs this route actually used.
+        # Empty arguments do not erase inputs supplied to start_case().
+        if hypotheses:
+            case["inputs"]["hypotheses"] = hypotheses
+        if observed:
+            case["inputs"]["observed"] = observed
         relevant = case["inputs"].get("accepted_rows", [])
         # Memory cooperation (stage 2): prior records apply to the
         # relevant rows here, as they do to observations in the Lower
@@ -2956,10 +2988,20 @@ def _merge_coherence_invocations(case: dict[str, Any]) -> dict[str, Any]:
 
 
 def _rebuild_invocations(case: dict[str, Any]) -> list[dict[str, Any]]:
-    """Rebuild the invocation log from the persisted transition events."""
+    """Rebuild the invocation log from the persisted transition events.
+
+    R003 (D2): events recorded as cross-tier governance checkpoints (matched
+    by output_ref against the persisted ``governance_checkpoints``) stay in
+    the journal but are not rebuilt as tier invocations."""
+    checkpoint_refs = {
+        (c.get("slot_id"), c.get("output_ref"))
+        for c in case.get("governance_checkpoints") or [] if isinstance(c, dict)
+    }
     rebuilt = []
     for ev in case.get("events", []):
         slot_id = ev["slot_id"]
+        if (slot_id, ev.get("output_ref")) in checkpoint_refs:
+            continue
         disposition = ev["disposition"]
         status = "OK" if disposition in ("OK", "CONFLICT_PRESERVED") else disposition
         try:
