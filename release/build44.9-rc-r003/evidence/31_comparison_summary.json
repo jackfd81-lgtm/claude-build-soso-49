@@ -1,0 +1,50 @@
+{
+ "host": "aarch64 Raspberry Pi 5 dev host, Python 3.13.5",
+ "runner": "unittest discovery over tests/ (per-test outcomes)",
+ "counts": {
+  "b44_1_0": {
+   "error": 39,
+   "fail": 2,
+   "pass": 246
+  },
+  "rc_r002": {
+   "error": 56,
+   "fail": 8,
+   "pass": 582
+  },
+  "rc_r003": {
+   "error": 56,
+   "fail": 1,
+   "pass": 603
+  }
+ },
+ "ran": {
+  "b44_1_0": 286,
+  "rc_r002": 645,
+  "rc_r003": 659
+ },
+ "r002_to_r003_transitions": {
+  "absent->absent": 21,
+  "absent->pass": 14,
+  "error->error": 56,
+  "fail->fail": 1,
+  "fail->pass": 7,
+  "pass->pass": 582
+ },
+ "regressions_r002_to_r003": [],
+ "fixed_r002_to_r003": [
+  "test_build43.HigherOnlyTests.test_higher_only_never_invokes_lower",
+  "test_build43.HigherOnlyTests.test_higher_only_unresolved_records_the_missing_discriminator",
+  "test_build43.IndependentFollowUpTests.test_higher_only_follow_up_stays_terminal",
+  "test_build43.IndependentFollowUpTests.test_join_against_independent_case_fails_mode_mismatch",
+  "test_build43.JoinedLowerFirstTests.test_crossing_consumed_and_higher_changes_with_lower",
+  "test_build43.LowerOnlyTests.test_lower_only_never_invokes_higher",
+  "test_stage_a_negative_controls.StageACorrectiveTests.test_neg6_same_event_different_subjects_no_conflict"
+ ],
+ "regressions_vs_b44_1_0_in_r003": [],
+ "r003_nonpass_by_class": {
+  "CLI/HTTP serve path absent (realcog_cli has no serve)": 6,
+  "SUPERSEDED R001 API (supplier: historical only)": 16,
+  "IMPORT: module/test dependency not shipped in release": 35
+ }
+}

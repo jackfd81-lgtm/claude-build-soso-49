@@ -1,0 +1,1 @@
+Usage: ./install_pi5_b449_rc_r003.sh <RELEASE_ZIP> <EXPECTED_ZIP_SHA256> [INSTALL_BASE]

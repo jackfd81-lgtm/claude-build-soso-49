@@ -1,0 +1,4 @@
+Python check OK: 3.13.5
+CHANGES_RC_R003.md: FAILED
+sha256sum: WARNING: 1 computed checksum did NOT match
+ERROR: SHA256SUMS.txt verification failed.

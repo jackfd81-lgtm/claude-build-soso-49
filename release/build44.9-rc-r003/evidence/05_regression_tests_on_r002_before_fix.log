@@ -1,0 +1,225 @@
+# test_r003_corrective on commit 034f25f (R002 code + new tests, before fix)
+test_control_gate_still_blocks_higher_only_without_observed (test_r003_corrective.D1HigherOnlyInputs.test_control_gate_still_blocks_higher_only_without_observed) ... ok
+test_control_start_case_inputs_not_erased_by_empty_call (test_r003_corrective.D1HigherOnlyInputs.test_control_start_case_inputs_not_erased_by_empty_call) ... ok
+test_higher_only_records_inputs_and_completes_supported (test_r003_corrective.D1HigherOnlyInputs.test_higher_only_records_inputs_and_completes_supported) ... ERROR
+test_control_joined_modes_still_record_native_invocations (test_r003_corrective.D2IndependentModeTierIsolation.test_control_joined_modes_still_record_native_invocations) ... ok
+test_control_u42_rejection_still_blocks_lower_only_completion (test_r003_corrective.D2IndependentModeTierIsolation.test_control_u42_rejection_still_blocks_lower_only_completion) ... FAIL
+test_higher_only_has_no_lower_invocation (test_r003_corrective.D2IndependentModeTierIsolation.test_higher_only_has_no_lower_invocation) ... FAIL
+test_isolation_survives_restart_rebuild (test_r003_corrective.D2IndependentModeTierIsolation.test_isolation_survives_restart_rebuild) ... FAIL
+test_lower_only_has_no_higher_invocation_and_u42_still_qualifies (test_r003_corrective.D2IndependentModeTierIsolation.test_lower_only_has_no_higher_invocation_and_u42_still_qualifies) ... FAIL
+test_control_same_goal_without_hypotheses_stays_unsupported (test_r003_corrective.D3GoalBindingWithHypotheses.test_control_same_goal_without_hypotheses_stays_unsupported) ... ok
+test_descriptive_goal_is_bound_when_hypotheses_define_the_question (test_r003_corrective.D3GoalBindingWithHypotheses.test_descriptive_goal_is_bound_when_hypotheses_define_the_question) ... FAIL
+test_joined_lower_first_coherent_supported_and_conflict_preserved (test_r003_corrective.D3GoalBindingWithHypotheses.test_joined_lower_first_coherent_supported_and_conflict_preserved) ... FAIL
+test_control_open_evaluation_keeps_multi_entity_result (test_r003_corrective.D4Neg6NoCompoundAnswerForHypothesisCase.test_control_open_evaluation_keeps_multi_entity_result) ... ok
+test_hypothesis_case_does_not_get_compound_multi_entity_answer (test_r003_corrective.D4Neg6NoCompoundAnswerForHypothesisCase.test_hypothesis_case_does_not_get_compound_multi_entity_answer) ... FAIL
+test_neg6_end_to_end_abstains_without_conflict (test_r003_corrective.D4Neg6NoCompoundAnswerForHypothesisCase.test_neg6_end_to_end_abstains_without_conflict) ... FAIL
+test_capacity_rejection_leaves_case_revision_unchanged (test_build43.CasePathTests.test_capacity_rejection_leaves_case_revision_unchanged) ... ok
+test_case_state_survives_restart_with_mode_and_hold (test_build43.CasePathTests.test_case_state_survives_restart_with_mode_and_hold) ... ok
+test_denied_agent_records_denied (test_build43.CasePathTests.test_denied_agent_records_denied) ... ok
+test_higher_only_never_invokes_lower (test_build43.HigherOnlyTests.test_higher_only_never_invokes_lower) ... FAIL
+test_higher_only_unresolved_records_the_missing_discriminator (test_build43.HigherOnlyTests.test_higher_only_unresolved_records_the_missing_discriminator) ... FAIL
+test_higher_only_follow_up_stays_terminal (test_build43.IndependentFollowUpTests.test_higher_only_follow_up_stays_terminal) ... FAIL
+test_higher_only_follow_up_stays_terminal_after_restart (test_build43.IndependentFollowUpTests.test_higher_only_follow_up_stays_terminal_after_restart) ... ok
+test_join_against_independent_case_fails_mode_mismatch (test_build43.IndependentFollowUpTests.test_join_against_independent_case_fails_mode_mismatch) ... FAIL
+test_lower_only_follow_up_stays_terminal (test_build43.IndependentFollowUpTests.test_lower_only_follow_up_stays_terminal) ... ok
+test_lower_only_follow_up_stays_terminal_after_restart (test_build43.IndependentFollowUpTests.test_lower_only_follow_up_stays_terminal_after_restart) ... ok
+test_duplicate_and_inconclusive (test_build43.JoinedHigherFirstTests.test_duplicate_and_inconclusive) ... ok
+test_expired_after_max_resumptions (test_build43.JoinedHigherFirstTests.test_expired_after_max_resumptions) ... ok
+test_no_progress_closes_unresolved (test_build43.JoinedHigherFirstTests.test_no_progress_closes_unresolved) ... ok
+test_proof_with_restart_restores_mode_hold_and_revision (test_build43.JoinedHigherFirstTests.test_proof_with_restart_restores_mode_hold_and_revision) ... ok
+test_proof_without_restart (test_build43.JoinedHigherFirstTests.test_proof_without_restart) ... ok
+test_stale_revision_rejected (test_build43.JoinedHigherFirstTests.test_stale_revision_rejected) ... ok
+test_crossing_consumed_and_higher_changes_with_lower (test_build43.JoinedLowerFirstTests.test_crossing_consumed_and_higher_changes_with_lower) ... FAIL
+test_unavailable_counterpart_is_unresolved_not_a_crossing (test_build43.JoinedLowerFirstTests.test_unavailable_counterpart_is_unresolved_not_a_crossing) ... ok
+test_lower_only_never_invokes_higher (test_build43.LowerOnlyTests.test_lower_only_never_invokes_higher) ... FAIL
+test_lower_only_unresolved_is_an_explicit_outcome (test_build43.LowerOnlyTests.test_lower_only_unresolved_is_an_explicit_outcome) ... ok
+test_baseline_precision_105_and_controller_tests_still_pass (test_build43.ModeTests.test_baseline_precision_105_and_controller_tests_still_pass) ... ok
+test_modes_are_four_and_default_is_joined_lower_first (test_build43.ModeTests.test_modes_are_four_and_default_is_joined_lower_first) ... ok
+test_no_new_numeric_assignments (test_build43.ModeTests.test_no_new_numeric_assignments) ... ok
+test_multi_input_join_waits_for_both_outputs (test_build43.MultiSlotReviewTests.test_multi_input_join_waits_for_both_outputs) ... ok
+test_multi_slot_review_preserves_conflicting_results (test_build43.MultiSlotReviewTests.test_multi_slot_review_preserves_conflicting_results) ... ok
+test_specialist_multi_slot_review_uses_l34_u33 (test_build43.MultiSlotReviewTests.test_specialist_multi_slot_review_uses_l34_u33) ... ok
+test_loaded_from_patched_stage_a_tree (test_stage_a_negative_controls.StageACorrectiveTests.test_loaded_from_patched_stage_a_tree) ... ok
+test_neg10_missing_downstream_decision_ref_blocked (test_stage_a_negative_controls.StageACorrectiveTests.test_neg10_missing_downstream_decision_ref_blocked) ... ok
+test_neg1_l22_fails_closed (test_stage_a_negative_controls.StageACorrectiveTests.test_neg1_l22_fails_closed) ... ok
+test_neg2_l22_malformed_output_fails_closed (test_stage_a_negative_controls.StageACorrectiveTests.test_neg2_l22_malformed_output_fails_closed) ... ok
+test_neg3_l17_fails_closed (test_stage_a_negative_controls.StageACorrectiveTests.test_neg3_l17_fails_closed) ... ok
+test_neg4_l18_fails_closed (test_stage_a_negative_controls.StageACorrectiveTests.test_neg4_l18_fails_closed) ... ok
+test_neg5_and_f03_undated_preserves_event_none_and_undated_digests_across_restart (test_stage_a_negative_controls.StageACorrectiveTests.test_neg5_and_f03_undated_preserves_event_none_and_undated_digests_across_restart) ... ok
+test_neg6_same_event_different_subjects_no_conflict (test_stage_a_negative_controls.StageACorrectiveTests.test_neg6_same_event_different_subjects_no_conflict) ... FAIL
+test_neg7_and_neg8_stale_revision_and_rejected_replay (test_stage_a_negative_controls.StageACorrectiveTests.test_neg7_and_neg8_stale_revision_and_rejected_replay) ... ok
+
+======================================================================
+ERROR: test_higher_only_records_inputs_and_completes_supported (test_r003_corrective.D1HigherOnlyInputs.test_higher_only_records_inputs_and_completes_supported)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/rel/r002exp/SOSO_BUILD_44_9/tests/test_r003_corrective.py", line 91, in test_higher_only_records_inputs_and_completes_supported
+    self.assertEqual(case["inputs"]["hypotheses"], HYP)
+                     ~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+KeyError: 'hypotheses'
+
+======================================================================
+FAIL: test_control_u42_rejection_still_blocks_lower_only_completion (test_r003_corrective.D2IndependentModeTierIsolation.test_control_u42_rejection_still_blocks_lower_only_completion)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/rel/r002exp/SOSO_BUILD_44_9/tests/test_r003_corrective.py", line 182, in test_control_u42_rejection_still_blocks_lower_only_completion
+    self.assertEqual(_tiers(case), {"LOWER"})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+'HIGHER'
+
+======================================================================
+FAIL: test_higher_only_has_no_lower_invocation (test_r003_corrective.D2IndependentModeTierIsolation.test_higher_only_has_no_lower_invocation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/rel/r002exp/SOSO_BUILD_44_9/tests/test_r003_corrective.py", line 141, in test_higher_only_has_no_lower_invocation
+    self.assertEqual(_tiers(case), {"HIGHER"})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+'LOWER'
+
+======================================================================
+FAIL: test_isolation_survives_restart_rebuild (test_r003_corrective.D2IndependentModeTierIsolation.test_isolation_survives_restart_rebuild)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/rel/r002exp/SOSO_BUILD_44_9/tests/test_r003_corrective.py", line 160, in test_isolation_survives_restart_rebuild
+    self.assertEqual(_tiers(reopened), {"LOWER"})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+'HIGHER'
+
+======================================================================
+FAIL: test_lower_only_has_no_higher_invocation_and_u42_still_qualifies (test_r003_corrective.D2IndependentModeTierIsolation.test_lower_only_has_no_higher_invocation_and_u42_still_qualifies)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/rel/r002exp/SOSO_BUILD_44_9/tests/test_r003_corrective.py", line 125, in test_lower_only_has_no_higher_invocation_and_u42_still_qualifies
+    self.assertEqual(_tiers(case), {"LOWER"})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+'HIGHER'
+
+======================================================================
+FAIL: test_descriptive_goal_is_bound_when_hypotheses_define_the_question (test_r003_corrective.D3GoalBindingWithHypotheses.test_descriptive_goal_is_bound_when_hypotheses_define_the_question)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/rel/r002exp/SOSO_BUILD_44_9/tests/test_r003_corrective.py", line 205, in test_descriptive_goal_is_bound_when_hypotheses_define_the_question
+    self.assertTrue(gc["goal_bound"])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_joined_lower_first_coherent_supported_and_conflict_preserved (test_r003_corrective.D3GoalBindingWithHypotheses.test_joined_lower_first_coherent_supported_and_conflict_preserved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/rel/r002exp/SOSO_BUILD_44_9/tests/test_r003_corrective.py", line 224, in test_joined_lower_first_coherent_supported_and_conflict_preserved
+    self.assertEqual(out["d3a"]["decision"]["status"], "SUPPORTED")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'ABSTAIN' != 'SUPPORTED'
+- ABSTAIN
++ SUPPORTED
+
+
+======================================================================
+FAIL: test_hypothesis_case_does_not_get_compound_multi_entity_answer (test_r003_corrective.D4Neg6NoCompoundAnswerForHypothesisCase.test_hypothesis_case_does_not_get_compound_multi_entity_answer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/rel/r002exp/SOSO_BUILD_44_9/tests/test_r003_corrective.py", line 244, in test_hypothesis_case_does_not_get_compound_multi_entity_answer
+    self.assertNotEqual(out.get("result_type"), "multi_entity_evaluation")
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'multi_entity_evaluation' == 'multi_entity_evaluation'
+
+======================================================================
+FAIL: test_neg6_end_to_end_abstains_without_conflict (test_r003_corrective.D4Neg6NoCompoundAnswerForHypothesisCase.test_neg6_end_to_end_abstains_without_conflict)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/rel/r002exp/SOSO_BUILD_44_9/tests/test_r003_corrective.py", line 268, in test_neg6_end_to_end_abstains_without_conflict
+    self.assertEqual(d["status"], "ABSTAIN")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'SUPPORTED' != 'ABSTAIN'
+- SUPPORTED
++ ABSTAIN
+
+
+======================================================================
+FAIL: test_higher_only_never_invokes_lower (test_build43.HigherOnlyTests.test_higher_only_never_invokes_lower)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/rel/r002exp/SOSO_BUILD_44_9/tests/test_build43.py", line 135, in test_higher_only_never_invokes_lower
+    self.assertEqual(case["status"], "COMPLETED")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'UNRESOLVED' != 'COMPLETED'
+- UNRESOLVED
++ COMPLETED
+
+
+======================================================================
+FAIL: test_higher_only_unresolved_records_the_missing_discriminator (test_build43.HigherOnlyTests.test_higher_only_unresolved_records_the_missing_discriminator)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/rel/r002exp/SOSO_BUILD_44_9/tests/test_build43.py", line 152, in test_higher_only_unresolved_records_the_missing_discriminator
+    self.assertEqual({i["tier"] for i in case["invocations"]}, {"HIGHER"})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+'LOWER'
+
+======================================================================
+FAIL: test_higher_only_follow_up_stays_terminal (test_build43.IndependentFollowUpTests.test_higher_only_follow_up_stays_terminal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/rel/r002exp/SOSO_BUILD_44_9/tests/test_build43.py", line 413, in test_higher_only_follow_up_stays_terminal
+    self._terminal(inv, case, {"HIGHER"})
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "$SCRATCH/rel/r002exp/SOSO_BUILD_44_9/tests/test_build43.py", line 387, in _terminal
+    self.assertEqual({i["tier"] for i in case["invocations"]}, tiers)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+'LOWER'
+
+======================================================================
+FAIL: test_join_against_independent_case_fails_mode_mismatch (test_build43.IndependentFollowUpTests.test_join_against_independent_case_fails_mode_mismatch)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/rel/r002exp/SOSO_BUILD_44_9/tests/test_build43.py", line 522, in test_join_against_independent_case_fails_mode_mismatch
+    self.assertEqual({i["tier"] for i in case["invocations"]}, {"LOWER"})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+'HIGHER'
+
+======================================================================
+FAIL: test_crossing_consumed_and_higher_changes_with_lower (test_build43.JoinedLowerFirstTests.test_crossing_consumed_and_higher_changes_with_lower)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/rel/r002exp/SOSO_BUILD_44_9/tests/test_build43.py", line 182, in test_crossing_consumed_and_higher_changes_with_lower
+    self.assertEqual(coherent["decision"]["status"], "SUPPORTED")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'ABSTAIN' != 'SUPPORTED'
+- ABSTAIN
++ SUPPORTED
+
+
+======================================================================
+FAIL: test_lower_only_never_invokes_higher (test_build43.LowerOnlyTests.test_lower_only_never_invokes_higher)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/rel/r002exp/SOSO_BUILD_44_9/tests/test_build43.py", line 105, in test_lower_only_never_invokes_higher
+    self.assertEqual(tiers, {"LOWER"})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+'HIGHER'
+
+======================================================================
+FAIL: test_neg6_same_event_different_subjects_no_conflict (test_stage_a_negative_controls.StageACorrectiveTests.test_neg6_same_event_different_subjects_no_conflict)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/rel/r002exp/SOSO_BUILD_44_9/tests/test_stage_a_negative_controls.py", line 132, in test_neg6_same_event_different_subjects_no_conflict
+    self.assertEqual(r["case"]["decision"]["status"], "ABSTAIN")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'SUPPORTED' != 'ABSTAIN'
+- SUPPORTED
++ ABSTAIN
+
+
+----------------------------------------------------------------------
+Ran 49 tests in 1.460s
+
+FAILED (failures=15, errors=1)

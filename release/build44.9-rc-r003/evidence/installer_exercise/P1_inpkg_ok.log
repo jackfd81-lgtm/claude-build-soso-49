@@ -1,0 +1,6 @@
+Python check OK: 3.13.5
+Processing $SCRATCH/rel/instx2/base_p/PH6-B449-RC-R003/soso_build44_9-44.9.2rc3-py3-none-any.whl
+Installing collected packages: soso-build44-9
+Successfully installed soso-build44-9-44.9.2rc3
+PI5_RC_R003_ACCEPTANCE_OK: PH6-B449-RC-R003 44.9.2rc3 $SCRATCH/rel/instx2/base_p/PH6-B449-RC-R003/venv/lib/python3.13/site-packages/build040_runtime/dual_coin_fabric.py
+Safe offline installation and disposable acceptance check succeeded for PH6-B449-RC-R003 at $SCRATCH/rel/instx2/base_p/PH6-B449-RC-R003.
