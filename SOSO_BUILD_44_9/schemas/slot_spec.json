@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "slot-spec/1.0",
+  "type": "object",
+  "required": [
+    "function_id",
+    "name",
+    "region",
+    "state",
+    "required_grant"
+  ],
+  "properties": {
+    "function_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "region": {
+      "type": "string"
+    },
+    "state": {
+      "type": "string"
+    },
+    "required_grant": {
+      "type": "string"
+    }
+  }
+}

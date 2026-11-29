@@ -1,0 +1,32 @@
+# Reproducibility evidence, host aarch64 Python 3.13.5, setuptools 80.9.0 (sha256 3d209672d008f035ec80af944dfa381396b57754a83983d30d0bab717e7407e4)
+## A. Frozen R002 wheel rebuilt from frozen R002 src tar (record-mode 0o664, epoch 1795824000)
+47b3c5e39433e5fc0524d4357db6f6a79eacbaa632197cc52997ba125870ca49  soso_build44_9-44.9.2rc2-py3-none-any.whl
+frozen R002 wheel: 47b3c5e39433e5fc0524d4357db6f6a79eacbaa632197cc52997ba125870ca49  $SCRATCH/b449_r002/zip/soso_build44_9-44.9.2rc2-py3-none-any.whl
+## B. Plain R002 rebuild differences (from R002 verification 41/43_repro_diff*.txt): entry order; deploy/pi5_arm64/install_and_accept_pi5.sh 0644 vs 0755; RECORD 0664
+entries 204 sorted_order: True
+dist-info tail: False ['soso_build44_9-44.9.2rc2.dist-info/METADATA', 'soso_build44_9-44.9.2rc2.dist-info/RECORD', 'soso_build44_9-44.9.2rc2.dist-info/WHEEL', 'soso_build44_9-44.9.2rc2.dist-info/entry_points.txt', 'soso_build44_9-44.9.2rc2.dist-info/top_level.txt']
+date_time set: [((2026, 11, 28, 0, 0, 0), 204)]
+compress: Counter({8: 204}) create_system: Counter({3: 204})
+modes: Counter({'0o100644': 202, '0o100755': 1, '0o100664': 1})
+  exec: deploy/pi5_arm64/install_and_accept_pi5.sh 0o100755
+first 8: ['build040_runtime/__init__.py', 'build040_runtime/action_journal.py', 'build040_runtime/b3_family_adapters.py', 'build040_runtime/b3_scheduler.py', 'build040_runtime/brains_49_runtime.py', 'build040_runtime/bridge_and_memory_hub.py', 'build040_runtime/closet.py', 'build040_runtime/cognitive_config.py']
+## C. R003 wheel built twice from git export of 74c8212300d1cbaa73f6f2715a28f51c714e4c26, and once from the R003 src tar
+69a3cbadefe9e604adcb164382e518483df30987c356fa00e438a897eeaf5f79  $SCRATCH/rel/w1/soso_build44_9-44.9.2rc3-py3-none-any.whl
+69a3cbadefe9e604adcb164382e518483df30987c356fa00e438a897eeaf5f79  $SCRATCH/rel/w2/soso_build44_9-44.9.2rc3-py3-none-any.whl
+69a3cbadefe9e604adcb164382e518483df30987c356fa00e438a897eeaf5f79  $SCRATCH/rel/w3/soso_build44_9-44.9.2rc3-py3-none-any.whl
+## D. R003 src tar built twice
+33577b3062a752948b29bcd293dac58f47a805199e564bef80006216c50ec07d  $SCRATCH/rel/t1/soso_build44_9-44.9.2rc3-src.tar.gz
+33577b3062a752948b29bcd293dac58f47a805199e564bef80006216c50ec07d  $SCRATCH/rel/t2/soso_build44_9-44.9.2rc3-src.tar.gz
+## E. R003 bundle + standalone installer built twice (source commit 74c8212300d1cbaa73f6f2715a28f51c714e4c26)
+9a6875ab4e01af6cbdea11c59748967fa558a05f8bc3dffc1018319fe590cdb1  $SCRATCH/rel/b3/Install_Pi5_B449_Rc_R003.sh
+d1c199c4d4649abfce9632a0dbb7377c7d2f00d69f5f1b9b3b0023498bed0e6b  $SCRATCH/rel/b3/SOSO_BUILD_44_9_RC_R003.zip
+9a6875ab4e01af6cbdea11c59748967fa558a05f8bc3dffc1018319fe590cdb1  $SCRATCH/rel/b4/Install_Pi5_B449_Rc_R003.sh
+d1c199c4d4649abfce9632a0dbb7377c7d2f00d69f5f1b9b3b0023498bed0e6b  $SCRATCH/rel/b4/SOSO_BUILD_44_9_RC_R003.zip
+## F. R003 wheel structure
+entries 204 sorted_order: True
+dist-info tail: False ['soso_build44_9-44.9.2rc3.dist-info/METADATA', 'soso_build44_9-44.9.2rc3.dist-info/RECORD', 'soso_build44_9-44.9.2rc3.dist-info/WHEEL', 'soso_build44_9-44.9.2rc3.dist-info/entry_points.txt', 'soso_build44_9-44.9.2rc3.dist-info/top_level.txt']
+date_time set: [((2026, 11, 29, 0, 0, 0), 204)]
+compress: Counter({8: 204}) create_system: Counter({3: 204})
+modes: Counter({'0o100644': 203, '0o100755': 1})
+  exec: deploy/pi5_arm64/install_and_accept_pi5.sh 0o100755
+first 8: ['build040_runtime/__init__.py', 'build040_runtime/action_journal.py', 'build040_runtime/b3_family_adapters.py', 'build040_runtime/b3_scheduler.py', 'build040_runtime/brains_49_runtime.py', 'build040_runtime/bridge_and_memory_hub.py', 'build040_runtime/closet.py', 'build040_runtime/cognitive_config.py']

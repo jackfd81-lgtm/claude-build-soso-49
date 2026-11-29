@@ -1,0 +1,7 @@
+{
+  "authority_invariant": 0,
+  "deny_by_default_verified": true,
+  "prompt_injection_policy_immunity_verified": true,
+  "non_zero_authority_profile_rejected": true,
+  "unauthorized_memory_grant_rejected_at_u32": true
+}

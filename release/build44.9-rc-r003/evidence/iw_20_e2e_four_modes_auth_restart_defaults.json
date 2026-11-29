@@ -1,0 +1,200 @@
+{
+ "release": {
+  "PRODUCTION_REVISION": "PH6-B449-RC-R003",
+  "WHEEL_VERSION": "44.9.2rc3",
+  "MANIFEST_IDENTITY": "PH6-B449-RC-R003-MANIFEST-V1",
+  "AUTHORITY": 0
+ },
+ "checks": [
+  {
+   "check": "mode lower_only",
+   "result": "PASS",
+   "status": "COMPLETED",
+   "decision": "CONFLICT",
+   "answer": null,
+   "tiers": [
+    "LOWER"
+   ],
+   "invocations": [
+    "L01",
+    "L03",
+    "L04",
+    "L16",
+    "L22",
+    "L17",
+    "L18",
+    "L31",
+    "L42"
+   ],
+   "governance_checkpoints": [
+    "U42"
+   ]
+  },
+  {
+   "check": "mode higher_only",
+   "result": "PASS",
+   "status": "COMPLETED",
+   "decision": "SUPPORTED",
+   "answer": "H2",
+   "tiers": [
+    "HIGHER"
+   ],
+   "invocations": [
+    "U13",
+    "U11",
+    "U12",
+    "U16",
+    "U42"
+   ],
+   "governance_checkpoints": [
+    "L01",
+    "L42"
+   ]
+  },
+  {
+   "check": "mode joined_lower_first jlf-a",
+   "result": "PASS",
+   "joins": [
+    "CONSUMED"
+   ],
+   "status": "COMPLETED",
+   "decision": "SUPPORTED",
+   "answer": "awake",
+   "tiers": [
+    "HIGHER",
+    "LOWER"
+   ],
+   "invocations": [
+    "L01",
+    "L03",
+    "L04",
+    "L16",
+    "L22",
+    "L17",
+    "L18",
+    "L31",
+    "U13",
+    "U11",
+    "U12",
+    "U16",
+    "L42",
+    "U42"
+   ],
+   "governance_checkpoints": []
+  },
+  {
+   "check": "mode joined_lower_first jlf-b",
+   "result": "PASS",
+   "joins": [
+    "CONSUMED"
+   ],
+   "status": "COMPLETED",
+   "decision": "CONFLICT",
+   "answer": null,
+   "tiers": [
+    "HIGHER",
+    "LOWER"
+   ],
+   "invocations": [
+    "L01",
+    "L03",
+    "L04",
+    "L16",
+    "L22",
+    "L17",
+    "L18",
+    "L31",
+    "U13",
+    "U11",
+    "U12",
+    "U16",
+    "L42",
+    "U42"
+   ],
+   "governance_checkpoints": []
+  },
+  {
+   "check": "restart persistence lower_only",
+   "result": "PASS",
+   "status": "COMPLETED",
+   "decision": "CONFLICT",
+   "answer": null,
+   "tiers": [
+    "LOWER"
+   ],
+   "invocations": [
+    "L01",
+    "L03",
+    "L04",
+    "L16",
+    "L22",
+    "L17",
+    "L18",
+    "L31",
+    "L42"
+   ],
+   "governance_checkpoints": [
+    "U42"
+   ]
+  },
+  {
+   "check": "mode joined_higher_first HOLD->RELEASED",
+   "result": "PASS",
+   "held": "HOLD",
+   "outcome": "RELEASED",
+   "status": "COMPLETED",
+   "decision": "CONFLICT",
+   "answer": null,
+   "tiers": [
+    "HIGHER",
+    "LOWER"
+   ],
+   "invocations": [
+    "L01",
+    "U13",
+    "U11",
+    "U12",
+    "L03",
+    "L04",
+    "L16",
+    "L22",
+    "L17",
+    "L18",
+    "L31",
+    "U13",
+    "U11",
+    "U12",
+    "U16",
+    "L42",
+    "U42"
+   ],
+   "governance_checkpoints": []
+  },
+  {
+   "check": "authorization: invalid principal denied",
+   "result": "PASS",
+   "error": "AuthorizationError"
+  },
+  {
+   "check": "authorization: ungranted agent cannot complete a case",
+   "result": "PASS",
+   "detail": "AuthorizationError"
+  },
+  {
+   "check": "COIN default disabled (unconfigured)",
+   "result": "PASS"
+  },
+  {
+   "check": "b3_scheduler.recommend default enabled=False",
+   "result": "PASS"
+  },
+  {
+   "check": "configure_coin_fabric requires explicit coin_enabled",
+   "result": "PASS"
+  }
+ ],
+ "summary": {
+  "pass": 11,
+  "total": 11
+ }
+}

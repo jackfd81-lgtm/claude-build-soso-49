@@ -1,0 +1,83 @@
+{
+  "_metadata": {
+    "ai_identity": "Gemini",
+    "provider": "Google",
+    "model": "MODEL VERSION UNVERIFIED",
+    "assigned_role": "Primary Implementation Engineer",
+    "project": "PH6 / SoSo / Lower49 / Higher49",
+    "build": "Gemini's Build 44.9 \u2014 Corrective Release R002",
+    "date": "2026-11-28",
+    "authority": 0,
+    "artifact_classification": "INDEPENDENT_REPLACEMENT_ANSWER_KEY",
+    "fixture_ref": "R01D_REPLACEMENT_QUALIFICATION_FIXTURE_R002.json",
+    "r01d_025_explanation": "In joined_higher_first mode, when Higher identifies a missing discriminator feature (e.g. 'state' between candidate_a and candidate_b), _mode_joined_higher_first issues a requirement and invokes join_higher_to_lower, transitioning case['status'] to 'HOLD' while leaving case['decision'] as None until Lower returns evidence. The historical replay summary recorded decision.status (null) instead of reporting case_status='HOLD' alongside decision_status=null."
+  },
+  "expected": {
+    "R01D-REP-001": {
+      "case_status": "COMPLETED",
+      "decision_status": "SUPPORTED",
+      "answer": "open"
+    },
+    "R01D-REP-002": {
+      "case_status": "COMPLETED",
+      "decision_status": "SUPPORTED",
+      "answer": 23.625
+    },
+    "R01D-REP-004": {
+      "decision_status": "ABSTAIN",
+      "answer": null,
+      "case_status": "COMPLETED"
+    },
+    "R01D-REP-006": {
+      "case_status": "COMPLETED",
+      "decision_status": "SUPPORTED",
+      "answer": {
+        "chamber_onyx.temperature": 42,
+        "chamber_onyx.pressure": 19,
+        "valve_onyx.state": "closed"
+      },
+      "expected_subgoal_ids": [
+        "chamber_onyx.pressure",
+        "chamber_onyx.temperature",
+        "valve_onyx.state"
+      ],
+      "expected_u42_qualified": true
+    },
+    "R01D-REP-007": {
+      "case_status": "COMPLETED",
+      "decision_status": "SUPPORTED",
+      "answer": false
+    },
+    "R01D-REP-008": {
+      "decision_status": "ABSTAIN",
+      "answer": null,
+      "reason_contains": "missing_mandatory_subgoal",
+      "case_status": "COMPLETED",
+      "expected_subgoal_ids": [
+        "chamber_onyx.pressure",
+        "chamber_onyx.temperature",
+        "valve_onyx.state"
+      ]
+    },
+    "R01D-REP-009": {
+      "decision_status": "CONFLICT",
+      "answer": null,
+      "case_status": "COMPLETED"
+    },
+    "R01D-REP-012": {
+      "case_status": "COMPLETED",
+      "decision_status": "SUPPORTED",
+      "answer": "closed"
+    },
+    "R01D-REP-014": {
+      "case_status": "COMPLETED",
+      "decision_status": "SUPPORTED",
+      "answer": 31
+    },
+    "R01D-REP-025": {
+      "case_status": "HOLD",
+      "decision_status": null,
+      "answer": null
+    }
+  }
+}

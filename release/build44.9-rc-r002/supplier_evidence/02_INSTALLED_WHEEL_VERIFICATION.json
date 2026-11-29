@@ -1,0 +1,19 @@
+{
+  "python": "/tmp/l42_u42_rc_r002/clean_venv/bin/python",
+  "cwd": "/tmp/l42_u42_rc_r002/clean_run_cwd",
+  "production_revision": "PH6-B449-RC-R002",
+  "wheel_version": "44.9.2rc2",
+  "manifest_identity": "PH6-B449-RC-R002-MANIFEST-V1",
+  "dual_coin_fabric_file": "/tmp/l42_u42_rc_r002/clean_venv/lib/python3.11/site-packages/build040_runtime/dual_coin_fabric.py",
+  "dual_coin_fabric_sha256": "a3031a40f60411cce28bbbf5414b807b98a557f35ce4ed4a6d87a810e7886b3a",
+  "historical_coin_iou_compat_file": "/tmp/l42_u42_rc_r002/clean_venv/lib/python3.11/site-packages/build040_runtime/historical_coin_iou_compat.py",
+  "historical_coin_iou_compat_sha256": "6aba7597acd1fede2027eee87dd8a795d98dfca2a2e102b0d192a9dbde9db8b6",
+  "coin_enabled_by_default": false,
+  "optional_scheduler_enabled_by_default": false,
+  "installed_from_site_packages": true,
+  "reproducible_wheel_double_build_verified": true,
+  "wheel_sha256": "47b3c5e39433e5fc0524d4357db6f6a79eacbaa632197cc52997ba125870ca49",
+  "source_archive_sha256": "7484a7b9009b4d1b819e91aa3ffeb11163b3f3666be8da61e4ed1eff784f61e6",
+  "source_and_installed_modules_byte_identical": true,
+  "authority": 0
+}

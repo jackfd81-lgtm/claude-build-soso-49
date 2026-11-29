@@ -1,0 +1,171 @@
+{
+  "evidence_classification": "DIRECT_RUNTIME_COGNITIVE_REGRESSION_ONLY (REPLACEMENT FIXTURE)",
+  "execution_mode": "direct_runtime",
+  "examination_profile_enforced": false,
+  "build": "PH6-B449-CORRECTIVE-R003C",
+  "authority": 0,
+  "fixture_file": "R01D_REPLACEMENT_QUALIFICATION_FIXTURE_R002.json",
+  "fixture_sha256": "e1b44eeed868aafb8a564023185a10d07818ed8425bcabcd1f4912d006618d19",
+  "answer_key_file": "R01D_REPLACEMENT_ANSWER_KEY_R002.json",
+  "answer_key_sha256": "f66219842a9e94254e7dc653968b74f633386b5031a3b6edfd50dcb9be5272b2",
+  "total_cases": 10,
+  "semantic_passed": 10,
+  "semantic_failed": 0,
+  "total_elapsed_ms": 261.29,
+  "cases": [
+    {
+      "case_id": "R01D-REP-001",
+      "mode": "joined_lower_first",
+      "case_status": "COMPLETED",
+      "decision_status": "SUPPORTED",
+      "answer": "open",
+      "reason": null,
+      "l01_goal_type": "attribute_query",
+      "observed_subgoal_ids": [],
+      "u42_qualified": true,
+      "elapsed_ms": 39.72,
+      "semantic_pass": true,
+      "mismatches": []
+    },
+    {
+      "case_id": "R01D-REP-002",
+      "mode": "joined_lower_first",
+      "case_status": "COMPLETED",
+      "decision_status": "SUPPORTED",
+      "answer": 23.625,
+      "reason": null,
+      "l01_goal_type": "attribute_query",
+      "observed_subgoal_ids": [],
+      "u42_qualified": true,
+      "elapsed_ms": 24.44,
+      "semantic_pass": true,
+      "mismatches": []
+    },
+    {
+      "case_id": "R01D-REP-004",
+      "mode": "joined_lower_first",
+      "case_status": "COMPLETED",
+      "decision_status": "ABSTAIN",
+      "answer": null,
+      "reason": "unbound_goal:unsupported",
+      "l01_goal_type": "general_evaluation",
+      "observed_subgoal_ids": [],
+      "u42_qualified": true,
+      "elapsed_ms": 28.49,
+      "semantic_pass": true,
+      "mismatches": []
+    },
+    {
+      "case_id": "R01D-REP-006",
+      "mode": "joined_lower_first",
+      "case_status": "COMPLETED",
+      "decision_status": "SUPPORTED",
+      "answer": {
+        "chamber_onyx.temperature": 42,
+        "chamber_onyx.pressure": 19,
+        "valve_onyx.state": "closed"
+      },
+      "reason": null,
+      "l01_goal_type": "compound_attribute_query",
+      "observed_subgoal_ids": [
+        "chamber_onyx.pressure",
+        "chamber_onyx.temperature",
+        "valve_onyx.state"
+      ],
+      "u42_qualified": true,
+      "elapsed_ms": 23.35,
+      "semantic_pass": true,
+      "mismatches": []
+    },
+    {
+      "case_id": "R01D-REP-007",
+      "mode": "joined_lower_first",
+      "case_status": "COMPLETED",
+      "decision_status": "SUPPORTED",
+      "answer": false,
+      "reason": null,
+      "l01_goal_type": "compound_truth_query",
+      "observed_subgoal_ids": [
+        "vessel_pearl.contains"
+      ],
+      "u42_qualified": true,
+      "elapsed_ms": 23.48,
+      "semantic_pass": true,
+      "mismatches": []
+    },
+    {
+      "case_id": "R01D-REP-008",
+      "mode": "joined_lower_first",
+      "case_status": "COMPLETED",
+      "decision_status": "ABSTAIN",
+      "answer": null,
+      "reason": "missing_mandatory_subgoal",
+      "l01_goal_type": "compound_attribute_query",
+      "observed_subgoal_ids": [
+        "chamber_onyx.pressure",
+        "chamber_onyx.temperature",
+        "valve_onyx.state"
+      ],
+      "u42_qualified": true,
+      "elapsed_ms": 24.12,
+      "semantic_pass": true,
+      "mismatches": []
+    },
+    {
+      "case_id": "R01D-REP-009",
+      "mode": "joined_lower_first",
+      "case_status": "COMPLETED",
+      "decision_status": "CONFLICT",
+      "answer": null,
+      "reason": null,
+      "l01_goal_type": "attribute_query",
+      "observed_subgoal_ids": [],
+      "u42_qualified": true,
+      "elapsed_ms": 27.31,
+      "semantic_pass": true,
+      "mismatches": []
+    },
+    {
+      "case_id": "R01D-REP-012",
+      "mode": "joined_lower_first",
+      "case_status": "COMPLETED",
+      "decision_status": "SUPPORTED",
+      "answer": "closed",
+      "reason": null,
+      "l01_goal_type": "attribute_query",
+      "observed_subgoal_ids": [],
+      "u42_qualified": true,
+      "elapsed_ms": 26.8,
+      "semantic_pass": true,
+      "mismatches": []
+    },
+    {
+      "case_id": "R01D-REP-014",
+      "mode": "joined_lower_first",
+      "case_status": "COMPLETED",
+      "decision_status": "SUPPORTED",
+      "answer": 31,
+      "reason": null,
+      "l01_goal_type": "attribute_query",
+      "observed_subgoal_ids": [],
+      "u42_qualified": true,
+      "elapsed_ms": 26.89,
+      "semantic_pass": true,
+      "mismatches": []
+    },
+    {
+      "case_id": "R01D-REP-025",
+      "mode": "joined_higher_first",
+      "case_status": "HOLD",
+      "decision_status": null,
+      "answer": null,
+      "reason": null,
+      "l01_goal_type": "candidate_identification",
+      "observed_subgoal_ids": [],
+      "u42_qualified": null,
+      "elapsed_ms": 16.24,
+      "semantic_pass": true,
+      "mismatches": []
+    }
+  ]
+}

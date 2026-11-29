@@ -1,0 +1,1231 @@
+CMD (cwd=source copy): $SCRATCH/venv/bin/python -E -s -m unittest discover -s tests -t .
+E..$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/contract/brains_wiring.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ffef01115d0>
+  def _default_region_handler(self, fid: str, layer: str, reg_id: int, reg_name: str, tier: str) -> Callable[[dict[str, Any]], dict[str, Any]]:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/contract/brains_wiring.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ffef0111210>
+  def _default_region_handler(self, fid: str, layer: str, reg_id: int, reg_name: str, tier: str) -> Callable[[dict[str, Any]], dict[str, Any]]:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..E$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/contract/brains_wiring.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ffef0111f30>
+  def _default_region_handler(self, fid: str, layer: str, reg_id: int, reg_name: str, tier: str) -> Callable[[dict[str, Any]], dict[str, Any]]:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/contract/brains_wiring.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ffef0111990>
+  def _default_region_handler(self, fid: str, layer: str, reg_id: int, reg_name: str, tier: str) -> Callable[[dict[str, Any]], dict[str, Any]]:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.....EEEEEEEE...........................................................................................FFF.F........F.F.......E.......................................................................................................................................................$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/build040_runtime/production_app.py:1103: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.
+  tf.extractall(staging)
+...............................................................................EEEE....EE....EEE...........................................................EEEEEEEEEEEEEEEEE.....................EEEEE....................EE...............................................................EE....EEE...........E$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/contract/brains_wiring.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ffeefd63a60>
+  def _default_region_handler(self, fid: str, layer: str, reg_id: int, reg_name: str, tier: str) -> Callable[[dict[str, Any]], dict[str, Any]]:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/contract/brains_wiring.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ffeefd63880>
+  def _default_region_handler(self, fid: str, layer: str, reg_id: int, reg_name: str, tier: str) -> Callable[[dict[str, Any]], dict[str, Any]]:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.....EEEEE.<string>:2: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ffeefd63e20>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+...........E.............EEE.E.......$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/contract/brains_wiring.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7ffeefd62890>
+  def _default_region_handler(self, fid: str, layer: str, reg_id: int, reg_name: str, tier: str) -> Callable[[dict[str, Any]], dict[str, Any]]:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F.EEEE..EEEEEEE.EEEFE..E
+======================================================================
+ERROR: tests.test_agent025_modes (unittest.loader._FailedTest.tests.test_agent025_modes)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_agent025_modes
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_agent025_modes.py", line 10, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_b040_learn_transfer_live_001 (unittest.loader._FailedTest.tests.test_b040_learn_transfer_live_001)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_b040_learn_transfer_live_001
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_b040_learn_transfer_live_001.py", line 6, in <module>
+    from build040_runtime.run_qualification_b040 import run_qualification
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/build040_runtime/run_qualification_b040.py", line 31, in <module>
+    from deploy.orangepi.orangepi_grader import run_remote_http_grading
+ModuleNotFoundError: No module named 'deploy.orangepi'
+
+
+======================================================================
+ERROR: tests.test_brain49_path_explain (unittest.loader._FailedTest.tests.test_brain49_path_explain)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_brain49_path_explain
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_brain49_path_explain.py", line 2, in <module>
+    from brain49_path_explain import explain
+ModuleNotFoundError: No module named 'brain49_path_explain'
+
+
+======================================================================
+ERROR: tests.test_build024 (unittest.loader._FailedTest.tests.test_build024)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_build024
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_build024.py", line 9, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_build025 (unittest.loader._FailedTest.tests.test_build025)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_build025
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_build025.py", line 6, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_build026 (unittest.loader._FailedTest.tests.test_build026)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_build026
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_build026.py", line 6, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_build027 (unittest.loader._FailedTest.tests.test_build027)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_build027
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_build027.py", line 4, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_build029 (unittest.loader._FailedTest.tests.test_build029)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_build029
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_build029.py", line 9, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_build030_1 (unittest.loader._FailedTest.tests.test_build030_1)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_build030_1
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_build030_1.py", line 7, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_build040_integration_20 (unittest.loader._FailedTest.tests.test_build040_integration_20)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_build040_integration_20
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_build040_integration_20.py", line 22, in <module>
+    from deploy.orangepi.orangepi_grader import run_independent_grading, run_remote_http_grading
+ModuleNotFoundError: No module named 'deploy.orangepi'
+
+
+======================================================================
+ERROR: tests.test_build44 (unittest.loader._FailedTest.tests.test_build44)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_build44
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_build44.py", line 9, in <module>
+    import test_build43 as baseline
+ModuleNotFoundError: No module named 'test_build43'
+
+
+======================================================================
+ERROR: tests.test_capacity_reservation_009 (unittest.loader._FailedTest.tests.test_capacity_reservation_009)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_capacity_reservation_009
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_capacity_reservation_009.py", line 15, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_claude010_in_build025 (unittest.loader._FailedTest.tests.test_claude010_in_build025)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_claude010_in_build025
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_claude010_in_build025.py", line 12, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_claude_integrated025 (unittest.loader._FailedTest.tests.test_claude_integrated025)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_claude_integrated025
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_claude_integrated025.py", line 12, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_code_quality_improvements (unittest.loader._FailedTest.tests.test_code_quality_improvements)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_code_quality_improvements
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_code_quality_improvements.py", line 14, in <module>
+    from soso_app import run_cli_deliver_evidence, run_cli_task  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ImportError: cannot import name 'run_cli_deliver_evidence' from 'soso_app' ($SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/soso_app.py)
+
+
+======================================================================
+ERROR: tests.test_cognitive_023 (unittest.loader._FailedTest.tests.test_cognitive_023)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_cognitive_023
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_cognitive_023.py", line 7, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_cognitive_proof_019 (unittest.loader._FailedTest.tests.test_cognitive_proof_019)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_cognitive_proof_019
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_cognitive_proof_019.py", line 14, in <module>
+    from eval009.run_seven_domain_eval import run_seven_domain_suite  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'eval009'
+
+
+======================================================================
+ERROR: tests.test_contract001 (unittest.loader._FailedTest.tests.test_contract001)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_contract001
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_contract001.py", line 16, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_contract002 (unittest.loader._FailedTest.tests.test_contract002)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_contract002
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_contract002.py", line 14, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_contradiction002 (unittest.loader._FailedTest.tests.test_contradiction002)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_contradiction002
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_contradiction002.py", line 26, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_disposition_runtime_007 (unittest.loader._FailedTest.tests.test_disposition_runtime_007)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_disposition_runtime_007
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_disposition_runtime_007.py", line 18, in <module>
+    from adapters import cognitive_layer as real_cl, durable_memory as real_dm  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'adapters'
+
+
+======================================================================
+ERROR: test_cf01_lower_initiated_engages_higher_and_consumes_payload (tests.test_dual_coin_fabric_cf01_cf16.TestDualCoinFabricCF01toCF16.test_cf01_lower_initiated_engages_higher_and_consumes_payload)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_dual_coin_fabric_cf01_cf16.py", line 46, in test_cf01_lower_initiated_engages_higher_and_consumes_payload
+    r = dual_coin_fabric.run_coin_comparative_case(fixture, {"actions": []}, coin_enabled=True)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'build040_runtime.dual_coin_fabric' has no attribute 'run_coin_comparative_case'
+
+======================================================================
+ERROR: test_cf02_higher_initiated_lower_examines_and_returns_result (tests.test_dual_coin_fabric_cf01_cf16.TestDualCoinFabricCF01toCF16.test_cf02_higher_initiated_lower_examines_and_returns_result)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_dual_coin_fabric_cf01_cf16.py", line 65, in test_cf02_higher_initiated_lower_examines_and_returns_result
+    r = dual_coin_fabric.run_coin_comparative_case(fixture, prot, coin_enabled=True)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'build040_runtime.dual_coin_fabric' has no attribute 'run_coin_comparative_case'
+
+======================================================================
+ERROR: test_cf03_asymmetric_return_reaches_different_valid_consumer (tests.test_dual_coin_fabric_cf01_cf16.TestDualCoinFabricCF01toCF16.test_cf03_asymmetric_return_reaches_different_valid_consumer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_dual_coin_fabric_cf01_cf16.py", line 78, in test_cf03_asymmetric_return_reaches_different_valid_consumer
+    r = dual_coin_fabric.run_coin_comparative_case(fixture, {"actions": []}, coin_enabled=True, capability_catalog=cat)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'build040_runtime.dual_coin_fabric' has no attribute 'run_coin_comparative_case'
+
+======================================================================
+ERROR: test_cf04_many_to_many_coordinates_without_duplicate_work (tests.test_dual_coin_fabric_cf01_cf16.TestDualCoinFabricCF01toCF16.test_cf04_many_to_many_coordinates_without_duplicate_work)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_dual_coin_fabric_cf01_cf16.py", line 87, in test_cf04_many_to_many_coordinates_without_duplicate_work
+    ctx, _, eng = _attach_coin(Path(td), coin_enabled=True)
+                  ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_dual_coin_fabric_cf01_cf16.py", line 25, in _attach_coin
+    eng.configure_coin_fabric(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        coin_enabled=coin_enabled,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        optional_agent_id=optional_agent_id,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: DualCoinInvestigation.configure_coin_fabric() got an unexpected keyword argument 'state_db_path'
+
+======================================================================
+ERROR: test_cf05_opposing_ideas_triggers_cross_exam_not_false_support (tests.test_dual_coin_fabric_cf01_cf16.TestDualCoinFabricCF01toCF16.test_cf05_opposing_ideas_triggers_cross_exam_not_false_support)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_dual_coin_fabric_cf01_cf16.py", line 116, in test_cf05_opposing_ideas_triggers_cross_exam_not_false_support
+    r = dual_coin_fabric.run_coin_comparative_case(fixture, {"actions": []}, coin_enabled=True)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'build040_runtime.dual_coin_fabric' has no attribute 'run_coin_comparative_case'
+
+======================================================================
+ERROR: test_cf06_missing_information_preserves_iou_until_factual_satisfaction (tests.test_dual_coin_fabric_cf01_cf16.TestDualCoinFabricCF01toCF16.test_cf06_missing_information_preserves_iou_until_factual_satisfaction)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_dual_coin_fabric_cf01_cf16.py", line 125, in test_cf06_missing_information_preserves_iou_until_factual_satisfaction
+    r = dual_coin_fabric.run_coin_comparative_case(fixture, {"actions": []}, coin_enabled=True)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'build040_runtime.dual_coin_fabric' has no attribute 'run_coin_comparative_case'
+
+======================================================================
+ERROR: test_cf07_association_changes_justified_next_action_without_fabricating_evidence (tests.test_dual_coin_fabric_cf01_cf16.TestDualCoinFabricCF01toCF16.test_cf07_association_changes_justified_next_action_without_fabricating_evidence)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_dual_coin_fabric_cf01_cf16.py", line 136, in test_cf07_association_changes_justified_next_action_without_fabricating_evidence
+    r_off = dual_coin_fabric.run_coin_comparative_case(fixture, {"actions": []}, coin_enabled=False, capability_catalog=cat)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'build040_runtime.dual_coin_fabric' has no attribute 'run_coin_comparative_case'
+
+======================================================================
+ERROR: test_cf08_binary_lever_immediately_changes_eligibility (tests.test_dual_coin_fabric_cf01_cf16.TestDualCoinFabricCF01toCF16.test_cf08_binary_lever_immediately_changes_eligibility)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_dual_coin_fabric_cf01_cf16.py", line 145, in test_cf08_binary_lever_immediately_changes_eligibility
+    ctx, _, eng = _attach_coin(Path(td), coin_enabled=True, catalog={"f1": {"available": False, "source": "m1"}, "f2": {"available": True, "source": "m2"}})
+                  ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_dual_coin_fabric_cf01_cf16.py", line 25, in _attach_coin
+    eng.configure_coin_fabric(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        coin_enabled=coin_enabled,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        optional_agent_id=optional_agent_id,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: DualCoinInvestigation.configure_coin_fabric() got an unexpected keyword argument 'state_db_path'
+
+======================================================================
+ERROR: test_cf09_orphan_one_bounded_probe_then_quiescence (tests.test_dual_coin_fabric_cf01_cf16.TestDualCoinFabricCF01toCF16.test_cf09_orphan_one_bounded_probe_then_quiescence)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_dual_coin_fabric_cf01_cf16.py", line 160, in test_cf09_orphan_one_bounded_probe_then_quiescence
+    store = dual_coin_fabric.CoinFabricStateStore(Path(td) / "orphan.sqlite3")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'build040_runtime.dual_coin_fabric' has no attribute 'CoinFabricStateStore'
+
+======================================================================
+ERROR: test_cf10_cyclic_dependencies_bounded_termination (tests.test_dual_coin_fabric_cf01_cf16.TestDualCoinFabricCF01toCF16.test_cf10_cyclic_dependencies_bounded_termination)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_dual_coin_fabric_cf01_cf16.py", line 172, in test_cf10_cyclic_dependencies_bounded_termination
+    store = dual_coin_fabric.CoinFabricStateStore(Path(td) / "cycle.sqlite3")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'build040_runtime.dual_coin_fabric' has no attribute 'CoinFabricStateStore'
+
+======================================================================
+ERROR: test_cf11_suit_denial_no_unauthorized_invocation_or_side_effect (tests.test_dual_coin_fabric_cf01_cf16.TestDualCoinFabricCF01toCF16.test_cf11_suit_denial_no_unauthorized_invocation_or_side_effect)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_dual_coin_fabric_cf01_cf16.py", line 181, in test_cf11_suit_denial_no_unauthorized_invocation_or_side_effect
+    ctx, _, eng = _attach_coin(Path(td), coin_enabled=True, catalog={"f1": {"available": False, "source": "m1"}, "f2": {"available": True, "source": "m2"}}, optional_agent_id="DENIED_AGENT")
+                  ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_dual_coin_fabric_cf01_cf16.py", line 25, in _attach_coin
+    eng.configure_coin_fabric(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        coin_enabled=coin_enabled,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        optional_agent_id=optional_agent_id,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: DualCoinInvestigation.configure_coin_fabric() got an unexpected keyword argument 'state_db_path'
+
+======================================================================
+ERROR: test_cf12_restart_recovers_switches_obligations_and_receipts (tests.test_dual_coin_fabric_cf01_cf16.TestDualCoinFabricCF01toCF16.test_cf12_restart_recovers_switches_obligations_and_receipts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_dual_coin_fabric_cf01_cf16.py", line 195, in test_cf12_restart_recovers_switches_obligations_and_receipts
+    ctx1, _, eng1 = _attach_coin(root, coin_enabled=True)
+                    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_dual_coin_fabric_cf01_cf16.py", line 25, in _attach_coin
+    eng.configure_coin_fabric(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        coin_enabled=coin_enabled,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        optional_agent_id=optional_agent_id,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: DualCoinInvestigation.configure_coin_fabric() got an unexpected keyword argument 'state_db_path'
+
+======================================================================
+ERROR: test_cf13_memory_control_retained_beats_cold_sham_and_stale (tests.test_dual_coin_fabric_cf01_cf16.TestDualCoinFabricCF01toCF16.test_cf13_memory_control_retained_beats_cold_sham_and_stale)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_dual_coin_fabric_cf01_cf16.py", line 219, in test_cf13_memory_control_retained_beats_cold_sham_and_stale
+    r_cold = dual_coin_fabric.run_coin_comparative_case({**base_fix, "case_id": "CF-13-cold"}, {"actions": []}, coin_enabled=True, memory_records=[])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'build040_runtime.dual_coin_fabric' has no attribute 'run_coin_comparative_case'
+
+======================================================================
+ERROR: test_cf14_effort_comparison_optional_output_reaches_native_consumer (tests.test_dual_coin_fabric_cf01_cf16.TestDualCoinFabricCF01toCF16.test_cf14_effort_comparison_optional_output_reaches_native_consumer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_dual_coin_fabric_cf01_cf16.py", line 234, in test_cf14_effort_comparison_optional_output_reaches_native_consumer
+    r_off = dual_coin_fabric.run_coin_comparative_case(fixture, {"actions": []}, coin_enabled=False, capability_catalog=cat)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'build040_runtime.dual_coin_fabric' has no attribute 'run_coin_comparative_case'
+
+======================================================================
+ERROR: test_cf15_reproducibility_identical_inputs_yield_identical_decisions (tests.test_dual_coin_fabric_cf01_cf16.TestDualCoinFabricCF01toCF16.test_cf15_reproducibility_identical_inputs_yield_identical_decisions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_dual_coin_fabric_cf01_cf16.py", line 246, in test_cf15_reproducibility_identical_inputs_yield_identical_decisions
+    r1 = dual_coin_fabric.run_coin_comparative_case(fixture, {"actions": []}, coin_enabled=True, capability_catalog=cat)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'build040_runtime.dual_coin_fabric' has no attribute 'run_coin_comparative_case'
+
+======================================================================
+ERROR: test_cf16_ablation_coin_improves_next_measurement_workload (tests.test_dual_coin_fabric_cf01_cf16.TestDualCoinFabricCF01toCF16.test_cf16_ablation_coin_improves_next_measurement_workload)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_dual_coin_fabric_cf01_cf16.py", line 264, in test_cf16_ablation_coin_improves_next_measurement_workload
+    r_off = dual_coin_fabric.run_coin_comparative_case(fixture, prot, coin_enabled=False, capability_catalog=cat)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'build040_runtime.dual_coin_fabric' has no attribute 'run_coin_comparative_case'
+
+======================================================================
+ERROR: tests.test_eval001 (unittest.loader._FailedTest.tests.test_eval001)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_eval001
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_eval001.py", line 16, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_eval004_audit005 (unittest.loader._FailedTest.tests.test_eval004_audit005)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_eval004_audit005
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_eval004_audit005.py", line 10, in <module>
+    from eval022.eval004_audit005 import run_audit005, run_procedural_learning_4arm  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'eval022'
+
+
+======================================================================
+ERROR: tests.test_evidence001 (unittest.loader._FailedTest.tests.test_evidence001)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_evidence001
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_evidence001.py", line 26, in <module>
+    from contract.harness import Harness
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/contract/harness.py", line 32, in <module>
+    from adapters import durable_memory as _dm
+ModuleNotFoundError: No module named 'adapters'
+
+
+======================================================================
+ERROR: tests.test_evidence002 (unittest.loader._FailedTest.tests.test_evidence002)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_evidence002
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_evidence002.py", line 20, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_evidence_bundle_014 (unittest.loader._FailedTest.tests.test_evidence_bundle_014)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_evidence_bundle_014
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_evidence_bundle_014.py", line 15, in <module>
+    from eval014.realcog_writer_report import (  # noqa: E402
+    ...<2 lines>...
+    )
+ModuleNotFoundError: No module named 'eval014'
+
+
+======================================================================
+ERROR: tests.test_full_98_wiring_018 (unittest.loader._FailedTest.tests.test_full_98_wiring_018)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_full_98_wiring_018
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_full_98_wiring_018.py", line 15, in <module>
+    from soso_app import run_cli_realcog_status, run_cli_task  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ImportError: cannot import name 'run_cli_realcog_status' from 'soso_app' ($SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/soso_app.py)
+
+
+======================================================================
+ERROR: tests.test_function_expansion (unittest.loader._FailedTest.tests.test_function_expansion)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_function_expansion
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_function_expansion.py", line 24, in <module>
+    from contract.harness import Harness
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/contract/harness.py", line 32, in <module>
+    from adapters import durable_memory as _dm
+ModuleNotFoundError: No module named 'adapters'
+
+
+======================================================================
+ERROR: tests.test_graph001 (unittest.loader._FailedTest.tests.test_graph001)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_graph001
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_graph001.py", line 19, in <module>
+    from contract.graph_experiment import (
+        run_graph_experiment, TEST_SETS, DIFFERENT_ANSWER_TASKS,
+        MISLEADING_TASKS)
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/contract/graph_experiment.py", line 56, in <module>
+    from .harness import Harness, TRAINING, TRANSFER_TASKS
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/contract/harness.py", line 32, in <module>
+    from adapters import durable_memory as _dm
+ModuleNotFoundError: No module named 'adapters'
+
+
+======================================================================
+ERROR: tests.test_harden001 (unittest.loader._FailedTest.tests.test_harden001)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_harden001
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_harden001.py", line 26, in <module>
+    from contract.eval001 import (check_projections, make_config_harness,
+                                  registered_id)
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/contract/eval001.py", line 29, in <module>
+    from .harness import Harness, SOSO_MODULES
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/contract/harness.py", line 32, in <module>
+    from adapters import durable_memory as _dm
+ModuleNotFoundError: No module named 'adapters'
+
+
+======================================================================
+ERROR: tests.test_integrated_boundaries025 (unittest.loader._FailedTest.tests.test_integrated_boundaries025)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_integrated_boundaries025
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_integrated_boundaries025.py", line 5, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_iou_fault_injection (unittest.loader._FailedTest.tests.test_iou_fault_injection)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_iou_fault_injection
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_iou_fault_injection.py", line 23, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_l24_causal_001 (unittest.loader._FailedTest.tests.test_l24_causal_001)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_l24_causal_001
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_l24_causal_001.py", line 12, in <module>
+    from adapters import cognitive_layer as cl, durable_memory as dm  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'adapters'
+
+
+======================================================================
+ERROR: tests.test_observation_017 (unittest.loader._FailedTest.tests.test_observation_017)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_observation_017
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_observation_017.py", line 5, in <module>
+    from soso_app import run_cli_task
+ImportError: cannot import name 'run_cli_task' from 'soso_app' ($SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/soso_app.py)
+
+
+======================================================================
+ERROR: tests.test_pathway001 (unittest.loader._FailedTest.tests.test_pathway001)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_pathway001
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_pathway001.py", line 22, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_pathway002 (unittest.loader._FailedTest.tests.test_pathway002)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_pathway002
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_pathway002.py", line 24, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_pathway_mac002_integration (unittest.loader._FailedTest.tests.test_pathway_mac002_integration)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_pathway_mac002_integration
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_pathway_mac002_integration.py", line 18, in <module>
+    from adapters import durable_memory as _real_dm, cognitive_layer as _real_cl
+ModuleNotFoundError: No module named 'adapters'
+
+
+======================================================================
+ERROR: tests.test_pathway_store (unittest.loader._FailedTest.tests.test_pathway_store)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_pathway_store
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_pathway_store.py", line 14, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_pathway_store002 (unittest.loader._FailedTest.tests.test_pathway_store002)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_pathway_store002
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_pathway_store002.py", line 36, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_reference_runtime (unittest.loader._FailedTest.tests.test_reference_runtime)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_reference_runtime
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_reference_runtime.py", line 11, in <module>
+    from contract.reference_http import ReferenceRequestHandler
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/contract/reference_http.py", line 9, in <module>
+    from .reference_runtime import ReferenceRuntime
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/contract/reference_runtime.py", line 19, in <module>
+    from adapters import cognitive_layer as real_cl, durable_memory as real_dm  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'adapters'
+
+
+======================================================================
+ERROR: tests.test_selection002 (unittest.loader._FailedTest.tests.test_selection002)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_selection002
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_selection002.py", line 54, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_seven_domain_boundary_008 (unittest.loader._FailedTest.tests.test_seven_domain_boundary_008)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_seven_domain_boundary_008
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_seven_domain_boundary_008.py", line 10, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_seven_domain_scored_009 (unittest.loader._FailedTest.tests.test_seven_domain_scored_009)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_seven_domain_scored_009
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_seven_domain_scored_009.py", line 11, in <module>
+    from eval009.run_seven_domain_eval import run_seven_domain_suite, run_transfer_ablation  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'eval009'
+
+
+======================================================================
+ERROR: tests.test_soso_fix001 (unittest.loader._FailedTest.tests.test_soso_fix001)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_soso_fix001
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_soso_fix001.py", line 16, in <module>
+    from adapters import cognitive_layer as real_cl, durable_memory as real_dm  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'adapters'
+
+
+======================================================================
+ERROR: tests.test_suit61 (unittest.loader._FailedTest.tests.test_suit61)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_suit61
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_suit61.py", line 4, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_suit61_receipt_hardening (unittest.loader._FailedTest.tests.test_suit61_receipt_hardening)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_suit61_receipt_hardening
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_suit61_receipt_hardening.py", line 2, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_suit61_unfamiliar_transfer (unittest.loader._FailedTest.tests.test_suit61_unfamiliar_transfer)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_suit61_unfamiliar_transfer
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_suit61_unfamiliar_transfer.py", line 7, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_suit61_wiring (unittest.loader._FailedTest.tests.test_suit61_wiring)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_suit61_wiring
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_suit61_wiring.py", line 4, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: setUpClass (tests.test_test020.Test020Acceptance)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_test020.py", line 13, in setUpClass
+    completed = subprocess.run([sys.executable, "selection_work/test020.py"], cwd=ROOT,
+                               capture_output=True, text=True, check=True)
+  File "/usr/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['$SCRATCH/venv/bin/python', 'selection_work/test020.py']' returned non-zero exit status 2.
+
+======================================================================
+ERROR: tests.test_test025_provenance (unittest.loader._FailedTest.tests.test_test025_provenance)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_test025_provenance
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_test025_provenance.py", line 15, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_trace001 (unittest.loader._FailedTest.tests.test_trace001)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_trace001
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_trace001.py", line 27, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_trace002 (unittest.loader._FailedTest.tests.test_trace002)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_trace002
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_trace002.py", line 16, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_trace002_corrections (unittest.loader._FailedTest.tests.test_trace002_corrections)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_trace002_corrections
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_trace002_corrections.py", line 24, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_trace003 (unittest.loader._FailedTest.tests.test_trace003)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_trace003
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_trace003.py", line 29, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: tests.test_unified025_suit61 (unittest.loader._FailedTest.tests.test_unified025_suit61)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_unified025_suit61
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_unified025_suit61.py", line 6, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+======================================================================
+ERROR: test_02_fault_injection_blocks_all_units_coherent (tests.test_unified_application_013.UnifiedApplication013Tests.test_02_fault_injection_blocks_all_units_coherent)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_unified_application_013.py", line 62, in test_02_fault_injection_blocks_all_units_coherent
+    p_deg = subprocess.run(
+        [sys.executable, "soso_app.py", "--mode", "cli", "--state-dir", td, "--handshake", "--optional-fault", "brain49_path_explain"],
+        cwd=_ROOT, capture_output=True, text=True, check=True,
+    )
+  File "/usr/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['$SCRATCH/venv/bin/python', 'soso_app.py', '--mode', 'cli', '--state-dir', '/tmp/tmp8z3llmbp', '--handshake', '--optional-fault', 'brain49_path_explain']' returned non-zero exit status 2.
+
+======================================================================
+ERROR: test_03_mode_run_single_shot_and_http_equivalence (tests.test_unified_application_013.UnifiedApplication013Tests.test_03_mode_run_single_shot_and_http_equivalence)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_unified_application_013.py", line 74, in test_03_mode_run_single_shot_and_http_equivalence
+    p_run = subprocess.run(
+        [sys.executable, "soso_app.py", "--mode", "run", "--state-dir", td, "--task-json", json.dumps({
+    ...<3 lines>...
+        cwd=_ROOT, capture_output=True, text=True, check=True,
+    )
+  File "/usr/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['$SCRATCH/venv/bin/python', 'soso_app.py', '--mode', 'run', '--state-dir', '/tmp/tmp34my428o', '--task-json', '{"task_id": "RUN-01", "signature": "sig-run", "family": "num", "tags": ["num"], "cognitive_domain": "number", "text": "10 * 5 + 2"}']' returned non-zero exit status 2.
+
+======================================================================
+ERROR: test_01_realcog_cli_unified_pipeline_hold_resume_and_status (tests.test_unified_realcog_008.UnifiedRealCog008Tests.test_01_realcog_cli_unified_pipeline_hold_resume_and_status)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_unified_realcog_008.py", line 23, in test_01_realcog_cli_unified_pipeline_hold_resume_and_status
+    h = subprocess.run(
+        [sys.executable, "realcog_cli.py", "--data-dir", td, "health"],
+        cwd=_ROOT, capture_output=True, text=True, check=True,
+    )
+  File "/usr/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['$SCRATCH/venv/bin/python', 'realcog_cli.py', '--data-dir', '/tmp/tmpwejz2z43', 'health']' returned non-zero exit status 2.
+
+======================================================================
+ERROR: test_03_soso_app_cli_realcog_status (tests.test_unified_realcog_008.UnifiedRealCog008Tests.test_03_soso_app_cli_realcog_status)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_unified_realcog_008.py", line 115, in test_03_soso_app_cli_realcog_status
+    p = subprocess.run(
+        [sys.executable, "soso_app.py", "--mode", "cli", "--state-dir", td, "--realcog-status"],
+        cwd=_ROOT, capture_output=True, text=True, check=True,
+    )
+  File "/usr/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['$SCRATCH/venv/bin/python', 'soso_app.py', '--mode', 'cli', '--state-dir', '/tmp/tmpz8atppa6', '--realcog-status']' returned non-zero exit status 2.
+
+======================================================================
+ERROR: tests.test_visual_cognition_011 (unittest.loader._FailedTest.tests.test_visual_cognition_011)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: tests.test_visual_cognition_011
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_visual_cognition_011.py", line 10, in <module>
+    from eval011.run_visual_cognition_011 import run_all_ten_images, run_tests_a_to_e_and_abcd  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'eval011'
+
+
+======================================================================
+FAIL: test_higher_only_never_invokes_lower (tests.test_build43.HigherOnlyTests.test_higher_only_never_invokes_lower)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_build43.py", line 135, in test_higher_only_never_invokes_lower
+    self.assertEqual(case["status"], "COMPLETED")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'UNRESOLVED' != 'COMPLETED'
+- UNRESOLVED
++ COMPLETED
+
+
+======================================================================
+FAIL: test_higher_only_unresolved_records_the_missing_discriminator (tests.test_build43.HigherOnlyTests.test_higher_only_unresolved_records_the_missing_discriminator)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_build43.py", line 152, in test_higher_only_unresolved_records_the_missing_discriminator
+    self.assertEqual({i["tier"] for i in case["invocations"]}, {"HIGHER"})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+'LOWER'
+
+======================================================================
+FAIL: test_higher_only_follow_up_stays_terminal (tests.test_build43.IndependentFollowUpTests.test_higher_only_follow_up_stays_terminal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_build43.py", line 413, in test_higher_only_follow_up_stays_terminal
+    self._terminal(inv, case, {"HIGHER"})
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_build43.py", line 387, in _terminal
+    self.assertEqual({i["tier"] for i in case["invocations"]}, tiers)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+'LOWER'
+
+======================================================================
+FAIL: test_join_against_independent_case_fails_mode_mismatch (tests.test_build43.IndependentFollowUpTests.test_join_against_independent_case_fails_mode_mismatch)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_build43.py", line 522, in test_join_against_independent_case_fails_mode_mismatch
+    self.assertEqual({i["tier"] for i in case["invocations"]}, {"LOWER"})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+'HIGHER'
+
+======================================================================
+FAIL: test_crossing_consumed_and_higher_changes_with_lower (tests.test_build43.JoinedLowerFirstTests.test_crossing_consumed_and_higher_changes_with_lower)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_build43.py", line 182, in test_crossing_consumed_and_higher_changes_with_lower
+    self.assertEqual(coherent["decision"]["status"], "SUPPORTED")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'ABSTAIN' != 'SUPPORTED'
+- ABSTAIN
++ SUPPORTED
+
+
+======================================================================
+FAIL: test_lower_only_never_invokes_higher (tests.test_build43.LowerOnlyTests.test_lower_only_never_invokes_higher)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_build43.py", line 105, in test_lower_only_never_invokes_higher
+    self.assertEqual(tiers, {"LOWER"})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+'HIGHER'
+
+======================================================================
+FAIL: test_neg6_same_event_different_subjects_no_conflict (tests.test_stage_a_negative_controls.StageACorrectiveTests.test_neg6_same_event_different_subjects_no_conflict)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_stage_a_negative_controls.py", line 132, in test_neg6_same_event_different_subjects_no_conflict
+    self.assertEqual(r["case"]["decision"]["status"], "ABSTAIN")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'SUPPORTED' != 'ABSTAIN'
+- SUPPORTED
++ ABSTAIN
+
+
+======================================================================
+FAIL: test_02_http_unified_pipeline_and_realcog_status (tests.test_unified_realcog_008.UnifiedRealCog008Tests.test_02_http_unified_pipeline_and_realcog_status)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/bsrc4/soso_build44_9-44.9.2rc2/tests/test_unified_realcog_008.py", line 80, in test_02_http_unified_pipeline_and_realcog_status
+    self.fail(f"HTTP server failed to start: stdout={out!r} stderr={err!r}")
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: HTTP server failed to start: stdout='' stderr="usage: realcog_cli.py [-h] --data-dir DATA_DIR [{handshake,status}]\nrealcog_cli.py: error: argument command: invalid choice: 'serve' (choose from handshake, status)\n"
+
+----------------------------------------------------------------------
+Ran 661 tests in 48.128s
+
+FAILED (failures=8, errors=76)
+EXIT=1

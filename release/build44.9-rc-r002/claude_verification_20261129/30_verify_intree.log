@@ -1,0 +1,11 @@
+CMD: (cwd=source tree) $SCRATCH/venv/bin/python -E -s verify_build44_9.py
+.................................................................................................................................................................................................................................................................................................................................................
+----------------------------------------------------------------------
+Ran 337 tests in 38.535s
+
+OK
+Manifest verification: 392 files checked, 0 errors
+Standalone demo: PASS (authority=0, pending_mirrors=0)
+ProductionRuntime smoke: PASS (revision=PH6-B449-RC-R002, entries=1)
+Build 44.9 (PH6-B449-RC-R002) verification: PASS (337 tests)
+EXIT=0

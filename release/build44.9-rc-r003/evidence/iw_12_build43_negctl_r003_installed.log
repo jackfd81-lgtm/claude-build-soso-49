@@ -1,0 +1,63 @@
+test_capacity_rejection_leaves_case_revision_unchanged (tests.test_build43.CasePathTests.test_capacity_rejection_leaves_case_revision_unchanged) ... ok
+test_case_state_survives_restart_with_mode_and_hold (tests.test_build43.CasePathTests.test_case_state_survives_restart_with_mode_and_hold) ... ok
+test_denied_agent_records_denied (tests.test_build43.CasePathTests.test_denied_agent_records_denied) ... ok
+test_higher_only_never_invokes_lower (tests.test_build43.HigherOnlyTests.test_higher_only_never_invokes_lower) ... ok
+test_higher_only_unresolved_records_the_missing_discriminator (tests.test_build43.HigherOnlyTests.test_higher_only_unresolved_records_the_missing_discriminator) ... ok
+test_higher_only_follow_up_stays_terminal (tests.test_build43.IndependentFollowUpTests.test_higher_only_follow_up_stays_terminal) ... ok
+test_higher_only_follow_up_stays_terminal_after_restart (tests.test_build43.IndependentFollowUpTests.test_higher_only_follow_up_stays_terminal_after_restart) ... ok
+test_join_against_independent_case_fails_mode_mismatch (tests.test_build43.IndependentFollowUpTests.test_join_against_independent_case_fails_mode_mismatch) ... ok
+test_lower_only_follow_up_stays_terminal (tests.test_build43.IndependentFollowUpTests.test_lower_only_follow_up_stays_terminal) ... ok
+test_lower_only_follow_up_stays_terminal_after_restart (tests.test_build43.IndependentFollowUpTests.test_lower_only_follow_up_stays_terminal_after_restart) ... ok
+test_duplicate_and_inconclusive (tests.test_build43.JoinedHigherFirstTests.test_duplicate_and_inconclusive) ... ok
+test_expired_after_max_resumptions (tests.test_build43.JoinedHigherFirstTests.test_expired_after_max_resumptions) ... ok
+test_no_progress_closes_unresolved (tests.test_build43.JoinedHigherFirstTests.test_no_progress_closes_unresolved) ... ok
+test_proof_with_restart_restores_mode_hold_and_revision (tests.test_build43.JoinedHigherFirstTests.test_proof_with_restart_restores_mode_hold_and_revision) ... ok
+test_proof_without_restart (tests.test_build43.JoinedHigherFirstTests.test_proof_without_restart) ... ok
+test_stale_revision_rejected (tests.test_build43.JoinedHigherFirstTests.test_stale_revision_rejected) ... ok
+test_crossing_consumed_and_higher_changes_with_lower (tests.test_build43.JoinedLowerFirstTests.test_crossing_consumed_and_higher_changes_with_lower) ... ok
+test_unavailable_counterpart_is_unresolved_not_a_crossing (tests.test_build43.JoinedLowerFirstTests.test_unavailable_counterpart_is_unresolved_not_a_crossing) ... ok
+test_lower_only_never_invokes_higher (tests.test_build43.LowerOnlyTests.test_lower_only_never_invokes_higher) ... ok
+test_lower_only_unresolved_is_an_explicit_outcome (tests.test_build43.LowerOnlyTests.test_lower_only_unresolved_is_an_explicit_outcome) ... ok
+test_baseline_precision_105_and_controller_tests_still_pass (tests.test_build43.ModeTests.test_baseline_precision_105_and_controller_tests_still_pass) ... ok
+test_modes_are_four_and_default_is_joined_lower_first (tests.test_build43.ModeTests.test_modes_are_four_and_default_is_joined_lower_first) ... ok
+test_no_new_numeric_assignments (tests.test_build43.ModeTests.test_no_new_numeric_assignments) ... ok
+test_multi_input_join_waits_for_both_outputs (tests.test_build43.MultiSlotReviewTests.test_multi_input_join_waits_for_both_outputs) ... ok
+test_multi_slot_review_preserves_conflicting_results (tests.test_build43.MultiSlotReviewTests.test_multi_slot_review_preserves_conflicting_results) ... ok
+test_specialist_multi_slot_review_uses_l34_u33 (tests.test_build43.MultiSlotReviewTests.test_specialist_multi_slot_review_uses_l34_u33) ... ok
+test_loaded_from_patched_stage_a_tree (tests.test_stage_a_negative_controls.StageACorrectiveTests.test_loaded_from_patched_stage_a_tree) ... FAIL
+test_neg10_missing_downstream_decision_ref_blocked (tests.test_stage_a_negative_controls.StageACorrectiveTests.test_neg10_missing_downstream_decision_ref_blocked) ... ok
+test_neg1_l22_fails_closed (tests.test_stage_a_negative_controls.StageACorrectiveTests.test_neg1_l22_fails_closed) ... ok
+test_neg2_l22_malformed_output_fails_closed (tests.test_stage_a_negative_controls.StageACorrectiveTests.test_neg2_l22_malformed_output_fails_closed) ... ok
+test_neg3_l17_fails_closed (tests.test_stage_a_negative_controls.StageACorrectiveTests.test_neg3_l17_fails_closed) ... ok
+test_neg4_l18_fails_closed (tests.test_stage_a_negative_controls.StageACorrectiveTests.test_neg4_l18_fails_closed) ... ok
+test_neg5_and_f03_undated_preserves_event_none_and_undated_digests_across_restart (tests.test_stage_a_negative_controls.StageACorrectiveTests.test_neg5_and_f03_undated_preserves_event_none_and_undated_digests_across_restart) ... ok
+test_neg6_same_event_different_subjects_no_conflict (tests.test_stage_a_negative_controls.StageACorrectiveTests.test_neg6_same_event_different_subjects_no_conflict) ... ok
+test_neg7_and_neg8_stale_revision_and_rejected_replay (tests.test_stage_a_negative_controls.StageACorrectiveTests.test_neg7_and_neg8_stale_revision_and_rejected_replay) ... ok
+test_control_gate_still_blocks_higher_only_without_observed (tests.test_r003_corrective.D1HigherOnlyInputs.test_control_gate_still_blocks_higher_only_without_observed) ... ok
+test_control_start_case_inputs_not_erased_by_empty_call (tests.test_r003_corrective.D1HigherOnlyInputs.test_control_start_case_inputs_not_erased_by_empty_call) ... ok
+test_higher_only_records_inputs_and_completes_supported (tests.test_r003_corrective.D1HigherOnlyInputs.test_higher_only_records_inputs_and_completes_supported) ... ok
+test_control_joined_modes_still_record_native_invocations (tests.test_r003_corrective.D2IndependentModeTierIsolation.test_control_joined_modes_still_record_native_invocations) ... ok
+test_control_u42_rejection_still_blocks_lower_only_completion (tests.test_r003_corrective.D2IndependentModeTierIsolation.test_control_u42_rejection_still_blocks_lower_only_completion) ... ok
+test_higher_only_has_no_lower_invocation (tests.test_r003_corrective.D2IndependentModeTierIsolation.test_higher_only_has_no_lower_invocation) ... ok
+test_isolation_survives_restart_rebuild (tests.test_r003_corrective.D2IndependentModeTierIsolation.test_isolation_survives_restart_rebuild) ... ok
+test_lower_only_has_no_higher_invocation_and_u42_still_qualifies (tests.test_r003_corrective.D2IndependentModeTierIsolation.test_lower_only_has_no_higher_invocation_and_u42_still_qualifies) ... ok
+test_control_same_goal_without_hypotheses_stays_unsupported (tests.test_r003_corrective.D3GoalBindingWithHypotheses.test_control_same_goal_without_hypotheses_stays_unsupported) ... ok
+test_descriptive_goal_is_bound_when_hypotheses_define_the_question (tests.test_r003_corrective.D3GoalBindingWithHypotheses.test_descriptive_goal_is_bound_when_hypotheses_define_the_question) ... ok
+test_joined_lower_first_coherent_supported_and_conflict_preserved (tests.test_r003_corrective.D3GoalBindingWithHypotheses.test_joined_lower_first_coherent_supported_and_conflict_preserved) ... ok
+test_control_open_evaluation_keeps_multi_entity_result (tests.test_r003_corrective.D4Neg6NoCompoundAnswerForHypothesisCase.test_control_open_evaluation_keeps_multi_entity_result) ... ok
+test_hypothesis_case_does_not_get_compound_multi_entity_answer (tests.test_r003_corrective.D4Neg6NoCompoundAnswerForHypothesisCase.test_hypothesis_case_does_not_get_compound_multi_entity_answer) ... ok
+test_neg6_end_to_end_abstains_without_conflict (tests.test_r003_corrective.D4Neg6NoCompoundAnswerForHypothesisCase.test_neg6_end_to_end_abstains_without_conflict) ... ok
+
+======================================================================
+FAIL: test_loaded_from_patched_stage_a_tree (tests.test_stage_a_negative_controls.StageACorrectiveTests.test_loaded_from_patched_stage_a_tree)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/rel/iw/run/tests/test_stage_a_negative_controls.py", line 43, in test_loaded_from_patched_stage_a_tree
+    self.assertTrue(Path(inv_mod.__file__).resolve().is_relative_to(TREE_ROOT))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 49 tests in 1.471s
+
+FAILED (failures=1)

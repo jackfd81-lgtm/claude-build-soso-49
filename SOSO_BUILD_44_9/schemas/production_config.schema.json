@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SoSo Build 44.9 Production Configuration",
+  "type": "object",
+  "required": ["build_version", "authority", "provider_mode"],
+  "additionalProperties": false,
+  "properties": {
+    "build_version": { "const": "44.9" },
+    "authority": { "const": 0 },
+    "state_dir": { "type": "string", "minLength": 1 },
+    "disposable": { "type": "boolean" },
+    "mission_id": { "type": "string", "minLength": 1 },
+    "provider_mode": {
+      "type": "string",
+      "enum": ["offline_deterministic", "live_env", "recorded_replay", "test_double"]
+    },
+    "replay_path": { "type": ["string", "null"] },
+    "strict_governance": { "const": true }
+  }
+}

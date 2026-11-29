@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "invocation-event/1.0",
+  "type": "object",
+  "required": [
+    "event_id",
+    "slot_id",
+    "case_id",
+    "revision",
+    "authority"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string"
+    },
+    "slot_id": {
+      "type": "string"
+    },
+    "case_id": {
+      "type": "string"
+    },
+    "revision": {
+      "type": "string"
+    },
+    "authority": {
+      "type": "string"
+    }
+  }
+}

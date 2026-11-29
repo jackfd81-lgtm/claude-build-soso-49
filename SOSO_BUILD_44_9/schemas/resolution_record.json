@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "resolution-record/1.0",
+  "type": "object",
+  "required": [
+    "record_id",
+    "case_id",
+    "revision",
+    "disposition",
+    "evidence_refs"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "case_id": {
+      "type": "string"
+    },
+    "revision": {
+      "type": "string"
+    },
+    "disposition": {
+      "type": "string"
+    },
+    "evidence_refs": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "verified_archives": {
+    "GEMINI_BUILD_44_9_R003_STAGE_C_R001.zip": {
+      "expected_sha256": "baa47296bd6d2fd3405643dce4a096eeb5a2dfd345d54d24c1be542fba2553ce",
+      "actual_sha256": "baa47296bd6d2fd3405643dce4a096eeb5a2dfd345d54d24c1be542fba2553ce",
+      "intact": true
+    },
+    "GEMINI_BUILD_44_9_NATIVE_L42_U42_CLOSING_GATE_R001.zip": {
+      "expected_sha256": "631372f680aa1a7d36cbd47739d30d807324cee6e4662dc8195f35b13f14a227",
+      "actual_sha256": "631372f680aa1a7d36cbd47739d30d807324cee6e4662dc8195f35b13f14a227",
+      "intact": true
+    },
+    "GEMINI_BUILD_44_9_DCF004C_RECONCILED_CLOSING_GATE_R002.zip": {
+      "expected_sha256": "5582db27397be0b4de735dfc173b66216daf93f34408b61122b8b88e43b37c50",
+      "actual_sha256": "5582db27397be0b4de735dfc173b66216daf93f34408b61122b8b88e43b37c50",
+      "intact": true
+    },
+    "GEMINI_BUILD_44_9_RECONCILED_CLOSING_GATE_R003.zip": {
+      "expected_sha256": "442c1e3c39d55ebfe7eb4cb42b3a22d5bb1a2191019e58cee6708a5fbf37c835",
+      "actual_sha256": "442c1e3c39d55ebfe7eb4cb42b3a22d5bb1a2191019e58cee6708a5fbf37c835",
+      "intact": true
+    },
+    "GEMINI_BUILD_44_9_TRUST_BOUNDARY_QUALIFICATION_R004.zip": {
+      "expected_sha256": "1c3394978f35abf190530b4b00c054af2c2d2f65ed313f1a0506e2fb22de9dc4",
+      "actual_sha256": "1c3394978f35abf190530b4b00c054af2c2d2f65ed313f1a0506e2fb22de9dc4",
+      "intact": true
+    },
+    "GEMINI_BUILD_44_9_B3_ADAPTERS_AND_R004_HARDENING_R001.zip": {
+      "expected_sha256": "1f107aa3a168d3a06f0ae259a5fb3b340c68077eab43b47d865442227f6837b6",
+      "actual_sha256": "1f107aa3a168d3a06f0ae259a5fb3b340c68077eab43b47d865442227f6837b6",
+      "intact": true
+    },
+    "GEMINI_BUILD_44_9_B3_INTEGRATION_R002.zip": {
+      "expected_sha256": "a56eddb3a1057492b4befaff55d342b5b9a170061e252880e9d041f664515faa",
+      "actual_sha256": "a56eddb3a1057492b4befaff55d342b5b9a170061e252880e9d041f664515faa",
+      "intact": true
+    },
+    "GEMINI_BUILD_44_9_DUAL_COIN_FABRIC_R001.zip": {
+      "expected_sha256": "8098ed1e40508ee7a02c28db5c1f79f694b5406e0bbb2806f9bb94ad6c77a120",
+      "actual_sha256": "8098ed1e40508ee7a02c28db5c1f79f694b5406e0bbb2806f9bb94ad6c77a120",
+      "intact": true
+    },
+    "GEMINI_BUILD_44_9_DUAL_COIN_FABRIC_R002.zip": {
+      "expected_sha256": "81b3aac62257e717b56b3aa83184ccda0168ff94126e2a818ee7817b49f63ee6",
+      "actual_sha256": "81b3aac62257e717b56b3aa83184ccda0168ff94126e2a818ee7817b49f63ee6",
+      "intact": true
+    },
+    "GEMINI_BUILD_44_9_HISTORICAL_COIN_IOU_COMPAT_R001.zip": {
+      "expected_sha256": "529dd0784c4ee96730e8112fd361ff104ae578bf7e358fc32506e27d8631c28e",
+      "actual_sha256": "529dd0784c4ee96730e8112fd361ff104ae578bf7e358fc32506e27d8631c28e",
+      "intact": true
+    },
+    "GEMINI_BUILD_44_9_DUAL_COIN_HISTORICAL_QUAL_R001.zip": {
+      "expected_sha256": "8a22fd041fb39971968c151399ff3d8a7127ef7984d91dc8d4a20ca079b12ee5",
+      "actual_sha256": "8a22fd041fb39971968c151399ff3d8a7127ef7984d91dc8d4a20ca079b12ee5",
+      "intact": true
+    },
+    "GEMINI_BUILD_44_9_DUAL_COIN_HISTORICAL_QUAL_R002.zip": {
+      "expected_sha256": "33a8d46726a9f2cf4608696dc6f8def4944e07836a729f5a0bee29f15ac2ae74",
+      "actual_sha256": "33a8d46726a9f2cf4608696dc6f8def4944e07836a729f5a0bee29f15ac2ae74",
+      "intact": true
+    },
+    "GEMINI_BUILD_44_9_PI5_ACCEPTANCE_CANDIDATE_R001.zip": {
+      "expected_sha256": "bf311a32c0cad5bf8ac878d8ce75a790ded47ca6d86f3c73d0c23e3896a6c043",
+      "actual_sha256": "bf311a32c0cad5bf8ac878d8ce75a790ded47ca6d86f3c73d0c23e3896a6c043",
+      "intact": true
+    }
+  },
+  "all_intact": true,
+  "authority": 0
+}

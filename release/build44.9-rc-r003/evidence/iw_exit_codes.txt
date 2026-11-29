@@ -1,0 +1,3 @@
+active exit=0
+verify_suite exit=1
+build43_negctl_r003 exit=1

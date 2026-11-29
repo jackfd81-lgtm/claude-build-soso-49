@@ -1,0 +1,182 @@
+{
+  "revision": "PH6-B449-MASTER-REPAIR-001",
+  "total_workstreams": 25,
+  "total_actions_tracked": 250,
+  "workstreams": [
+    {
+      "id": 1,
+      "name": "Build consolidation and source integrity",
+      "priority": "P0",
+      "status": "COMPLETED_HOST",
+      "notes": "Frozen reference preserved; canonical successor built with reproducible wheel/PYZ/manifest."
+    },
+    {
+      "id": 2,
+      "name": "Production runtime and application structure",
+      "priority": "P1",
+      "status": "COMPLETED_HOST",
+      "notes": "ProductionActionJournal extracted to dedicated module; 25 CLI subcommands verified."
+    },
+    {
+      "id": 3,
+      "name": "Action journal and evidence durability",
+      "priority": "P0",
+      "status": "COMPLETED_HOST",
+      "notes": "SRC-001..SRC-006 repaired via SQLite WAL + synchronous=FULL + BEGIN IMMEDIATE + fsync checkpoint + crash/concurrency tests (physical power-loss requires hardware)."
+    },
+    {
+      "id": 4,
+      "name": "SoSo continuity engine",
+      "priority": "P1",
+      "status": "QUALIFIED_HOST",
+      "notes": "SQLite continuity store verified with zero ResourceWarnings."
+    },
+    {
+      "id": 5,
+      "name": "SoSo Closet",
+      "priority": "P0",
+      "status": "QUALIFIED_HOST",
+      "notes": "Operational boundary and prompt-injection policy immunity tested."
+    },
+    {
+      "id": 6,
+      "name": "SoSo Suit and invoked agents",
+      "priority": "P0",
+      "status": "QUALIFIED_HOST",
+      "notes": "Deny-by-default governance gate, AUTH:0, and capability bounds verified."
+    },
+    {
+      "id": 7,
+      "name": "Lower 49 functional blocks",
+      "priority": "P1",
+      "status": "PARTIAL_QUALIFIED",
+      "notes": "All 49 Lower identities accounted for in reconciled 98-slot census; 10 bound + 39 generic-routed."
+    },
+    {
+      "id": 8,
+      "name": "Higher 49 functional blocks",
+      "priority": "P1",
+      "status": "PARTIAL_QUALIFIED",
+      "notes": "All 49 Higher identities accounted for in reconciled 98-slot census; 1 dedicated (U09) + 10 bound + 38 generic-routed."
+    },
+    {
+      "id": 9,
+      "name": "Lower-Higher communication and investigation closure",
+      "priority": "P0",
+      "status": "QUALIFIED_HOST",
+      "notes": "Lower-first/Higher-first paths, L31->U16 consumption, and U33-gate verified."
+    },
+    {
+      "id": 10,
+      "name": "Cognitive coordination and activation",
+      "priority": "P1",
+      "status": "QUALIFIED_HOST",
+      "notes": "cognitive-profile/1.0, graph-revision/1.0, 9-stage validation, pinning, replay, rollback verified."
+    },
+    {
+      "id": 11,
+      "name": "Association and competing-idea mechanisms",
+      "priority": "P1",
+      "status": "QUALIFIED_HOST",
+      "notes": "TMSG, PGB-CAP, BOHM-DRC, DISPUTED!=REFUTED, budget exhaustion -> UNRESOLVED/HOLD verified."
+    },
+    {
+      "id": 12,
+      "name": "Big49 and Small49 allocation",
+      "priority": "P0",
+      "status": "QUALIFIED_HOST",
+      "notes": "All 2,208 addresses (1,600 Big49 + 608 Small49) across 12 buckets and overflow DENY verified."
+    },
+    {
+      "id": 13,
+      "name": "CRAM-PU persistence and transaction integrity",
+      "priority": "P0",
+      "status": "QUALIFIED_HOST",
+      "notes": "HOT/WARM/COOL transitions, mirror reconciliation, and backup/restore verified."
+    },
+    {
+      "id": 14,
+      "name": "Memory retrieval, affinity and cooperation",
+      "priority": "P1",
+      "status": "QUALIFIED_HOST",
+      "notes": "selector-config/1.0, 8-step U32 audit, and 5-stage consumption tracking verified."
+    },
+    {
+      "id": 15,
+      "name": "Learning and procedural transfer",
+      "priority": "P1",
+      "status": "QUALIFIED_HOST",
+      "notes": "Independent outcome gating, source-answer stripping, and 6-condition ablation verified."
+    },
+    {
+      "id": 16,
+      "name": "GTML and semantic conservation",
+      "priority": "P1",
+      "status": "PARTIAL_QUALIFIED",
+      "notes": "Recovered GTML v0.2 kernel integrated, grammar fixes verified, semantic conservation enforced; full language qualification remains HOLD."
+    },
+    {
+      "id": 17,
+      "name": "AI provider integration and hallucination controls",
+      "priority": "P0",
+      "status": "PARTIAL_QUALIFIED",
+      "notes": "Offline deterministic & replay modes verified; live external AI provider unavailable in offline sandbox."
+    },
+    {
+      "id": 18,
+      "name": "Security, privacy and authorization",
+      "priority": "P0",
+      "status": "PARTIAL_QUALIFIED",
+      "notes": "AUTH:0, Suit grants, checkpoint integrity, and prompt-injection immunity verified; external auth/at-rest encryption remain deployment controls."
+    },
+    {
+      "id": 19,
+      "name": "Regression testing and debugging",
+      "priority": "P0",
+      "status": "COMPLETED_HOST",
+      "notes": "Focused verification expanded to 161 tests (0 warnings); Build 42 schema errors (7) fixed; remaining 63 broad-discovery legacy/pytest items fully classified."
+    },
+    {
+      "id": 20,
+      "name": "Cognitive qualification and experimental integrity",
+      "priority": "P1",
+      "status": "PARTIAL_QUALIFIED",
+      "notes": "4-arm neutral ablation verified; blind held-out physical-scale evaluation pending."
+    },
+    {
+      "id": 21,
+      "name": "Performance and resource management",
+      "priority": "P2",
+      "status": "QUALIFIED_HOST",
+      "notes": "Host O(1) SQLite journal append benchmarked; Pi 5 thermal/RAM profiling pending hardware."
+    },
+    {
+      "id": 22,
+      "name": "Raspberry Pi 5 qualification",
+      "priority": "P0",
+      "status": "PENDING_HARDWARE",
+      "notes": "ARM64 install/acceptance script, pinned requirements, and runbook delivered; physical Pi 5 execution pending hardware."
+    },
+    {
+      "id": 23,
+      "name": "Backup, recovery and operational reliability",
+      "priority": "P0",
+      "status": "QUALIFIED_HOST",
+      "notes": "backup_state/restore_state + journal verification + profile rollback verified."
+    },
+    {
+      "id": 24,
+      "name": "Documentation, APIs and release engineering",
+      "priority": "P1",
+      "status": "COMPLETED_HOST",
+      "notes": "20 required engineering outputs, manifests, wheel, PYZ, and recovery runbook delivered."
+    },
+    {
+      "id": 25,
+      "name": "PH6 compatibility and optional production enhancements",
+      "priority": "P3",
+      "status": "DEFERRED_P3",
+      "notes": "Advisory AUTH:0 boundary preserved; authoritative PH6 integration remains separate future track."
+    }
+  ]
+}

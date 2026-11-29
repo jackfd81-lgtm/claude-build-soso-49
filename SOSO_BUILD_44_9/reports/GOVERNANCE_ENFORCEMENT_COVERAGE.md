@@ -1,0 +1,5 @@
+# Governance Enforcement Coverage — Build 44.9
+
+- **Mandatory Attachment**: `ProductionRuntime` attaches `MissionGovernanceGate` (`SSG-002`, `strict_mode=True`) to `SoSoSuitRuntime` at initialization; no ungoverned Suit path is used in production execution.
+- **Verified Boundary Rules (`E-01`–`E-13`)**: Unauthorized capability substitution (`E-01`), agent/Suit/Brain policy amendment (`E-02`), out-of-range/undeclared memory writes (`E-03`), broader-over-specific overwrites without superseding evidence (`E-04`), fabricated completion (`E-05`), self-certification (`E-06`), unauthorized state transitions (`E-07`, `E-08`), private path access (`E-09`), non-live/fallback model calls (`E-10`), discarded-read credit (`E-11`), hash-chained journal tamper detection (`E-12`), and boundary bypass detection (`E-13`).
+- **Process & OS Trust Boundary**: Python-level encapsulation and `MissionGovernanceGate` enforce contract boundaries within the governed runtime process, but do not prevent arbitrary OS-level code execution by a user with shell/filesystem privileges on the host.

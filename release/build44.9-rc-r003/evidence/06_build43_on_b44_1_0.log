@@ -1,0 +1,32 @@
+# Build 44.1.0 (main a9bd6b4) tests/test_build43.py
+test_capacity_rejection_leaves_case_revision_unchanged (test_build43.CasePathTests.test_capacity_rejection_leaves_case_revision_unchanged) ... ok
+test_case_state_survives_restart_with_mode_and_hold (test_build43.CasePathTests.test_case_state_survives_restart_with_mode_and_hold) ... ok
+test_denied_agent_records_denied (test_build43.CasePathTests.test_denied_agent_records_denied) ... ok
+test_higher_only_never_invokes_lower (test_build43.HigherOnlyTests.test_higher_only_never_invokes_lower) ... ok
+test_higher_only_unresolved_records_the_missing_discriminator (test_build43.HigherOnlyTests.test_higher_only_unresolved_records_the_missing_discriminator) ... ok
+test_higher_only_follow_up_stays_terminal (test_build43.IndependentFollowUpTests.test_higher_only_follow_up_stays_terminal) ... ok
+test_higher_only_follow_up_stays_terminal_after_restart (test_build43.IndependentFollowUpTests.test_higher_only_follow_up_stays_terminal_after_restart) ... ok
+test_join_against_independent_case_fails_mode_mismatch (test_build43.IndependentFollowUpTests.test_join_against_independent_case_fails_mode_mismatch) ... ok
+test_lower_only_follow_up_stays_terminal (test_build43.IndependentFollowUpTests.test_lower_only_follow_up_stays_terminal) ... ok
+test_lower_only_follow_up_stays_terminal_after_restart (test_build43.IndependentFollowUpTests.test_lower_only_follow_up_stays_terminal_after_restart) ... ok
+test_duplicate_and_inconclusive (test_build43.JoinedHigherFirstTests.test_duplicate_and_inconclusive) ... ok
+test_expired_after_max_resumptions (test_build43.JoinedHigherFirstTests.test_expired_after_max_resumptions) ... ok
+test_no_progress_closes_unresolved (test_build43.JoinedHigherFirstTests.test_no_progress_closes_unresolved) ... ok
+test_proof_with_restart_restores_mode_hold_and_revision (test_build43.JoinedHigherFirstTests.test_proof_with_restart_restores_mode_hold_and_revision) ... ok
+test_proof_without_restart (test_build43.JoinedHigherFirstTests.test_proof_without_restart) ... ok
+test_stale_revision_rejected (test_build43.JoinedHigherFirstTests.test_stale_revision_rejected) ... ok
+test_crossing_consumed_and_higher_changes_with_lower (test_build43.JoinedLowerFirstTests.test_crossing_consumed_and_higher_changes_with_lower) ... ok
+test_unavailable_counterpart_is_unresolved_not_a_crossing (test_build43.JoinedLowerFirstTests.test_unavailable_counterpart_is_unresolved_not_a_crossing) ... ok
+test_lower_only_never_invokes_higher (test_build43.LowerOnlyTests.test_lower_only_never_invokes_higher) ... ok
+test_lower_only_unresolved_is_an_explicit_outcome (test_build43.LowerOnlyTests.test_lower_only_unresolved_is_an_explicit_outcome) ... ok
+test_baseline_precision_105_and_controller_tests_still_pass (test_build43.ModeTests.test_baseline_precision_105_and_controller_tests_still_pass) ... ok
+test_modes_are_four_and_default_is_joined_lower_first (test_build43.ModeTests.test_modes_are_four_and_default_is_joined_lower_first) ... ok
+test_no_new_numeric_assignments (test_build43.ModeTests.test_no_new_numeric_assignments) ... ok
+test_multi_input_join_waits_for_both_outputs (test_build43.MultiSlotReviewTests.test_multi_input_join_waits_for_both_outputs) ... ok
+test_multi_slot_review_preserves_conflicting_results (test_build43.MultiSlotReviewTests.test_multi_slot_review_preserves_conflicting_results) ... ok
+test_specialist_multi_slot_review_uses_l34_u33 (test_build43.MultiSlotReviewTests.test_specialist_multi_slot_review_uses_l34_u33) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.949s
+
+OK

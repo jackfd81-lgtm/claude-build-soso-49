@@ -1,0 +1,390 @@
+diff -ruN '--exclude=__pycache__' '--exclude=*.pyc' '--exclude=*.egg-info' soso_build44_9-44.9.2rc2/build040_runtime/investigation.py $WORKTREE/SOSO_BUILD_44_9/build040_runtime/investigation.py
+--- soso_build44_9-44.9.2rc2/build040_runtime/investigation.py	2026-11-27 18:00:00.000000000 -0600
++++ $WORKTREE/SOSO_BUILD_44_9/build040_runtime/investigation.py	2026-11-28 19:31:34.037363152 -0600
+@@ -156,6 +156,17 @@
+     return "LOWER" if slot_id.startswith("L") else "HIGHER"
+ 
+ 
++_INDEPENDENT_MODE_TIER = {"lower_only": "LOWER", "higher_only": "HIGHER"}
++
++
++def _is_cross_tier_checkpoint(case: dict[str, Any], slot_id: str) -> bool:
++    """R003: True when an L01/SAB governance function would cross tiers in an
++    independent mode (lower_only must not invoke Higher; higher_only must
++    not invoke Lower)."""
++    own = _INDEPENDENT_MODE_TIER.get(str(case.get("mode") or ""))
++    return own is not None and _tier(slot_id) != own
++
++
+ def _auth(case_id: str) -> dict[str, Any]:
+     # AUTH:0, as in the 42.1 brief: claims and provenance remain AUTH:0.
+     return {"authority": 0, "task_id": f"build43:{case_id}"}
+@@ -738,6 +749,22 @@
+                 "status": status, "code": code,
+                 "error": {"exception_type": type(exc).__name__, "message": str(exc)},
+             }
++        if _is_cross_tier_checkpoint(case, slot_id):
++            # R003 (D1): in an independent mode the module contract forbids
++            # invoking the other tier. The L01/L42/U42 governance function
++            # still executes and still gates the outcome exactly as before;
++            # it is recorded as a direct checkpoint call (the same pattern
++            # used for U36/U38/U39/U40/U41) instead of as a tier invocation.
++            case.setdefault("governance_checkpoints", []).append({
++                "slot_id": slot_id, "tier": _tier(slot_id), "status": status,
++                "code": code, "handler": handler,
++                "input_ref": input_ref, "output_ref": output_ref,
++                "case_revision": case["revision"], "role": role,
++                "execution_mode": "direct_checkpoint_call",
++                "reason": f"cross_tier_in_{case.get('mode')}",
++                "result_summary": _summarize(out.get("result")) if status == "OK" else None,
++            })
++            return out
+         self._record_event(
+             case, slot_id=slot_id, input_ref=input_ref,
+             output_ref=output_ref, disposition=disposition,
+@@ -2104,8 +2131,10 @@
+             case["resume_point"] = "sab_u42_closing_gate:u42-failed"
+             return False
+         u42 = u42_out["result"]
+-        case.setdefault("sab_reviews", {})["L42"] = {**l42, "execution_mode": "native_slot_invocation"}
+-        case["sab_reviews"]["U42"] = {**u42, "execution_mode": "native_slot_invocation"}
++        case.setdefault("sab_reviews", {})["L42"] = {**l42, "execution_mode": (
++            "direct_checkpoint_call" if _is_cross_tier_checkpoint(case, "L42") else "native_slot_invocation")}
++        case["sab_reviews"]["U42"] = {**u42, "execution_mode": (
++            "direct_checkpoint_call" if _is_cross_tier_checkpoint(case, "U42") else "native_slot_invocation")}
+         if not u42.get("qualified_for_completion", False):
+             if u42.get("lifecycle") == "HOLD":
+                 case["status"] = "HOLD"
+@@ -2786,6 +2815,12 @@
+ 
+     def _mode_higher_only(self, case: dict[str, Any], hypotheses: dict[str, Any],
+                           observed: dict[str, Any]) -> dict[str, Any]:
++        # R003 (D2): record what Higher was given, as the joined modes do, so
++        # the L42 closing gate evaluates the inputs this route actually used.
++        if hypotheses:
++            case["inputs"]["hypotheses"] = hypotheses
++        if observed:
++            case["inputs"]["observed"] = observed
+         relevant = case["inputs"].get("accepted_rows", [])
+         # Memory cooperation (stage 2): prior records apply to the
+         # relevant rows here, as they do to observations in the Lower
+diff -ruN '--exclude=__pycache__' '--exclude=*.pyc' '--exclude=*.egg-info' soso_build44_9-44.9.2rc2/build040_runtime/version.py $WORKTREE/SOSO_BUILD_44_9/build040_runtime/version.py
+--- soso_build44_9-44.9.2rc2/build040_runtime/version.py	2026-11-27 18:00:00.000000000 -0600
++++ $WORKTREE/SOSO_BUILD_44_9/build040_runtime/version.py	2026-11-28 19:32:42.277443779 -0600
+@@ -1,17 +1,18 @@
+ # AI Identity: Gemini | Provider: Google | Model: MODEL VERSION UNVERIFIED
+ # Assigned Role: Primary Implementation Engineer | Project: PH6 / SoSo / Lower49 / Higher49
+-# Build: PH6-B449-RC-R002 | Date: 2026-11-28 | Document Type: Implementation | Authority: ZERO
+-"""Gemini's Build 44.9 — Complete Release Candidate R002 version, revision, and architectural constants."""
++# Build: PH6-B449-RC-R003 | Date: 2026-11-29 | Document Type: Implementation | Authority: ZERO
++# R003 corrective revision by Claude (Anthropic, claude-opus-5-5); R002 by Gemini.
++"""Gemini's Build 44.9 — Release Candidate R003 (corrective) version, revision, and architectural constants."""
+ from __future__ import annotations
+ 
+ BUILD_VERSION = "44.9"
+ PACKAGE_VERSION = "44.9.0"
+-WHEEL_VERSION = "44.9.2rc2"
++WHEEL_VERSION = "44.9.2rc3"
+ RELEASE_DESIGNATION = "Gemini's Build 44.9"
+-CORRECTIVE_RELEASE = "Complete Release Candidate R002"
+-PRODUCTION_REVISION = "PH6-B449-RC-R002"
+-INTEGRATION_BUILD = "44.9-rc-r002"
+-MANIFEST_IDENTITY = "PH6-B449-RC-R002-MANIFEST-V1"
++CORRECTIVE_RELEASE = "Release Candidate R003 (corrective, supersedes R002)"
++PRODUCTION_REVISION = "PH6-B449-RC-R003"
++INTEGRATION_BUILD = "44.9-rc-r003"
++MANIFEST_IDENTITY = "PH6-B449-RC-R003-MANIFEST-V1"
+ AUTHORITY = 0
+ LOWER49_SLOTS = 49
+ HIGHER49_SLOTS = 49
+diff -ruN '--exclude=__pycache__' '--exclude=*.pyc' '--exclude=*.egg-info' soso_build44_9-44.9.2rc2/deploy/pi5_arm64/install_and_accept_pi5.sh $WORKTREE/SOSO_BUILD_44_9/deploy/pi5_arm64/install_and_accept_pi5.sh
+--- soso_build44_9-44.9.2rc2/deploy/pi5_arm64/install_and_accept_pi5.sh	2026-11-27 18:00:00.000000000 -0600
++++ $WORKTREE/SOSO_BUILD_44_9/deploy/pi5_arm64/install_and_accept_pi5.sh	2026-11-28 19:33:08.917478975 -0600
+@@ -1,34 +1,47 @@
+ #!/usr/bin/env bash
+-# AI Identity: Gemini | Provider: Google | Model: MODEL VERSION UNVERIFIED
+-# Assigned Role: Primary Implementation Engineer | Project: PH6 / SoSo / Lower49 / Higher49
+-# Build: PH6-B449-RC-R002 | Date: 2026-11-28 | Document Type: Safe Candidate-Specific Pi 5 Installer | Authority: ZERO
+-# Physical Pi 5 remains NOT_RUN until executed on actual ARM64 hardware.
++# AI Identity: Claude | Provider: Anthropic | Model: claude-opus-5-5
++# Assigned Role: Corrective implementation engineer | Project: PH6 / SoSo / Lower49 / Higher49
++# Build: PH6-B449-RC-R003 | Date: 2026-11-29 | Document Type: In-package Pi 5 Offline Installer | Authority: ZERO
++# Derived from Gemini's R002 installer. Physical Pi 5 remains NOT_RUN until executed on ARM64 hardware.
+ # SAFETY INVARIANT: Never deletes any existing installation or acknowledged persisted state.
++#
++# This copy ships inside the wheel, so it cannot pin its own wheel hash. The
++# expected bundle SHA-256 is therefore a MANDATORY argument (no default, no
++# skip); once the bundle matches, the wheel is verified against the bundle's
++# SHA256SUMS.txt. The standalone release installer (Install_Pi5_B449_Rc_R003.sh)
++# pins both hashes and needs no hash argument.
++#
++# Usage: install_and_accept_pi5.sh <RELEASE_ZIP> <EXPECTED_ZIP_SHA256> [INSTALL_BASE]
+ set -euo pipefail
+ 
+-RELEASE_ID="PH6-B449-RC-R002"
+-EXPECTED_WHEEL_NAME="soso_build44_9-44.9.2rc2-py3-none-any.whl"
+-EXPECTED_WHEEL_SHA256="${EXPECTED_WHEEL_SHA256:-__PINNED_WHEEL_SHA256__}"
++readonly RELEASE_ID="PH6-B449-RC-R003"
++readonly EXPECTED_WHEEL_NAME="soso_build44_9-44.9.2rc3-py3-none-any.whl"
+ 
+-RELEASE_ZIP="${1:-GEMINI_BUILD_44_9_COMPLETE_RELEASE_CANDIDATE_R002.zip}"
+-EXPECTED_ZIP_SHA256="${2:-}"
++if [[ $# -lt 2 ]]; then
++  echo "Usage: $0 <RELEASE_ZIP> <EXPECTED_ZIP_SHA256> [INSTALL_BASE]" >&2
++  exit 1
++fi
++RELEASE_ZIP="$1"
++EXPECTED_ZIP_SHA256="$2"
+ INSTALL_BASE="${3:-$HOME/soso-releases}"
+ INSTALL_ROOT="${INSTALL_BASE}/${RELEASE_ID}"
+ VENV_DIR="${INSTALL_ROOT}/venv"
+ 
+-# 1. Verify required commands
+-for cmd in python3 sha256sum unzip mktemp uname; do
++if [[ ! "$EXPECTED_ZIP_SHA256" =~ ^[0-9a-f]{64}$ ]]; then
++  echo "ERROR: EXPECTED_ZIP_SHA256 must be 64 lowercase hex characters." >&2
++  exit 1
++fi
++
++for cmd in python3 sha256sum unzip mktemp uname awk; do
+   command -v "$cmd" >/dev/null || { echo "ERROR: Missing required command: $cmd" >&2; exit 2; }
+ done
+ 
+-# 2. Verify ARM64 architecture (fail closed on non-ARM64)
+ ARCH="$(uname -m)"
+ if [[ "$ARCH" != "aarch64" ]]; then
+   echo "ERROR: Unsupported architecture '$ARCH'. This installer requires Raspberry Pi 5 ARM64 (aarch64)." >&2
+   exit 3
+ fi
+ 
+-# 3. Verify Python >= 3.10 compatibility
+ python3 - << 'PYCHK'
+ import sys
+ if sys.version_info < (3, 10):
+@@ -36,24 +49,21 @@
+ print(f"Python check OK: {sys.version.split()[0]}")
+ PYCHK
+ 
+-# 4. Verify release archive exists & matches expected SHA-256 (if provided)
+ if [[ ! -f "$RELEASE_ZIP" ]]; then
+   echo "ERROR: Release archive not found: $RELEASE_ZIP" >&2
+   exit 4
+ fi
+ ACTUAL_ZIP_SHA="$(sha256sum "$RELEASE_ZIP" | awk '{print $1}')"
+-if [[ -n "$EXPECTED_ZIP_SHA256" && "$ACTUAL_ZIP_SHA" != "$EXPECTED_ZIP_SHA256" ]]; then
++if [[ "$ACTUAL_ZIP_SHA" != "$EXPECTED_ZIP_SHA256" ]]; then
+   echo "ERROR: Release archive SHA-256 mismatch! expected=$EXPECTED_ZIP_SHA256 actual=$ACTUAL_ZIP_SHA" >&2
+   exit 5
+ fi
+ 
+-# 5. SAFETY: Refuse to delete or overwrite any existing installation or persisted state!
+ if [[ -e "$INSTALL_ROOT" ]]; then
+   echo "ERROR: Target installation already exists at '$INSTALL_ROOT'. Refusing to delete or overwrite existing installation/state." >&2
+   exit 6
+ fi
+ 
+-# 6. Extract to disposable staging dir, verify SHA256SUMS.txt and exact wheel identity + SHA-256
+ STAGE_DIR="$(mktemp -d)"
+ ACCEPT_TMP="$(mktemp -d)"
+ cleanup() {
+@@ -69,19 +79,18 @@
+   echo "ERROR: Expected wheel '$EXPECTED_WHEEL_NAME' not found in archive." >&2
+   exit 7
+ fi
++LISTED_WHEEL_SHA="$(awk -v n="$EXPECTED_WHEEL_NAME" '$2 == n {print $1}' "${STAGE_DIR}/SHA256SUMS.txt")"
+ ACTUAL_WHEEL_SHA="$(sha256sum "$WHEEL_PATH" | awk '{print $1}')"
+-if [[ "$EXPECTED_WHEEL_SHA256" != "__PINNED_WHEEL_SHA256__" && "$ACTUAL_WHEEL_SHA" != "$EXPECTED_WHEEL_SHA256" ]]; then
+-  echo "ERROR: Wheel SHA-256 mismatch! expected=$EXPECTED_WHEEL_SHA256 actual=$ACTUAL_WHEEL_SHA" >&2
++if [[ -z "$LISTED_WHEEL_SHA" || "$ACTUAL_WHEEL_SHA" != "$LISTED_WHEEL_SHA" ]]; then
++  echo "ERROR: Wheel SHA-256 not listed or mismatched in bundle SHA256SUMS.txt (listed='$LISTED_WHEEL_SHA' actual=$ACTUAL_WHEEL_SHA)" >&2
+   exit 8
+ fi
+ 
+-# 7. Create fresh versioned installation directory & offline venv (no deletions of prior installs)
+ mkdir -p "$INSTALL_ROOT"
+ cp "$WHEEL_PATH" "${INSTALL_ROOT}/${EXPECTED_WHEEL_NAME}"
+ python3 -m venv "$VENV_DIR"
+ "${VENV_DIR}/bin/pip" install --no-index --no-deps "${INSTALL_ROOT}/${EXPECTED_WHEEL_NAME}"
+ 
+-# 8. Acceptance check strictly in disposable temp directory outside any source tree
+ (
+   cd "$ACCEPT_TMP"
+   unset PYTHONPATH
+@@ -90,8 +99,8 @@
+ import tempfile
+ from build040_runtime import version, dual_coin_fabric, historical_coin_iou_compat, standalone
+ 
+-assert version.PRODUCTION_REVISION == "PH6-B449-RC-R002", version.PRODUCTION_REVISION
+-assert version.WHEEL_VERSION == "44.9.2rc2", version.WHEEL_VERSION
++assert version.PRODUCTION_REVISION == "PH6-B449-RC-R003", version.PRODUCTION_REVISION
++assert version.WHEEL_VERSION == "44.9.2rc3", version.WHEEL_VERSION
+ assert "site-packages" in dual_coin_fabric.__file__, dual_coin_fabric.__file__
+ assert "site-packages" in historical_coin_iou_compat.__file__, historical_coin_iou_compat.__file__
+ 
+@@ -103,7 +112,7 @@
+         assert getattr(eng, "coin_enabled", False) is False, "COIN Fabric must stay disabled by default!"
+     finally:
+         ctx.__exit__(None, None, None)
+-print("PI5_RC_R002_ACCEPTANCE_OK:", version.PRODUCTION_REVISION, version.WHEEL_VERSION, dual_coin_fabric.__file__)
++print("PI5_RC_R003_ACCEPTANCE_OK:", version.PRODUCTION_REVISION, version.WHEEL_VERSION, dual_coin_fabric.__file__)
+ PYACC
+ )
+ echo "Safe offline installation and disposable acceptance check succeeded for ${RELEASE_ID} at ${INSTALL_ROOT}."
+diff -ruN '--exclude=__pycache__' '--exclude=*.pyc' '--exclude=*.egg-info' soso_build44_9-44.9.2rc2/pyproject.toml $WORKTREE/SOSO_BUILD_44_9/pyproject.toml
+--- soso_build44_9-44.9.2rc2/pyproject.toml	2026-11-27 18:00:00.000000000 -0600
++++ $WORKTREE/SOSO_BUILD_44_9/pyproject.toml	2026-11-28 19:32:42.277443779 -0600
+@@ -4,8 +4,8 @@
+ 
+ [project]
+ name = "soso-build44-9"
+-version = "44.9.2rc2"
+-description = "Gemini's Build 44.9 — Complete Release Candidate R002 (PH6 / SoSo / Lower49 / Higher49)"
++version = "44.9.2rc3"
++description = "Gemini's Build 44.9 — Release Candidate R003 (corrective) (PH6 / SoSo / Lower49 / Higher49)"
+ requires-python = ">=3.10"
+ dependencies = []
+ 
+diff -ruN '--exclude=__pycache__' '--exclude=*.pyc' '--exclude=*.egg-info' soso_build44_9-44.9.2rc2/tests/test_build43.py $WORKTREE/SOSO_BUILD_44_9/tests/test_build43.py
+--- soso_build44_9-44.9.2rc2/tests/test_build43.py	2026-11-27 18:00:00.000000000 -0600
++++ $WORKTREE/SOSO_BUILD_44_9/tests/test_build43.py	2026-11-28 19:31:34.149363272 -0600
+@@ -104,7 +104,10 @@
+                 tiers = {i["tier"] for i in case["invocations"]}
+                 self.assertEqual(tiers, {"LOWER"})
+                 slots = [i["slot_id"] for i in case["invocations"]]
+-                self.assertEqual(slots, ["L03", "L04", "L16", "L22", "L17", "L18", "L31"])
++                # R003: Build 44.9 adds same-tier L01 goal binding before the
++                # route and L42 closing-state production after it; U42 runs as
++                # a cross-tier checkpoint (tests/test_r003_mode_isolation.py).
++                self.assertEqual(slots, ["L01", "L03", "L04", "L16", "L22", "L17", "L18", "L31", "L42"])
+ 
+     def test_lower_only_unresolved_is_an_explicit_outcome(self):
+         with tempfile.TemporaryDirectory() as tmp:
+diff -ruN '--exclude=__pycache__' '--exclude=*.pyc' '--exclude=*.egg-info' soso_build44_9-44.9.2rc2/tests/test_r003_mode_isolation.py $WORKTREE/SOSO_BUILD_44_9/tests/test_r003_mode_isolation.py
+--- soso_build44_9-44.9.2rc2/tests/test_r003_mode_isolation.py	1969-12-31 18:00:00.000000000 -0600
++++ $WORKTREE/SOSO_BUILD_44_9/tests/test_r003_mode_isolation.py	2026-11-28 19:30:53.589323090 -0600
+@@ -0,0 +1,125 @@
++# AI Identity: Claude | Provider: Anthropic | Model: claude-opus-5-5
++# Assigned Role: Corrective implementation engineer | Project: PH6 / SoSo / Lower49 / Higher49
++# Build: PH6-B449-RC-R003 | Date: 2026-11-29 | Document Type: Regression tests | Authority: ZERO
++"""R003 regression tests for the R002 defects found by tests/test_build43.
++
++D1  lower_only recorded a HIGHER-tier invocation (U42 closing review) and
++    higher_only recorded LOWER-tier invocations (L01 goal binding, L42
++    closing state). The module contract says: lower_only -- Higher is never
++    invoked; higher_only -- Lower is never invoked.
++D2  higher_only did not record the hypotheses/observed it was given in
++    case["inputs"], so the L42 semantic closing gate blocked every legitimate
++    higher_only SUPPORTED decision with
++    ``higher_only_missing_hypotheses_or_observed`` and downgraded it to ABSTAIN.
++
++Each test also checks that the closing gate still ran and still governs the
++outcome (it is not bypassed), and that joined modes are unchanged.
++"""
++import copy
++import secrets
++import sys
++import tempfile
++import unittest
++from pathlib import Path
++
++sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
++
++from build040_runtime.investigation import Investigation, case_block_id  # noqa: E402
++from build040_runtime.standalone import local_runtime  # noqa: E402
++
++ADMIN = secrets.token_hex(24)
++AGENT = "L01"
++TOX = {
++    "med:early": {"discipline": "medical", "key": "tox_screen", "value": "negative"},
++    "med:late": {"discipline": "medical", "key": "tox_screen", "value": "positive_opioid"},
++}
++HYP = {"H1": {"tox_screen": "negative"}, "H2": {"tox_screen": "positive_opioid"}}
++CONTRA = [
++    {"source": "s1", "subject": "dog", "predicate": "state", "value": "awake",
++     "scope": "default", "event": "2026-01-01T00:00:00Z"},
++    {"source": "s2", "subject": "dog", "predicate": "state", "value": "asleep",
++     "scope": "default", "event": "2026-01-01T00:00:00Z"},
++]
++COHERENT = [dict(CONTRA[0])]
++
++
++def _inv(closet, n_blocks=4):
++    for i in range(n_blocks):
++        closet.suit.adapter.controller.register_block_owner(case_block_id(i), AGENT, ADMIN)
++    closet.suit.authorize_agent(
++        AGENT, {"memory.read", "memory.write", "task.run"},
++        allowed_block_ids={case_block_id(i) for i in range(n_blocks)},
++        max_payload_bytes=65536)
++    return Investigation(closet, AGENT)
++
++
++def _checkpoint_slots(case):
++    return [c["slot_id"] for c in case.get("governance_checkpoints") or []]
++
++
++class R003ModeIsolation(unittest.TestCase):
++    def test_d1_lower_only_records_no_higher_invocation_and_gate_still_runs(self):
++        with tempfile.TemporaryDirectory() as tmp, local_runtime(Path(tmp), ADMIN) as (_c, closet, _l):
++            inv = _inv(closet)
++            inv.start_case("r3-lo", mode="lower_only", goal="order the dog state",
++                           evidence_snapshot={}, scope=["dog"])
++            case = inv.execute_mode("r3-lo", observations=copy.deepcopy(CONTRA))
++            self.assertEqual({i["tier"] for i in case["invocations"]}, {"LOWER"})
++            self.assertEqual(case["status"], "COMPLETED")
++            self.assertEqual(case["decision"]["status"], "CONFLICT")
++            # U42 still qualified the closure, as a recorded cross-tier checkpoint.
++            self.assertIn("U42", _checkpoint_slots(case))
++            self.assertIn("L42", [i["slot_id"] for i in case["invocations"]])
++            self.assertEqual(case["sab_reviews"]["U42"]["execution_mode"], "direct_checkpoint_call")
++            self.assertIn("qualified_for_completion", case["sab_reviews"]["U42"])
++
++    def test_d1_d2_higher_only_supported_without_lower_invocation(self):
++        with tempfile.TemporaryDirectory() as tmp, local_runtime(Path(tmp), ADMIN) as (_c, closet, _l):
++            inv = _inv(closet)
++            inv.start_case("r3-ho", mode="higher_only", goal="decide the tox explanation",
++                           evidence_snapshot=copy.deepcopy(TOX), scope=["tox_screen"])
++            case = inv.execute_mode("r3-ho", hypotheses=copy.deepcopy(HYP),
++                                    observed={"tox_screen": "positive_opioid"})
++            self.assertEqual({i["tier"] for i in case["invocations"]}, {"HIGHER"})
++            self.assertEqual(case["status"], "COMPLETED")
++            self.assertEqual(case["decision"]["status"], "SUPPORTED")
++            self.assertEqual(case["decision"]["answer"], "H2")
++            self.assertEqual(case["inputs"]["hypotheses"], HYP)
++            self.assertEqual(sorted(_checkpoint_slots(case)), ["L01", "L42"])
++            self.assertTrue(case["goal_contract"]["goal_bound"])
++            l42 = case["sab_reviews"]["L42"]["semantic_closing_assessment"]
++            self.assertEqual(l42["blocking_reasons"], [])
++
++    def test_d2_gate_still_blocks_higher_only_without_observed(self):
++        # The fix must not let higher_only bypass the gate: no observed value
++        # -> no unique candidate -> not SUPPORTED/COMPLETED.
++        with tempfile.TemporaryDirectory() as tmp, local_runtime(Path(tmp), ADMIN) as (_c, closet, _l):
++            inv = _inv(closet)
++            inv.start_case("r3-ho2", mode="higher_only", goal="decide the tox explanation",
++                           evidence_snapshot=copy.deepcopy(TOX), scope=["tox_screen"])
++            case = inv.execute_mode("r3-ho2", hypotheses=copy.deepcopy(HYP), observed={})
++            self.assertEqual(case["status"], "UNRESOLVED")
++            self.assertNotEqual(case["decision"]["status"], "SUPPORTED")
++            self.assertEqual({i["tier"] for i in case["invocations"]}, {"HIGHER"})
++
++    def test_joined_lower_first_unchanged_native_invocations_and_crossing(self):
++        with tempfile.TemporaryDirectory() as tmp, local_runtime(Path(tmp), ADMIN) as (_c, closet, _l):
++            inv = _inv(closet)
++            inv.start_case("r3-jlf", mode="joined_lower_first", goal="determine the dog state",
++                           evidence_snapshot=copy.deepcopy(TOX), scope=["tox_screen"],
++                           hypotheses=copy.deepcopy(HYP), observed={})
++            case = inv.execute_mode("r3-jlf", observations=copy.deepcopy(COHERENT),
++                                    hypotheses=copy.deepcopy(HYP), observed={})
++            self.assertEqual(case["status"], "COMPLETED")
++            self.assertEqual(case["decision"]["status"], "SUPPORTED")
++            self.assertEqual(sorted(case["decision"].get("presented_sources", {})), ["s1"])
++            slots = [i["slot_id"] for i in case["invocations"]]
++            for s in ("L01", "L42", "U42", "L31", "U16"):
++                self.assertIn(s, slots)
++            self.assertEqual(_checkpoint_slots(case), [])
++            joins = [j for j in case["joins"] if j["direction"] == "LOWER_TO_HIGHER"]
++            self.assertEqual([j["status"] for j in joins], ["CONSUMED"])
++
++
++if __name__ == "__main__":
++    unittest.main()

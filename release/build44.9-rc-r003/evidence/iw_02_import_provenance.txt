@@ -1,0 +1,58 @@
+{
+ "build040_runtime": {
+  "file": "$SCRATCH/rel/iw/venv/lib/python3.13/site-packages/build040_runtime/__init__.py",
+  "site_packages": true,
+  "sha256": "89e5dbdf49f0231de99a47ca43f83bb51f9a18e275831330a7cb3be85a145004"
+ },
+ "build040_runtime.investigation": {
+  "file": "$SCRATCH/rel/iw/venv/lib/python3.13/site-packages/build040_runtime/investigation.py",
+  "site_packages": true,
+  "sha256": "2cef62a9843f6423c11625912c97455434bb35bce4998d05ed0848958e0c8f6e"
+ },
+ "build040_runtime.dual_coin_fabric": {
+  "file": "$SCRATCH/rel/iw/venv/lib/python3.13/site-packages/build040_runtime/dual_coin_fabric.py",
+  "site_packages": true,
+  "sha256": "a3031a40f60411cce28bbbf5414b807b98a557f35ce4ed4a6d87a810e7886b3a"
+ },
+ "build040_runtime.historical_coin_iou_compat": {
+  "file": "$SCRATCH/rel/iw/venv/lib/python3.13/site-packages/build040_runtime/historical_coin_iou_compat.py",
+  "site_packages": true,
+  "sha256": "6aba7597acd1fede2027eee87dd8a795d98dfca2a2e102b0d192a9dbde9db8b6"
+ },
+ "contract.functions025": {
+  "file": "$SCRATCH/rel/iw/venv/lib/python3.13/site-packages/contract/functions025.py",
+  "site_packages": true,
+  "sha256": "715a405c80f0c22b46b00763c1795293898e91718522b9de9630afbae9aa6311"
+ },
+ "contract.historical_cognitive_ops": {
+  "file": "$SCRATCH/rel/iw/venv/lib/python3.13/site-packages/contract/historical_cognitive_ops.py",
+  "site_packages": true,
+  "sha256": "fd6427238407f71a00a34070306340e83da0274957573188df7f479be3325324"
+ },
+ "contract.sab_metacognition": {
+  "file": "$SCRATCH/rel/iw/venv/lib/python3.13/site-packages/contract/sab_metacognition.py",
+  "site_packages": true,
+  "sha256": "087b49f45605875750067505515e58be22f22939b9ed19849e04d228e745787a"
+ },
+ "crampu": {
+  "file": "$SCRATCH/rel/iw/venv/lib/python3.13/site-packages/crampu/__init__.py",
+  "site_packages": true,
+  "sha256": "8c18aceece641938c78fb36103562dbabe7a2876bd52045e5bd5d1c5df4d1367"
+ },
+ "soso_app": {
+  "file": "$SCRATCH/rel/iw/venv/lib/python3.13/site-packages/soso_app.py",
+  "site_packages": true,
+  "sha256": "a45a48c54dfdeec33f9b6dd3b3bb6ae65cf45b4e6be9ff5711a1ef99d7a132f3"
+ },
+ "verify_build44_9": {
+  "file": "$SCRATCH/rel/iw/venv/lib/python3.13/site-packages/verify_build44_9.py",
+  "site_packages": true,
+  "sha256": "91f6f494538b882d8cdf38ed1bd11e2be0b06fb69fb823bf32225e9addb3b547"
+ },
+ "_version": {
+  "PRODUCTION_REVISION": "PH6-B449-RC-R003",
+  "WHEEL_VERSION": "44.9.2rc3",
+  "MANIFEST_IDENTITY": "PH6-B449-RC-R003-MANIFEST-V1",
+  "AUTHORITY": 0
+ }
+}

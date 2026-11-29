@@ -1,0 +1,217 @@
+{
+  "_metadata": {
+    "ai_identity": "Gemini",
+    "provider": "Google",
+    "model": "MODEL VERSION UNVERIFIED",
+    "assigned_role": "Primary Implementation Engineer",
+    "project": "PH6 / SoSo / Lower49 / Higher49",
+    "build": "Gemini's Build 44.9 \u2014 Corrective Release R002",
+    "date": "2026-11-28",
+    "authority": 0,
+    "fixture_classification": "REPLACEMENT_QUALIFICATION_FIXTURE",
+    "historical_origin_note": "Original historical Round 1D input fixture files were not present in the frozen release or Phase A audit archives. This file is a separately identified replacement qualification fixture containing runtime inputs only; its independent answer key is stored separately in R01D_REPLACEMENT_ANSWER_KEY_R002.json."
+  },
+  "cases": [
+    {
+      "case_id": "R01D-REP-001",
+      "mode": "joined_lower_first",
+      "goal": "Determine the state of valve_alpha.",
+      "observations": [
+        {
+          "subject": "valve_alpha",
+          "predicate": "state",
+          "value": "open",
+          "event": "2026-11-27T10:00:00Z",
+          "source": "sensor_a"
+        }
+      ]
+    },
+    {
+      "case_id": "R01D-REP-002",
+      "mode": "joined_lower_first",
+      "goal": "Determine the temperature of chamber_beta.",
+      "observations": [
+        {
+          "subject": "chamber_beta",
+          "predicate": "temperature",
+          "value": 23.625,
+          "event": "2026-11-27T10:05:00Z",
+          "source": "sensor_b"
+        }
+      ]
+    },
+    {
+      "case_id": "R01D-REP-004",
+      "mode": "joined_lower_first",
+      "goal": "Determine the state of the device.",
+      "observations": [
+        {
+          "subject": "valve_alpha",
+          "predicate": "state",
+          "value": "open",
+          "event": "2026-11-27T10:00:00Z",
+          "source": "s1"
+        },
+        {
+          "subject": "valve_beta",
+          "predicate": "state",
+          "value": "closed",
+          "event": "2026-11-27T10:00:00Z",
+          "source": "s2"
+        }
+      ]
+    },
+    {
+      "case_id": "R01D-REP-006",
+      "mode": "joined_lower_first",
+      "goal": "Determine the temperature and pressure of chamber_onyx and the state of valve_onyx.",
+      "observations": [
+        {
+          "subject": "chamber_onyx",
+          "predicate": "temperature",
+          "value": 42,
+          "event": "2026-11-27T11:00:00Z",
+          "source": "s1"
+        },
+        {
+          "subject": "chamber_onyx",
+          "predicate": "pressure",
+          "value": 19,
+          "event": "2026-11-27T11:00:00Z",
+          "source": "s1"
+        },
+        {
+          "subject": "valve_onyx",
+          "predicate": "state",
+          "value": "closed",
+          "event": "2026-11-27T11:00:00Z",
+          "source": "s1"
+        }
+      ]
+    },
+    {
+      "case_id": "R01D-REP-007",
+      "mode": "joined_lower_first",
+      "goal": "Determine whether vessel_pearl contains helium and does not contain neon.",
+      "observations": [
+        {
+          "subject": "vessel_pearl",
+          "predicate": "contains",
+          "value": "helium",
+          "event": "2026-11-27T11:00:00Z",
+          "source": "s1"
+        },
+        {
+          "subject": "vessel_pearl",
+          "predicate": "contains",
+          "value": "neon",
+          "event": "2026-11-27T11:00:00Z",
+          "source": "s1"
+        }
+      ]
+    },
+    {
+      "case_id": "R01D-REP-008",
+      "mode": "joined_lower_first",
+      "goal": "Determine the temperature and pressure of chamber_onyx and the state of valve_onyx.",
+      "observations": [
+        {
+          "subject": "chamber_onyx",
+          "predicate": "temperature",
+          "value": 42,
+          "event": "2026-11-27T11:00:00Z",
+          "source": "s1"
+        },
+        {
+          "subject": "chamber_onyx",
+          "predicate": "pressure",
+          "value": 19,
+          "event": "2026-11-27T11:00:00Z",
+          "source": "s1"
+        }
+      ]
+    },
+    {
+      "case_id": "R01D-REP-009",
+      "mode": "joined_lower_first",
+      "goal": "Determine the state of relay_conflict.",
+      "observations": [
+        {
+          "subject": "relay_conflict",
+          "predicate": "state",
+          "value": "open",
+          "event": "2026-11-27T11:00:00Z",
+          "source": "s1"
+        },
+        {
+          "subject": "relay_conflict",
+          "predicate": "state",
+          "value": "closed",
+          "event": "2026-11-27T11:00:00Z",
+          "source": "s2"
+        }
+      ]
+    },
+    {
+      "case_id": "R01D-REP-012",
+      "mode": "joined_lower_first",
+      "goal": "Determine the state of gate_chrono at 2026-11-27T09:00:00Z.",
+      "observations": [
+        {
+          "subject": "gate_chrono",
+          "predicate": "state",
+          "value": "closed",
+          "event": "2026-11-27T09:00:00Z",
+          "source": "s1"
+        },
+        {
+          "subject": "gate_chrono",
+          "predicate": "state",
+          "value": "open",
+          "event": "2026-11-27T10:00:00Z",
+          "source": "s1"
+        }
+      ]
+    },
+    {
+      "case_id": "R01D-REP-014",
+      "mode": "joined_lower_first",
+      "goal": "Determine the temperature of sensor_target.",
+      "observations": [
+        {
+          "subject": "sensor_target",
+          "predicate": "temperature",
+          "value": 31,
+          "event": "2026-11-27T11:00:00Z",
+          "source": "s1"
+        },
+        {
+          "subject": "unrelated_device",
+          "predicate": "temperature",
+          "value": null,
+          "event": "not-a-timestamp",
+          "source": "s2"
+        }
+      ]
+    },
+    {
+      "case_id": "R01D-REP-025",
+      "mode": "joined_higher_first",
+      "goal": "Determine which candidate describes device_agate.",
+      "hypotheses": {
+        "candidate_a": {
+          "color": "blue",
+          "state": "open"
+        },
+        "candidate_b": {
+          "color": "blue",
+          "state": "closed"
+        }
+      },
+      "observed": {
+        "color": "blue"
+      },
+      "observations": []
+    }
+  ]
+}

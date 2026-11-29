@@ -1,0 +1,3 @@
+coin_enabled_default: False
+higher_fabric_configured_default: False
+b3_scheduler.recommend enabled default: False

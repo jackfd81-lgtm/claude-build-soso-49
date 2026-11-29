@@ -1,0 +1,13 @@
+{
+  "ai_identity": "Gemini",
+  "provider": "Google",
+  "model": "MODEL VERSION UNVERIFIED",
+  "assigned_role": "Primary Implementation Engineer",
+  "project": "PH6 / SoSo / Lower49 / Higher49",
+  "build": "PH6-B449-RC-R002 (44.9.2rc2)",
+  "date": "2026-11-28",
+  "authority": 0,
+  "canonical_activation": "DISABLED",
+  "physical_pi5": "NOT_RUN",
+  "production": "WITHHELD"
+}

@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soso-build44-9"
+version = "44.9.2rc3"
+description = "Gemini's Build 44.9 — Release Candidate R003 (corrective) (PH6 / SoSo / Lower49 / Higher49)"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+soso-app = "soso_app:main"
+
+[tool.setuptools]
+py-modules = [
+    "muse024",
+    "soso_app",
+    "realcog_cli",
+    "build44_3_advisory_adapter",
+    "verify_build44_9",
+]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = [
+    "build040_runtime*",
+    "contract*",
+    "crampu*",
+    "realcog*",
+    "suit61*",
+    "sososuit42*",
+    "eval025*",
+    "eval026*",
+    "eval061*",
+    "deploy*",
+]
+
+[tool.setuptools.package-data]
+"*" = ["*.json", "*.md", "*.sh", "*.txt", "fixtures/*.json", "pi5_arm64/*"]

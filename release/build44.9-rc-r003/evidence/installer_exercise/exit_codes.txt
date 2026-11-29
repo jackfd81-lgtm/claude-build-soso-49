@@ -1,0 +1,12 @@
+bundle under test: d1c199c4d4649abfce9632a0dbb7377c7d2f00d69f5f1b9b3b0023498bed0e6b
+S1_standalone_ok exit=0
+S2_standalone_existing exit=6
+S3_standalone_tampered exit=5
+S4_standalone_hash_as_arg2 exit=1
+S5_standalone_missing_zip exit=4
+S6_standalone_r002_style_3args exit=1
+P1_inpkg_ok exit=0
+P2_inpkg_no_hash exit=1
+P3_inpkg_wrong_hash exit=5
+P4_inpkg_inner_tamper exit=7
+P5_inpkg_existing exit=6

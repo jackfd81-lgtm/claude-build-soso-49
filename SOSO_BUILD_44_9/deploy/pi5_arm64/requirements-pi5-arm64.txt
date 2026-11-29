@@ -1,0 +1,2 @@
+# SoSo Build 44.9 — Zero external third-party runtime dependencies required.
+# Runs on Python >= 3.11 stdlib (sqlite3, json, hashlib, unittest) on Raspberry Pi OS 64-bit (ARM64).
