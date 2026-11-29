@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "consultation-request/1.0",
+  "type": "object",
+  "required": [
+    "request_id",
+    "case_id",
+    "origin_slot",
+    "target_slot",
+    "question"
+  ],
+  "properties": {
+    "request_id": {
+      "type": "string"
+    },
+    "case_id": {
+      "type": "string"
+    },
+    "origin_slot": {
+      "type": "string"
+    },
+    "target_slot": {
+      "type": "string"
+    },
+    "question": {
+      "type": "string"
+    }
+  }
+}

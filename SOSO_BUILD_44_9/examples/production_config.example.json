@@ -1,0 +1,10 @@
+{
+  "build_version": "44.9",
+  "authority": 0,
+  "state_dir": "~/.local/state/soso_build44_9",
+  "disposable": false,
+  "mission_id": "PH6-B449-PRODUCTION-MISSION",
+  "provider_mode": "offline_deterministic",
+  "replay_path": null,
+  "strict_governance": true
+}

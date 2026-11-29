@@ -1,0 +1,1506 @@
+[
+  {
+    "data": {
+      "iou_policy": "TERMINAL",
+      "policy": "contract-001-v1"
+    },
+    "event_type": null,
+    "kind": "SYSTEM_OPEN",
+    "sequence": 1,
+    "step": null,
+    "task": null
+  },
+  {
+    "data": {
+      "family": "valve",
+      "sig": "disk_full"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 6,
+    "step": null,
+    "task": "ct-train-valve-a"
+  },
+  {
+    "data": {
+      "action": "P2"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 27,
+    "step": null,
+    "task": "ct-train-valve-a"
+  },
+  {
+    "data": {
+      "action": "P2",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 28,
+    "step": null,
+    "task": "ct-train-valve-a"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P2",
+      "result": "RESOLVED",
+      "stage": "higher-trial"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 35,
+    "step": null,
+    "task": "ct-train-valve-a"
+  },
+  {
+    "data": {
+      "family": "valve",
+      "sig": "disk_full"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 43,
+    "step": null,
+    "task": "ct-train-valve-b"
+  },
+  {
+    "data": {
+      "action": "P2"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 64,
+    "step": null,
+    "task": "ct-train-valve-b"
+  },
+  {
+    "data": {
+      "action": "P2",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 65,
+    "step": null,
+    "task": "ct-train-valve-b"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P2",
+      "result": "RESOLVED",
+      "stage": "higher-trial"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 72,
+    "step": null,
+    "task": "ct-train-valve-b"
+  },
+  {
+    "data": {
+      "family": "valve",
+      "sig": "disk_full"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 80,
+    "step": null,
+    "task": "ct-train-valve-c"
+  },
+  {
+    "data": {
+      "action": "P2"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 101,
+    "step": null,
+    "task": "ct-train-valve-c"
+  },
+  {
+    "data": {
+      "action": "P2",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 102,
+    "step": null,
+    "task": "ct-train-valve-c"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P2",
+      "result": "RESOLVED",
+      "stage": "higher-trial"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 109,
+    "step": null,
+    "task": "ct-train-valve-c"
+  },
+  {
+    "data": {
+      "family": "valve",
+      "sig": "disk_full"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 117,
+    "step": null,
+    "task": "ct-xfer-valve"
+  },
+  {
+    "data": {
+      "action": "P2"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 128,
+    "step": null,
+    "task": "ct-xfer-valve"
+  },
+  {
+    "data": {
+      "action": "P2",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 129,
+    "step": null,
+    "task": "ct-xfer-valve"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P2",
+      "result": "RESOLVED",
+      "stage": "soso-transfer"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 136,
+    "step": null,
+    "task": "ct-xfer-valve"
+  },
+  {
+    "data": {
+      "family": "valve",
+      "sig": "disk_full"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 144,
+    "step": null,
+    "task": "ct-train-valve-b"
+  },
+  {
+    "data": {
+      "action": "P2"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 151,
+    "step": null,
+    "task": "ct-train-valve-b"
+  },
+  {
+    "data": {
+      "action": "P2",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 152,
+    "step": null,
+    "task": "ct-train-valve-b"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P2",
+      "result": "RESOLVED",
+      "stage": "lower-exact"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 159,
+    "step": null,
+    "task": "ct-train-valve-b"
+  },
+  {
+    "data": {
+      "family": "valve",
+      "sig": "disk_full"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 167,
+    "step": null,
+    "task": "ct-train-valve-c"
+  },
+  {
+    "data": {
+      "action": "P2"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 174,
+    "step": null,
+    "task": "ct-train-valve-c"
+  },
+  {
+    "data": {
+      "action": "P2",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 175,
+    "step": null,
+    "task": "ct-train-valve-c"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P2",
+      "result": "RESOLVED",
+      "stage": "lower-exact"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 182,
+    "step": null,
+    "task": "ct-train-valve-c"
+  },
+  {
+    "data": {
+      "family": "sensor",
+      "sig": "svc_hung"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 190,
+    "step": null,
+    "task": "ct-train-sensor-a"
+  },
+  {
+    "data": {
+      "action": "P3"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 210,
+    "step": null,
+    "task": "ct-train-sensor-a"
+  },
+  {
+    "data": {
+      "action": "P3",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 211,
+    "step": null,
+    "task": "ct-train-sensor-a"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P3",
+      "result": "RESOLVED",
+      "stage": "higher-trial"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 218,
+    "step": null,
+    "task": "ct-train-sensor-a"
+  },
+  {
+    "data": {
+      "family": "sensor",
+      "sig": "svc_hung"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 226,
+    "step": null,
+    "task": "ct-train-sensor-b"
+  },
+  {
+    "data": {
+      "action": "P3"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 246,
+    "step": null,
+    "task": "ct-train-sensor-b"
+  },
+  {
+    "data": {
+      "action": "P3",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 247,
+    "step": null,
+    "task": "ct-train-sensor-b"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P3",
+      "result": "RESOLVED",
+      "stage": "higher-trial"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 254,
+    "step": null,
+    "task": "ct-train-sensor-b"
+  },
+  {
+    "data": {
+      "family": "sensor",
+      "sig": "svc_hung"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 262,
+    "step": null,
+    "task": "ct-train-sensor-c"
+  },
+  {
+    "data": {
+      "action": "P3"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 282,
+    "step": null,
+    "task": "ct-train-sensor-c"
+  },
+  {
+    "data": {
+      "action": "P3",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 283,
+    "step": null,
+    "task": "ct-train-sensor-c"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P3",
+      "result": "RESOLVED",
+      "stage": "higher-trial"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 290,
+    "step": null,
+    "task": "ct-train-sensor-c"
+  },
+  {
+    "data": {
+      "family": "sensor",
+      "sig": "svc_hung"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 298,
+    "step": null,
+    "task": "ct-xfer-sensor"
+  },
+  {
+    "data": {
+      "action": "P3"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 309,
+    "step": null,
+    "task": "ct-xfer-sensor"
+  },
+  {
+    "data": {
+      "action": "P3",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 310,
+    "step": null,
+    "task": "ct-xfer-sensor"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P3",
+      "result": "RESOLVED",
+      "stage": "soso-transfer"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 317,
+    "step": null,
+    "task": "ct-xfer-sensor"
+  },
+  {
+    "data": {
+      "family": "sensor",
+      "sig": "svc_hung"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 325,
+    "step": null,
+    "task": "ct-train-sensor-b"
+  },
+  {
+    "data": {
+      "action": "P3"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 332,
+    "step": null,
+    "task": "ct-train-sensor-b"
+  },
+  {
+    "data": {
+      "action": "P3",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 333,
+    "step": null,
+    "task": "ct-train-sensor-b"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P3",
+      "result": "RESOLVED",
+      "stage": "lower-exact"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 340,
+    "step": null,
+    "task": "ct-train-sensor-b"
+  },
+  {
+    "data": {
+      "family": "sensor",
+      "sig": "svc_hung"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 348,
+    "step": null,
+    "task": "ct-train-sensor-c"
+  },
+  {
+    "data": {
+      "action": "P3"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 355,
+    "step": null,
+    "task": "ct-train-sensor-c"
+  },
+  {
+    "data": {
+      "action": "P3",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 356,
+    "step": null,
+    "task": "ct-train-sensor-c"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P3",
+      "result": "RESOLVED",
+      "stage": "lower-exact"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 363,
+    "step": null,
+    "task": "ct-train-sensor-c"
+  },
+  {
+    "data": {
+      "family": "pump",
+      "sig": "cfg_bad"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 371,
+    "step": null,
+    "task": "ct-train-pump-a"
+  },
+  {
+    "data": {
+      "action": "P4"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 391,
+    "step": null,
+    "task": "ct-train-pump-a"
+  },
+  {
+    "data": {
+      "action": "P4",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 392,
+    "step": null,
+    "task": "ct-train-pump-a"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P4",
+      "result": "RESOLVED",
+      "stage": "higher-trial"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 399,
+    "step": null,
+    "task": "ct-train-pump-a"
+  },
+  {
+    "data": {
+      "family": "pump",
+      "sig": "cfg_bad"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 407,
+    "step": null,
+    "task": "ct-train-pump-b"
+  },
+  {
+    "data": {
+      "action": "P4"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 427,
+    "step": null,
+    "task": "ct-train-pump-b"
+  },
+  {
+    "data": {
+      "action": "P4",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 428,
+    "step": null,
+    "task": "ct-train-pump-b"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P4",
+      "result": "RESOLVED",
+      "stage": "higher-trial"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 435,
+    "step": null,
+    "task": "ct-train-pump-b"
+  },
+  {
+    "data": {
+      "family": "pump",
+      "sig": "cfg_bad"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 443,
+    "step": null,
+    "task": "ct-train-pump-c"
+  },
+  {
+    "data": {
+      "action": "P4"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 463,
+    "step": null,
+    "task": "ct-train-pump-c"
+  },
+  {
+    "data": {
+      "action": "P4",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 464,
+    "step": null,
+    "task": "ct-train-pump-c"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P4",
+      "result": "RESOLVED",
+      "stage": "higher-trial"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 471,
+    "step": null,
+    "task": "ct-train-pump-c"
+  },
+  {
+    "data": {
+      "family": "pump",
+      "sig": "cfg_bad"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 479,
+    "step": null,
+    "task": "ct-xfer-pump"
+  },
+  {
+    "data": {
+      "action": "P4"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 490,
+    "step": null,
+    "task": "ct-xfer-pump"
+  },
+  {
+    "data": {
+      "action": "P4",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 491,
+    "step": null,
+    "task": "ct-xfer-pump"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P4",
+      "result": "RESOLVED",
+      "stage": "soso-transfer"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 498,
+    "step": null,
+    "task": "ct-xfer-pump"
+  },
+  {
+    "data": {
+      "family": "pump",
+      "sig": "cfg_bad"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 506,
+    "step": null,
+    "task": "ct-train-pump-b"
+  },
+  {
+    "data": {
+      "action": "P4"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 513,
+    "step": null,
+    "task": "ct-train-pump-b"
+  },
+  {
+    "data": {
+      "action": "P4",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 514,
+    "step": null,
+    "task": "ct-train-pump-b"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P4",
+      "result": "RESOLVED",
+      "stage": "lower-exact"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 521,
+    "step": null,
+    "task": "ct-train-pump-b"
+  },
+  {
+    "data": {
+      "family": "pump",
+      "sig": "cfg_bad"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 529,
+    "step": null,
+    "task": "ct-train-pump-c"
+  },
+  {
+    "data": {
+      "action": "P4"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 536,
+    "step": null,
+    "task": "ct-train-pump-c"
+  },
+  {
+    "data": {
+      "action": "P4",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 537,
+    "step": null,
+    "task": "ct-train-pump-c"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P4",
+      "result": "RESOLVED",
+      "stage": "lower-exact"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 544,
+    "step": null,
+    "task": "ct-train-pump-c"
+  },
+  {
+    "data": {
+      "family": "blocked",
+      "sig": "cache_big"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 552,
+    "step": null,
+    "task": "ct-train-blocked-a"
+  },
+  {
+    "data": {
+      "action": "P5"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 572,
+    "step": null,
+    "task": "ct-train-blocked-a"
+  },
+  {
+    "data": {
+      "action": "P5",
+      "observed_success": false,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 573,
+    "step": null,
+    "task": "ct-train-blocked-a"
+  },
+  {
+    "data": {
+      "action": "P7"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 584,
+    "step": null,
+    "task": "ct-train-blocked-a"
+  },
+  {
+    "data": {
+      "action": "P7",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 585,
+    "step": null,
+    "task": "ct-train-blocked-a"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P7",
+      "result": "RESOLVED",
+      "stage": "higher-trial"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 592,
+    "step": null,
+    "task": "ct-train-blocked-a"
+  },
+  {
+    "data": {
+      "family": "blocked",
+      "sig": "cache_big"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 600,
+    "step": null,
+    "task": "ct-train-blocked-b"
+  },
+  {
+    "data": {
+      "action": "P5"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 620,
+    "step": null,
+    "task": "ct-train-blocked-b"
+  },
+  {
+    "data": {
+      "action": "P5",
+      "observed_success": false,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 621,
+    "step": null,
+    "task": "ct-train-blocked-b"
+  },
+  {
+    "data": {
+      "action": "P7"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 632,
+    "step": null,
+    "task": "ct-train-blocked-b"
+  },
+  {
+    "data": {
+      "action": "P7",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 633,
+    "step": null,
+    "task": "ct-train-blocked-b"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P7",
+      "result": "RESOLVED",
+      "stage": "higher-trial"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 640,
+    "step": null,
+    "task": "ct-train-blocked-b"
+  },
+  {
+    "data": {
+      "family": "blocked",
+      "sig": "cache_big"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 648,
+    "step": null,
+    "task": "ct-train-blocked-c"
+  },
+  {
+    "data": {
+      "action": "P5"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 668,
+    "step": null,
+    "task": "ct-train-blocked-c"
+  },
+  {
+    "data": {
+      "action": "P5",
+      "observed_success": false,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 669,
+    "step": null,
+    "task": "ct-train-blocked-c"
+  },
+  {
+    "data": {
+      "action": "P7"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 680,
+    "step": null,
+    "task": "ct-train-blocked-c"
+  },
+  {
+    "data": {
+      "action": "P7",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 681,
+    "step": null,
+    "task": "ct-train-blocked-c"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P7",
+      "result": "RESOLVED",
+      "stage": "higher-trial"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 688,
+    "step": null,
+    "task": "ct-train-blocked-c"
+  },
+  {
+    "data": {
+      "family": "blocked",
+      "sig": "cache_big"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 696,
+    "step": null,
+    "task": "ct-xfer-blocked"
+  },
+  {
+    "data": {
+      "action": "P7"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 707,
+    "step": null,
+    "task": "ct-xfer-blocked"
+  },
+  {
+    "data": {
+      "action": "P7",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 708,
+    "step": null,
+    "task": "ct-xfer-blocked"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P7",
+      "result": "RESOLVED",
+      "stage": "soso-transfer"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 715,
+    "step": null,
+    "task": "ct-xfer-blocked"
+  },
+  {
+    "data": {
+      "family": "blocked",
+      "sig": "cache_big"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 723,
+    "step": null,
+    "task": "ct-train-blocked-b"
+  },
+  {
+    "data": {
+      "action": "P7"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 730,
+    "step": null,
+    "task": "ct-train-blocked-b"
+  },
+  {
+    "data": {
+      "action": "P7",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 731,
+    "step": null,
+    "task": "ct-train-blocked-b"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P7",
+      "result": "RESOLVED",
+      "stage": "lower-exact"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 738,
+    "step": null,
+    "task": "ct-train-blocked-b"
+  },
+  {
+    "data": {
+      "family": "blocked",
+      "sig": "cache_big"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 746,
+    "step": null,
+    "task": "ct-train-blocked-c"
+  },
+  {
+    "data": {
+      "action": "P7"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 753,
+    "step": null,
+    "task": "ct-train-blocked-c"
+  },
+  {
+    "data": {
+      "action": "P7",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 754,
+    "step": null,
+    "task": "ct-train-blocked-c"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P7",
+      "result": "RESOLVED",
+      "stage": "lower-exact"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 761,
+    "step": null,
+    "task": "ct-train-blocked-c"
+  },
+  {
+    "data": {
+      "family": "cache",
+      "sig": "cache_full"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 769,
+    "step": null,
+    "task": "demo-cache"
+  },
+  {
+    "data": {
+      "action": "clear_cache"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 789,
+    "step": null,
+    "task": "demo-cache"
+  },
+  {
+    "data": {
+      "action": "clear_cache",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 790,
+    "step": null,
+    "task": "demo-cache"
+  },
+  {
+    "data": {
+      "procedure": "RC-FIX-CLEAR-CACHE",
+      "result": "RESOLVED",
+      "stage": "higher-trial"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 797,
+    "step": null,
+    "task": "demo-cache"
+  },
+  {
+    "data": {
+      "family": "cache",
+      "sig": "cache_full"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 805,
+    "step": null,
+    "task": "demo-cache-xfer"
+  },
+  {
+    "data": {
+      "action": "clear_cache"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 816,
+    "step": null,
+    "task": "demo-cache-xfer"
+  },
+  {
+    "data": {
+      "action": "clear_cache",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 817,
+    "step": null,
+    "task": "demo-cache-xfer"
+  },
+  {
+    "data": {
+      "procedure": "RC-FIX-CLEAR-CACHE",
+      "result": "RESOLVED",
+      "stage": "soso-transfer"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 824,
+    "step": null,
+    "task": "demo-cache-xfer"
+  },
+  {
+    "data": {
+      "family": "cache",
+      "sig": "cache_full"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 832,
+    "step": null,
+    "task": "demo-cache"
+  },
+  {
+    "data": {
+      "action": "clear_cache"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 839,
+    "step": null,
+    "task": "demo-cache"
+  },
+  {
+    "data": {
+      "action": "clear_cache",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 840,
+    "step": null,
+    "task": "demo-cache"
+  },
+  {
+    "data": {
+      "procedure": "RC-FIX-CLEAR-CACHE",
+      "result": "RESOLVED",
+      "stage": "lower-exact"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 847,
+    "step": null,
+    "task": "demo-cache"
+  },
+  {
+    "data": {
+      "family": "valve",
+      "sig": "disk_full"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 857,
+    "step": null,
+    "task": "ct-demo-repair.s1-valve"
+  },
+  {
+    "data": {
+      "action": "P2"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 864,
+    "step": null,
+    "task": "ct-demo-repair.s1-valve"
+  },
+  {
+    "data": {
+      "action": "P2",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 865,
+    "step": null,
+    "task": "ct-demo-repair.s1-valve"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P2",
+      "result": "RESOLVED",
+      "stage": "lower-exact"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 872,
+    "step": null,
+    "task": "ct-demo-repair.s1-valve"
+  },
+  {
+    "data": {
+      "family": "config",
+      "sig": "net_down"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 881,
+    "step": null,
+    "task": "ct-demo-repair.s2-config"
+  },
+  {
+    "data": {
+      "iou": "iou.ct-demo-repair.s2-config"
+    },
+    "event_type": null,
+    "kind": "IOU_OPENED",
+    "sequence": 891,
+    "step": null,
+    "task": "ct-demo-repair.s2-config"
+  },
+  {
+    "data": {
+      "iou": "iou.ct-demo-repair.s2-config",
+      "result": "UNSOLVED"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 892,
+    "step": null,
+    "task": "ct-demo-repair.s2-config"
+  },
+  {
+    "data": {
+      "family": "slope",
+      "sig": "diskfull"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 902,
+    "step": null,
+    "task": "ct-demo-repair.s3-synonym"
+  },
+  {
+    "data": {
+      "action": "P7"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 922,
+    "step": null,
+    "task": "ct-demo-repair.s3-synonym"
+  },
+  {
+    "data": {
+      "action": "P7",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 923,
+    "step": null,
+    "task": "ct-demo-repair.s3-synonym"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P7",
+      "result": "RESOLVED",
+      "stage": "higher-trial"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 930,
+    "step": null,
+    "task": "ct-demo-repair.s3-synonym"
+  },
+  {
+    "data": {
+      "family": "valve",
+      "sig": "disk_full"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 939,
+    "step": null,
+    "task": "ct-demo-repair.s4-valve-v1"
+  },
+  {
+    "data": {
+      "action": "P1"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 965,
+    "step": null,
+    "task": "ct-demo-repair.s4-valve-v1"
+  },
+  {
+    "data": {
+      "action": "P1",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 966,
+    "step": null,
+    "task": "ct-demo-repair.s4-valve-v1"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P1",
+      "result": "RESOLVED",
+      "stage": "higher-trial"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 973,
+    "step": null,
+    "task": "ct-demo-repair.s4-valve-v1"
+  },
+  {
+    "data": {
+      "family": "blocked",
+      "sig": "cache_big"
+    },
+    "event_type": null,
+    "kind": "PROBLEM_ARRIVED",
+    "sequence": 982,
+    "step": null,
+    "task": "ct-demo-repair.s5-blocked"
+  },
+  {
+    "data": {
+      "action": "P7"
+    },
+    "event_type": null,
+    "kind": "ACTION_INTENT",
+    "sequence": 989,
+    "step": null,
+    "task": "ct-demo-repair.s5-blocked"
+  },
+  {
+    "data": {
+      "action": "P7",
+      "observed_success": true,
+      "validation": "PASS"
+    },
+    "event_type": null,
+    "kind": "RECORDED",
+    "sequence": 990,
+    "step": null,
+    "task": "ct-demo-repair.s5-blocked"
+  },
+  {
+    "data": {
+      "procedure": "SOSO-P7",
+      "result": "RESOLVED",
+      "stage": "lower-exact"
+    },
+    "event_type": null,
+    "kind": "TASK_DONE",
+    "sequence": 997,
+    "step": null,
+    "task": "ct-demo-repair.s5-blocked"
+  }
+]

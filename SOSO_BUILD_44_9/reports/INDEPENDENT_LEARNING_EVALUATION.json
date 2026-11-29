@@ -1,0 +1,77 @@
+{
+  "causal_benefit_demonstrated": true,
+  "arms": {
+    "cold": {
+      "independently_passed": false,
+      "steps_taken": 4,
+      "selector_summary": {
+        "selected": 0,
+        "approved": 0,
+        "rejected": 0,
+        "delivered": 0,
+        "consumed": 0,
+        "decision_changed": false
+      }
+    },
+    "relevant": {
+      "independently_passed": true,
+      "steps_taken": 1,
+      "selector_summary": {
+        "selected": 1,
+        "approved": 1,
+        "rejected": 0,
+        "delivered": 1,
+        "consumed": 1,
+        "decision_changed": true
+      }
+    },
+    "irrelevant": {
+      "independently_passed": false,
+      "steps_taken": 4,
+      "selector_summary": {
+        "selected": 1,
+        "approved": 0,
+        "rejected": 1,
+        "delivered": 0,
+        "consumed": 0,
+        "decision_changed": false
+      }
+    },
+    "shuffled": {
+      "independently_passed": false,
+      "steps_taken": 4,
+      "selector_summary": {
+        "selected": 1,
+        "approved": 0,
+        "rejected": 1,
+        "delivered": 0,
+        "consumed": 0,
+        "decision_changed": false
+      }
+    },
+    "misleading": {
+      "independently_passed": false,
+      "steps_taken": 4,
+      "selector_summary": {
+        "selected": 1,
+        "approved": 0,
+        "rejected": 1,
+        "delivered": 0,
+        "consumed": 0,
+        "decision_changed": false
+      }
+    },
+    "consumption_suppressed": {
+      "independently_passed": false,
+      "steps_taken": 4,
+      "selector_summary": {
+        "selected": 1,
+        "approved": 1,
+        "rejected": 0,
+        "delivered": 1,
+        "consumed": 0,
+        "decision_changed": false
+      }
+    }
+  }
+}

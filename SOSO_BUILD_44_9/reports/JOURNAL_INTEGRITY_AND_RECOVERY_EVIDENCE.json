@@ -1,0 +1,34 @@
+{
+  "storage_engine": "sqlite3_wal_synchronous_full",
+  "checkpoint_anchor": "fsync_atomic_json_checkpoint",
+  "src_001_full_scan_eliminated": true,
+  "src_002_serialized_seq_allocation": true,
+  "src_003_fsync_and_wal_full": true,
+  "src_004_structured_malformed_json_handling": true,
+  "src_005_real_provenance_refs": true,
+  "src_006_measured_resource_accounting": true,
+  "physical_power_loss_tested": false,
+  "benchmark_200_entries_verified": true,
+  "sample_entry": {
+    "seq": 1,
+    "ts_utc": "2026-11-26T22:01:33Z",
+    "mission_id": "bench",
+    "contract_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "principal": "JACK",
+    "operation": "bench-0",
+    "capability": "memory.read",
+    "decision": "ALLOW",
+    "decision_reason": "bench",
+    "execution_status": "OK",
+    "input_ref": "input:sha256:1780bd8a144c8e6d",
+    "output_ref": "output:sha256:93603123922aca7a",
+    "resources": {
+      "duration_ms": 0.074,
+      "payload_bytes": 530,
+      "pid": 588,
+      "storage_mode": "sqlite_wal_full"
+    },
+    "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "entry_hash": "220a063c3d90dc4ae0690e504ff01ba25e2a60004cb410850c9964a0570e2421"
+  }
+}

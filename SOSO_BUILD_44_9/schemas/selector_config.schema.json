@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "selector-config/1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "config_id",
+    "revision",
+    "enabled",
+    "digest",
+    "selector"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "selector-config/1.0"
+    },
+    "config_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "enabled": {
+      "type": "boolean"
+    },
+    "digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "selector": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_slot",
+        "audit_slot",
+        "consumer_slot",
+        "preferred_bucket",
+        "memory_selector",
+        "max_candidates",
+        "applicability",
+        "deliver_policy",
+        "tags",
+        "audit_steps"
+      ]
+    }
+  }
+}

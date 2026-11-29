@@ -1,0 +1,74 @@
+CMD (cwd=run dir, installed 44.9 wheel): $SCRATCH/venv/bin/python -E -s -m unittest tests.test_build43
+...FFF.F........F.F.......
+======================================================================
+FAIL: test_higher_only_never_invokes_lower (tests.test_build43.HigherOnlyTests.test_higher_only_never_invokes_lower)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/run/tests/test_build43.py", line 135, in test_higher_only_never_invokes_lower
+    self.assertEqual(case["status"], "COMPLETED")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'UNRESOLVED' != 'COMPLETED'
+- UNRESOLVED
++ COMPLETED
+
+
+======================================================================
+FAIL: test_higher_only_unresolved_records_the_missing_discriminator (tests.test_build43.HigherOnlyTests.test_higher_only_unresolved_records_the_missing_discriminator)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/run/tests/test_build43.py", line 152, in test_higher_only_unresolved_records_the_missing_discriminator
+    self.assertEqual({i["tier"] for i in case["invocations"]}, {"HIGHER"})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+'LOWER'
+
+======================================================================
+FAIL: test_higher_only_follow_up_stays_terminal (tests.test_build43.IndependentFollowUpTests.test_higher_only_follow_up_stays_terminal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/run/tests/test_build43.py", line 413, in test_higher_only_follow_up_stays_terminal
+    self._terminal(inv, case, {"HIGHER"})
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "$SCRATCH/run/tests/test_build43.py", line 387, in _terminal
+    self.assertEqual({i["tier"] for i in case["invocations"]}, tiers)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+'LOWER'
+
+======================================================================
+FAIL: test_join_against_independent_case_fails_mode_mismatch (tests.test_build43.IndependentFollowUpTests.test_join_against_independent_case_fails_mode_mismatch)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/run/tests/test_build43.py", line 522, in test_join_against_independent_case_fails_mode_mismatch
+    self.assertEqual({i["tier"] for i in case["invocations"]}, {"LOWER"})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+'HIGHER'
+
+======================================================================
+FAIL: test_crossing_consumed_and_higher_changes_with_lower (tests.test_build43.JoinedLowerFirstTests.test_crossing_consumed_and_higher_changes_with_lower)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/run/tests/test_build43.py", line 182, in test_crossing_consumed_and_higher_changes_with_lower
+    self.assertEqual(coherent["decision"]["status"], "SUPPORTED")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'ABSTAIN' != 'SUPPORTED'
+- ABSTAIN
++ SUPPORTED
+
+
+======================================================================
+FAIL: test_lower_only_never_invokes_higher (tests.test_build43.LowerOnlyTests.test_lower_only_never_invokes_higher)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "$SCRATCH/run/tests/test_build43.py", line 105, in test_lower_only_never_invokes_higher
+    self.assertEqual(tiers, {"LOWER"})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+'HIGHER'
+
+----------------------------------------------------------------------
+Ran 26 tests in 1.045s
+
+FAILED (failures=6)
+EXIT=1

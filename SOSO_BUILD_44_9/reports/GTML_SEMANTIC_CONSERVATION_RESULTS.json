@@ -1,0 +1,147 @@
+{
+  "summary": {
+    "kernel_entity_types": [
+      "NODE",
+      "STATEMENT",
+      "LITERAL",
+      "RECORD"
+    ],
+    "closure_operators": [
+      "BIND",
+      "GROUP",
+      "RELATE",
+      "ASSERT",
+      "INVESTIGATE"
+    ],
+    "orthogonal_axes": [
+      "epistemic",
+      "availability",
+      "execution",
+      "detection",
+      "review",
+      "disposition",
+      "knowledge",
+      "provenance",
+      "authority"
+    ],
+    "forbidden_promotions": [
+      "ASSOCIATION->CAUSALITY",
+      "PREDICTION->OBSERVATION",
+      "MEMORY->INDEPENDENT_EVIDENCE"
+    ],
+    "boundaries": {
+      "gtml_kernel_integrated": true,
+      "gtml_full_language_qualified": false,
+      "gtml_tok_coin_boundaries_unresolved": true,
+      "gate1_status": "HOLD"
+    },
+    "authority": 0
+  },
+  "investigate_roundtrip": {
+    "ast": {
+      "constructor": "INVESTIGATE",
+      "id": "inv-qual",
+      "qualifiers": {
+        "EPISTEMIC": "HYPOTHESIZED",
+        "SOURCE": "SRCID:ops-1"
+      },
+      "question": "Check valve seal"
+    },
+    "object": {
+      "schema": "GTML-CORE",
+      "schema_version": "0.1",
+      "object_id": "SID:inv-qual",
+      "object_class": "Investigation",
+      "content": {
+        "question": "Check valve seal",
+        "scope": null,
+        "candidate_set": [],
+        "unresolved_requirements": [],
+        "status": "OPEN"
+      },
+      "epistemic": {
+        "mode": "HYPOTHESIZED",
+        "information_state": {
+          "execution": "PERFORMED",
+          "detection": "NOT_APPLICABLE",
+          "review": "UNREVIEWED",
+          "availability": "PRESENT",
+          "disposition": "NONE",
+          "knowledge": "KNOWN"
+        }
+      },
+      "temporal": {
+        "event_time": null,
+        "knowledge_time": "2026-10-01T00:00:00Z"
+      },
+      "context": {
+        "spatial": null,
+        "semantic": null
+      },
+      "provenance": [
+        {
+          "source_id": "SRCID:ops-1"
+        }
+      ],
+      "lineage": [],
+      "authority": {
+        "class": "ZERO",
+        "basis": null
+      },
+      "uncertainty": {
+        "state": "NONE_DECLARED",
+        "bounds": null,
+        "unresolved_discriminators": []
+      }
+    },
+    "roundtrip": "@INVESTIGATE SID:inv-qual \"Check valve seal\"\n:EPISTEMIC HYPOTHESIZED\n:SOURCE SRCID:ops-1",
+    "authority": 0,
+    "valid": true
+  },
+  "forbidden_promotions_checked": [
+    {
+      "permitted": false,
+      "source_kind": "ASSOCIATION",
+      "target_kind": "CAUSALITY",
+      "reason": "forbidden_semantic_promotion:ASSOCIATION->CAUSALITY",
+      "authority": 0
+    },
+    {
+      "permitted": false,
+      "source_kind": "PREDICTION",
+      "target_kind": "OBSERVATION",
+      "reason": "forbidden_semantic_promotion:PREDICTION->OBSERVATION",
+      "authority": 0
+    },
+    {
+      "permitted": false,
+      "source_kind": "MEMORY",
+      "target_kind": "INDEPENDENT_EVIDENCE",
+      "reason": "forbidden_semantic_promotion:MEMORY->INDEPENDENT_EVIDENCE",
+      "authority": 0
+    }
+  ],
+  "temporal_unknown_preserved": {
+    "kernel_type": "RECORD",
+    "record_id": "t-1",
+    "subject": "valve",
+    "predicate": "psi",
+    "value": 12,
+    "event_time": "UNKNOWN",
+    "event_time_known": false,
+    "knowledge_time": "2026-11-26T22:01:33.070582+00:00",
+    "ingestion_time": "2026-11-26T22:01:33.070582+00:00",
+    "axes": {
+      "epistemic": "UNKNOWN",
+      "availability": "AVAILABLE",
+      "execution": "NOT_PERFORMED",
+      "detection": "NOT_DETECTED",
+      "review": "PENDING",
+      "disposition": "OPEN",
+      "knowledge": "RECORDED",
+      "provenance": "UNVERIFIED",
+      "authority": "ZERO"
+    },
+    "authority": 0
+  }
+}

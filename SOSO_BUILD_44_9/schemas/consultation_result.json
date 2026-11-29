@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "consultation-result/1.0",
+  "type": "object",
+  "required": [
+    "request_id",
+    "case_id",
+    "responder_slot",
+    "status",
+    "findings"
+  ],
+  "properties": {
+    "request_id": {
+      "type": "string"
+    },
+    "case_id": {
+      "type": "string"
+    },
+    "responder_slot": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "findings": {
+      "type": "string"
+    }
+  }
+}

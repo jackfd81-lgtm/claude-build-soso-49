@@ -1,0 +1,7 @@
+CMD (cwd=44.1.0 a9bd6b4 archive): python3 -E -s -m unittest tests.test_build43
+..........................
+----------------------------------------------------------------------
+Ran 26 tests in 0.950s
+
+OK
+EXIT=0

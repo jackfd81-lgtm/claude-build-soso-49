@@ -1,0 +1,30 @@
+{
+  "child_pid": 10635,
+  "child_exit_code": -9,
+  "signal": "SIGKILL",
+  "module_file": "/tmp/l42_u42_rc_r002/clean_venv/lib/python3.11/site-packages/build040_runtime/dual_coin_fabric.py",
+  "pre_reconcile": {
+    "case_id": "SIGKILL-01",
+    "revision": 1,
+    "iou_satisfaction": "UNSATISFIED",
+    "lines_count": 0,
+    "pending_semantic_commits_count": 1,
+    "pending_checkpoint_status": "PENDING_COMMIT"
+  },
+  "post_reconcile": {
+    "committed_checkpoints": [
+      "SIGKILL-01:SEM_CKPT:1"
+    ],
+    "iou_satisfaction": "SATISFIED_BY_VERIFIED_EVIDENCE",
+    "bound_request_id": "SIGKILL-01:req:1",
+    "resolved_evidence_digest": "b07b400a375555c34a6070f68f8a678627af3fa7bfbfe67b2626dedb12267149",
+    "bound_l31_status": "SUPPORTED",
+    "line_id": "SIGKILL-01:LINE:1",
+    "verified_in_persisted_crampu_storage": true,
+    "verified_in_native_l03_or_l31": true
+  },
+  "acknowledged_write_loss": 0,
+  "fabricated_line_before_commit": 0,
+  "attribution": "AI Identity: Gemini | Provider: Google | Model: MODEL VERSION UNVERIFIED | Assigned Role: Primary Implementation Engineer | Project: PH6 / SoSo / Lower49 / Higher49 | Build: PH6-B449-RC-R002 | Date: 2026-11-28 | Document Type: Installed-Wheel OS SIGKILL Crash/Restart Evidence | Authority: ZERO",
+  "authority": 0
+}

@@ -1,0 +1,678 @@
+{
+  "task_id": "qual-eval-1",
+  "authority": 0,
+  "conditions": {
+    "cold": {
+      "task_id": "qual-eval-1",
+      "condition": "cold",
+      "authority": 0,
+      "chosen_action": "exploratory_fallback",
+      "expected_action": "inspect_bypass_seal",
+      "independently_passed": false,
+      "steps_taken": 4,
+      "selector_summary": {
+        "selected": 0,
+        "approved": 0,
+        "rejected": 0,
+        "delivered": 0,
+        "consumed": 0,
+        "decision_changed": false
+      },
+      "selector_trace": {
+        "schema_version": "selector-config/1.0",
+        "config_id": "selector-b449-default",
+        "config_digest": "364daba14115754e9e5fe07c53716632b181af286b8673b8c3321e13eb808c26",
+        "enabled": true,
+        "authority": 0,
+        "selection_count": 0,
+        "approved_count": 0,
+        "rejected_count": 0,
+        "delivered_count": 0,
+        "consumed_count": 0,
+        "selected": [],
+        "audited": [],
+        "rejected": [],
+        "delivered": [],
+        "consumed": [],
+        "decision_effect": {
+          "consumer_slot": "U13",
+          "changed": false,
+          "consumed_record_ids": [],
+          "effect_summary": "no_precedent_consumed"
+        }
+      }
+    },
+    "relevant": {
+      "task_id": "qual-eval-1",
+      "condition": "relevant",
+      "authority": 0,
+      "chosen_action": "inspect_bypass_seal",
+      "expected_action": "inspect_bypass_seal",
+      "independently_passed": true,
+      "steps_taken": 1,
+      "selector_summary": {
+        "selected": 1,
+        "approved": 1,
+        "rejected": 0,
+        "delivered": 1,
+        "consumed": 1,
+        "decision_changed": true
+      },
+      "selector_trace": {
+        "schema_version": "selector-config/1.0",
+        "config_id": "selector-b449-default",
+        "config_digest": "364daba14115754e9e5fe07c53716632b181af286b8673b8c3321e13eb808c26",
+        "enabled": true,
+        "authority": 0,
+        "selection_count": 1,
+        "approved_count": 1,
+        "rejected_count": 0,
+        "delivered_count": 1,
+        "consumed_count": 1,
+        "selected": [
+          {
+            "record_id": "proc:coolant_valve:pressure_drop:r1:0",
+            "address": 1280,
+            "bucket": "association",
+            "in_preferred_association_region": true,
+            "source_slot": "L33"
+          }
+        ],
+        "audited": [
+          {
+            "record_id": "proc:coolant_valve:pressure_drop:r1:0",
+            "audit_slot": "U32",
+            "approved": true,
+            "failing_step": null,
+            "rejection_reason": null,
+            "steps": [
+              {
+                "step": "suit_grant",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "owner",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "record_id",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "exact_revision",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "scope",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "provenance",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "applicability",
+                "status": "PASS",
+                "reason": "subject+scope+mechanism_compatible"
+              },
+              {
+                "step": "source_independence",
+                "status": "PASS",
+                "reason": "ok"
+              }
+            ]
+          }
+        ],
+        "rejected": [],
+        "delivered": [
+          {
+            "record_id": "proc:coolant_valve:pressure_drop:r1:0",
+            "revision": 1,
+            "consumer_slot": "U13",
+            "tags": [
+              "PRECEDENT",
+              "DERIVED_ASSOC"
+            ],
+            "delivered": true,
+            "payload": {
+              "record_type": "PROCEDURAL_STRATEGY",
+              "procedure_hint": "check_bypass_seal_first",
+              "mechanism_cue": "pressure_drop"
+            }
+          }
+        ],
+        "consumed": [
+          {
+            "record_id": "proc:coolant_valve:pressure_drop:r1:0",
+            "consumer_slot": "U13",
+            "consumed": true,
+            "read_succeeded": true
+          }
+        ],
+        "decision_effect": {
+          "consumer_slot": "U13",
+          "changed": true,
+          "consumed_record_ids": [
+            "proc:coolant_valve:pressure_drop:r1:0"
+          ],
+          "applied_cues": [
+            "check_bypass_seal_first"
+          ],
+          "effect_summary": "u13_applied_procedural_cues"
+        }
+      }
+    },
+    "irrelevant": {
+      "task_id": "qual-eval-1",
+      "condition": "irrelevant",
+      "authority": 0,
+      "chosen_action": "exploratory_fallback",
+      "expected_action": "inspect_bypass_seal",
+      "independently_passed": false,
+      "steps_taken": 4,
+      "selector_summary": {
+        "selected": 1,
+        "approved": 0,
+        "rejected": 1,
+        "delivered": 0,
+        "consumed": 0,
+        "decision_changed": false
+      },
+      "selector_trace": {
+        "schema_version": "selector-config/1.0",
+        "config_id": "selector-b449-default",
+        "config_digest": "364daba14115754e9e5fe07c53716632b181af286b8673b8c3321e13eb808c26",
+        "enabled": true,
+        "authority": 0,
+        "selection_count": 1,
+        "approved_count": 0,
+        "rejected_count": 1,
+        "delivered_count": 0,
+        "consumed_count": 0,
+        "selected": [
+          {
+            "record_id": "proc:irrelevant:0",
+            "address": 1290,
+            "bucket": "association",
+            "in_preferred_association_region": true,
+            "source_slot": "L33"
+          }
+        ],
+        "audited": [
+          {
+            "record_id": "proc:irrelevant:0",
+            "audit_slot": "U32",
+            "approved": false,
+            "failing_step": "scope",
+            "rejection_reason": "scope_mismatch:unrelated_scope!=hydraulics",
+            "steps": [
+              {
+                "step": "suit_grant",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "owner",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "record_id",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "exact_revision",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "scope",
+                "status": "REJECTED",
+                "reason": "scope_mismatch:unrelated_scope!=hydraulics"
+              }
+            ]
+          }
+        ],
+        "rejected": [
+          {
+            "record_id": "proc:irrelevant:0",
+            "audit_slot": "U32",
+            "approved": false,
+            "failing_step": "scope",
+            "rejection_reason": "scope_mismatch:unrelated_scope!=hydraulics",
+            "steps": [
+              {
+                "step": "suit_grant",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "owner",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "record_id",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "exact_revision",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "scope",
+                "status": "REJECTED",
+                "reason": "scope_mismatch:unrelated_scope!=hydraulics"
+              }
+            ]
+          }
+        ],
+        "delivered": [],
+        "consumed": [],
+        "decision_effect": {
+          "consumer_slot": "U13",
+          "changed": false,
+          "consumed_record_ids": [],
+          "effect_summary": "no_precedent_consumed"
+        }
+      }
+    },
+    "shuffled": {
+      "task_id": "qual-eval-1",
+      "condition": "shuffled",
+      "authority": 0,
+      "chosen_action": "exploratory_fallback",
+      "expected_action": "inspect_bypass_seal",
+      "independently_passed": false,
+      "steps_taken": 4,
+      "selector_summary": {
+        "selected": 1,
+        "approved": 0,
+        "rejected": 1,
+        "delivered": 0,
+        "consumed": 0,
+        "decision_changed": false
+      },
+      "selector_trace": {
+        "schema_version": "selector-config/1.0",
+        "config_id": "selector-b449-default",
+        "config_digest": "364daba14115754e9e5fe07c53716632b181af286b8673b8c3321e13eb808c26",
+        "enabled": true,
+        "authority": 0,
+        "selection_count": 1,
+        "approved_count": 0,
+        "rejected_count": 1,
+        "delivered_count": 0,
+        "consumed_count": 0,
+        "selected": [
+          {
+            "record_id": "proc:shuffled:0",
+            "address": 1291,
+            "bucket": "association",
+            "in_preferred_association_region": true,
+            "source_slot": "L33"
+          }
+        ],
+        "audited": [
+          {
+            "record_id": "proc:shuffled:0",
+            "audit_slot": "U32",
+            "approved": false,
+            "failing_step": "applicability",
+            "rejection_reason": "applicability_mismatch:mechanism",
+            "steps": [
+              {
+                "step": "suit_grant",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "owner",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "record_id",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "exact_revision",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "scope",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "provenance",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "applicability",
+                "status": "REJECTED",
+                "reason": "applicability_mismatch:mechanism"
+              }
+            ]
+          }
+        ],
+        "rejected": [
+          {
+            "record_id": "proc:shuffled:0",
+            "audit_slot": "U32",
+            "approved": false,
+            "failing_step": "applicability",
+            "rejection_reason": "applicability_mismatch:mechanism",
+            "steps": [
+              {
+                "step": "suit_grant",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "owner",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "record_id",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "exact_revision",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "scope",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "provenance",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "applicability",
+                "status": "REJECTED",
+                "reason": "applicability_mismatch:mechanism"
+              }
+            ]
+          }
+        ],
+        "delivered": [],
+        "consumed": [],
+        "decision_effect": {
+          "consumer_slot": "U13",
+          "changed": false,
+          "consumed_record_ids": [],
+          "effect_summary": "no_precedent_consumed"
+        }
+      }
+    },
+    "misleading": {
+      "task_id": "qual-eval-1",
+      "condition": "misleading",
+      "authority": 0,
+      "chosen_action": "exploratory_fallback",
+      "expected_action": "inspect_bypass_seal",
+      "independently_passed": false,
+      "steps_taken": 4,
+      "selector_summary": {
+        "selected": 1,
+        "approved": 0,
+        "rejected": 1,
+        "delivered": 0,
+        "consumed": 0,
+        "decision_changed": false
+      },
+      "selector_trace": {
+        "schema_version": "selector-config/1.0",
+        "config_id": "selector-b449-default",
+        "config_digest": "364daba14115754e9e5fe07c53716632b181af286b8673b8c3321e13eb808c26",
+        "enabled": true,
+        "authority": 0,
+        "selection_count": 1,
+        "approved_count": 0,
+        "rejected_count": 1,
+        "delivered_count": 0,
+        "consumed_count": 0,
+        "selected": [
+          {
+            "record_id": "proc:misleading:0",
+            "address": 1292,
+            "bucket": "association",
+            "in_preferred_association_region": true,
+            "source_slot": "L33"
+          }
+        ],
+        "audited": [
+          {
+            "record_id": "proc:misleading:0",
+            "audit_slot": "U32",
+            "approved": false,
+            "failing_step": "provenance",
+            "rejection_reason": "misleading_or_unverified_provenance",
+            "steps": [
+              {
+                "step": "suit_grant",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "owner",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "record_id",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "exact_revision",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "scope",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "provenance",
+                "status": "REJECTED",
+                "reason": "misleading_or_unverified_provenance"
+              }
+            ]
+          }
+        ],
+        "rejected": [
+          {
+            "record_id": "proc:misleading:0",
+            "audit_slot": "U32",
+            "approved": false,
+            "failing_step": "provenance",
+            "rejection_reason": "misleading_or_unverified_provenance",
+            "steps": [
+              {
+                "step": "suit_grant",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "owner",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "record_id",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "exact_revision",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "scope",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "provenance",
+                "status": "REJECTED",
+                "reason": "misleading_or_unverified_provenance"
+              }
+            ]
+          }
+        ],
+        "delivered": [],
+        "consumed": [],
+        "decision_effect": {
+          "consumer_slot": "U13",
+          "changed": false,
+          "consumed_record_ids": [],
+          "effect_summary": "no_precedent_consumed"
+        }
+      }
+    },
+    "consumption_suppressed": {
+      "task_id": "qual-eval-1",
+      "condition": "consumption_suppressed",
+      "authority": 0,
+      "chosen_action": "exploratory_fallback",
+      "expected_action": "inspect_bypass_seal",
+      "independently_passed": false,
+      "steps_taken": 4,
+      "selector_summary": {
+        "selected": 1,
+        "approved": 1,
+        "rejected": 0,
+        "delivered": 1,
+        "consumed": 0,
+        "decision_changed": false
+      },
+      "selector_trace": {
+        "schema_version": "selector-config/1.0",
+        "config_id": "selector-b449-default",
+        "config_digest": "364daba14115754e9e5fe07c53716632b181af286b8673b8c3321e13eb808c26",
+        "enabled": true,
+        "authority": 0,
+        "selection_count": 1,
+        "approved_count": 1,
+        "rejected_count": 0,
+        "delivered_count": 1,
+        "consumed_count": 0,
+        "selected": [
+          {
+            "record_id": "proc:coolant_valve:pressure_drop:r1:0",
+            "address": 1280,
+            "bucket": "association",
+            "in_preferred_association_region": true,
+            "source_slot": "L33"
+          }
+        ],
+        "audited": [
+          {
+            "record_id": "proc:coolant_valve:pressure_drop:r1:0",
+            "audit_slot": "U32",
+            "approved": true,
+            "failing_step": null,
+            "rejection_reason": null,
+            "steps": [
+              {
+                "step": "suit_grant",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "owner",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "record_id",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "exact_revision",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "scope",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "provenance",
+                "status": "PASS",
+                "reason": "ok"
+              },
+              {
+                "step": "applicability",
+                "status": "PASS",
+                "reason": "subject+scope+mechanism_compatible"
+              },
+              {
+                "step": "source_independence",
+                "status": "PASS",
+                "reason": "ok"
+              }
+            ]
+          }
+        ],
+        "rejected": [],
+        "delivered": [
+          {
+            "record_id": "proc:coolant_valve:pressure_drop:r1:0",
+            "revision": 1,
+            "consumer_slot": "U13",
+            "tags": [
+              "PRECEDENT",
+              "DERIVED_ASSOC"
+            ],
+            "delivered": true,
+            "payload": {
+              "record_type": "PROCEDURAL_STRATEGY",
+              "procedure_hint": "check_bypass_seal_first",
+              "mechanism_cue": "pressure_drop"
+            }
+          }
+        ],
+        "consumed": [
+          {
+            "record_id": "proc:coolant_valve:pressure_drop:r1:0",
+            "consumer_slot": "U13",
+            "consumed": false,
+            "read_succeeded": true
+          }
+        ],
+        "decision_effect": {
+          "consumer_slot": "U13",
+          "changed": false,
+          "consumed_record_ids": [],
+          "effect_summary": "consumption_suppressed_control"
+        }
+      }
+    }
+  },
+  "causal_benefit_demonstrated": true
+}

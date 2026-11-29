@@ -1,0 +1,24 @@
+{
+  "revision": "PH6-B449-MASTER-REPAIR-001",
+  "added_files": [
+    "build040_runtime/action_journal.py",
+    "tests/test_build44_9_master_repair_001.py",
+    "schemas/slot_spec.json",
+    "schemas/association_edge.json",
+    "schemas/consultation_request.json",
+    "schemas/consultation_result.json",
+    "schemas/invocation_event.json",
+    "schemas/resolution_record.json",
+    "schemas/coherence_review.json",
+    "deploy/pi5_arm64/install_and_accept_pi5.sh",
+    "deploy/pi5_arm64/requirements-pi5-arm64.txt",
+    "deploy/pi5_arm64/PI5_ACCEPTANCE_RUNBOOK.md",
+    "INSTALL_AND_RECOVERY.md"
+  ],
+  "modified_files": [
+    "build040_runtime/production_app.py",
+    "build040_runtime/version.py",
+    "tests/test_build44_9_historical_mechanisms.py",
+    "verify_build44_9.py"
+  ]
+}

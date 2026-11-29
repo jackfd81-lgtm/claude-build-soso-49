@@ -1,0 +1,92 @@
+{
+  "production_revision": "PH6-B449-HISTORICAL-MECHANISM-INTEGRATION-001",
+  "execution_environment": "host_linux_sandbox_vm",
+  "raspberry_pi_executed": false,
+  "authority": 0,
+  "resource_warnings_enforced_as_errors": true,
+  "verify_returncode": 0,
+  "verify_elapsed_seconds": 3.532,
+  "verify_stdout_summary": [
+    "Manifest verification: 310 files checked, 0 errors",
+    "Standalone demo: PASS (authority=0, pending_mirrors=0)",
+    "ProductionRuntime smoke: PASS (revision=PH6-B449-HISTORICAL-MECHANISM-INTEGRATION-001, entries=1)",
+    "Build 44.9 (PH6-B449-HISTORICAL-MECHANISM-INTEGRATION-001) verification: PASS (112 tests)"
+  ],
+  "procedural_ablation_summary": {
+    "causal_benefit_demonstrated": true,
+    "conditions": {
+      "cold": {
+        "independently_passed": false,
+        "steps_taken": 4,
+        "selector_summary": {
+          "selected": 0,
+          "approved": 0,
+          "rejected": 0,
+          "delivered": 0,
+          "consumed": 0,
+          "decision_changed": false
+        }
+      },
+      "relevant": {
+        "independently_passed": true,
+        "steps_taken": 1,
+        "selector_summary": {
+          "selected": 1,
+          "approved": 1,
+          "rejected": 0,
+          "delivered": 1,
+          "consumed": 1,
+          "decision_changed": true
+        }
+      },
+      "irrelevant": {
+        "independently_passed": false,
+        "steps_taken": 4,
+        "selector_summary": {
+          "selected": 1,
+          "approved": 0,
+          "rejected": 1,
+          "delivered": 0,
+          "consumed": 0,
+          "decision_changed": false
+        }
+      },
+      "shuffled": {
+        "independently_passed": false,
+        "steps_taken": 4,
+        "selector_summary": {
+          "selected": 1,
+          "approved": 0,
+          "rejected": 1,
+          "delivered": 0,
+          "consumed": 0,
+          "decision_changed": false
+        }
+      },
+      "misleading": {
+        "independently_passed": false,
+        "steps_taken": 4,
+        "selector_summary": {
+          "selected": 1,
+          "approved": 0,
+          "rejected": 1,
+          "delivered": 0,
+          "consumed": 0,
+          "decision_changed": false
+        }
+      },
+      "consumption_suppressed": {
+        "independently_passed": false,
+        "steps_taken": 4,
+        "selector_summary": {
+          "selected": 1,
+          "approved": 1,
+          "rejected": 0,
+          "delivered": 1,
+          "consumed": 0,
+          "decision_changed": false
+        }
+      }
+    }
+  }
+}

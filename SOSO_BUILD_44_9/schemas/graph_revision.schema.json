@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "graph-revision/1.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "graph_id",
+    "revision",
+    "digest",
+    "extends_profile",
+    "nodes",
+    "edges",
+    "validation",
+    "activation"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "graph-revision/1.0"
+    },
+    "graph_id": {
+      "type": "string"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  }
+}

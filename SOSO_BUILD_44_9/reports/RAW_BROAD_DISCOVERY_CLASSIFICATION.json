@@ -1,0 +1,18 @@
+{
+  "summary_tail": [
+    "  File \"/tmp/build44_9_repair_work/tests/test_unified_realcog_008.py\", line 80, in test_02_http_unified_pipeline_and_realcog_status",
+    "    self.fail(f\"HTTP server failed to start: stdout={out!r} stderr={err!r}\")",
+    "AssertionError: HTTP server failed to start: stdout='' stderr=\"/usr/bin/python3: can't open file '/tmp/build44_9_repair_work/realcog_cli.py': [Errno 2] No such file or directory\\n\"",
+    "",
+    "----------------------------------------------------------------------",
+    "Ran 420 tests in 8.971s",
+    "",
+    "FAILED (failures=2, errors=61)"
+  ],
+  "fixed_in_this_revision": "Restored 7 Build 42 JSON schemas in schemas/ (test_build42_next 42/42 PASS)",
+  "remaining_legacy_items_not_deleted": {
+    "missing_pytest_in_stdlib_vm": 34,
+    "legacy_pre449_module_imports": 20,
+    "legacy_top_level_cli_scripts": 9
+  }
+}

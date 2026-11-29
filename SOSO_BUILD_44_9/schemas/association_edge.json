@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "association-edge/1.0",
+  "type": "object",
+  "required": [
+    "edge_id",
+    "producer_slot",
+    "consumer_slot",
+    "purpose",
+    "scope",
+    "enabled"
+  ],
+  "properties": {
+    "edge_id": {
+      "type": "string"
+    },
+    "producer_slot": {
+      "type": "string"
+    },
+    "consumer_slot": {
+      "type": "string"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "scope": {
+      "type": "string"
+    },
+    "enabled": {
+      "type": "string"
+    }
+  }
+}

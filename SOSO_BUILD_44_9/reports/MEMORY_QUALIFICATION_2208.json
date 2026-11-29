@@ -1,0 +1,9 @@
+{
+  "total_addresses": 2208,
+  "big49_addresses": 1600,
+  "small49_addresses": 608,
+  "bucket_count": 12,
+  "overflow_rejection_verified": true,
+  "boundary_read_write_verified": true,
+  "authority": 0
+}

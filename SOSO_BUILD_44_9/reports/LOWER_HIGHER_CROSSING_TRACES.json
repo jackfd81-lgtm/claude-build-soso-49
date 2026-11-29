@@ -1,0 +1,28 @@
+{
+  "lower_first_path": [
+    "L03",
+    "L04",
+    "L16",
+    "L22",
+    "L17",
+    "L18",
+    "L31",
+    "U16"
+  ],
+  "higher_first_path": [
+    "U11",
+    "U12",
+    "L03",
+    "L31",
+    "U16"
+  ],
+  "mandatory_edges_enforced": [
+    "L31->U16",
+    "U33-gate"
+  ],
+  "verified_by": [
+    "tests.test_build44_9_master_integration",
+    "tests.test_build44_9_historical_mechanisms",
+    "tests.test_build44_3_ssg_governance"
+  ]
+}

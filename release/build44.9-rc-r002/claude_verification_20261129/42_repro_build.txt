@@ -1,0 +1,4 @@
+a2b3c140df1e9417ce21a0a000836f3c1cf1be377b49a653464d208ee2c5bcb0  $SCRATCH/bout3/soso_build44_9-44.9.2rc2-py3-none-any.whl
+a2b3c140df1e9417ce21a0a000836f3c1cf1be377b49a653464d208ee2c5bcb0  $SCRATCH/bout4/soso_build44_9-44.9.2rc2-py3-none-any.whl
+47b3c5e39433e5fc0524d4357db6f6a79eacbaa632197cc52997ba125870ca49  $SCRATCH/zip/soso_build44_9-44.9.2rc2-py3-none-any.whl
+setuptools 80.9.0, SOURCE_DATE_EPOCH=1795824000, umask 022, aarch64, Python Python 3.13.5

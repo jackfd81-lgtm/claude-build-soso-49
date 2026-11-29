@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "coherence-review/1.0",
+  "type": "object",
+  "required": [
+    "review_id",
+    "case_id",
+    "reviewer_slot",
+    "verdict",
+    "conflicts"
+  ],
+  "properties": {
+    "review_id": {
+      "type": "string"
+    },
+    "case_id": {
+      "type": "string"
+    },
+    "reviewer_slot": {
+      "type": "string"
+    },
+    "verdict": {
+      "type": "string"
+    },
+    "conflicts": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "host_platform": "Linux-6.12.105+-x86_64-with-glibc2.36",
+  "python_version": "3.11.2",
+  "raspberry_pi_executed": false,
+  "journal_200_appends_ms": 22.47,
+  "journal_avg_append_ms": 0.112,
+  "journal_200_verify_ms": 2.7,
+  "journal_verify_ok": true
+}

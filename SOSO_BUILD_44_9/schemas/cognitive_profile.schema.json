@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "cognitive-profile/1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "config_id",
+    "revision",
+    "enabled",
+    "digest",
+    "base",
+    "roles",
+    "edges",
+    "memory_affinities",
+    "mandatory_edges"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "cognitive-profile/1.0"
+    },
+    "config_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "enabled": {
+      "type": "boolean"
+    },
+    "digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "base": {
+      "type": "string"
+    },
+    "roles": {
+      "type": "array"
+    },
+    "edges": {
+      "type": "array"
+    },
+    "memory_affinities": {
+      "type": "array"
+    },
+    "timing_policies": {
+      "type": "array"
+    },
+    "mandatory_edges": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "schema_version": "memory-census-2208/1.0",
+  "total_addresses": 2208,
+  "big49_total": 1600,
+  "small49_total": 608,
+  "bucket_count": 12,
+  "preferred_association_region_note": "Big49 addresses 1280..1599 are a preferred retrieval region for selector-config/1.0, not permanent ownership.",
+  "buckets": [
+    {
+      "family": "BIG49",
+      "bucket": "cognitive",
+      "global_start": 0,
+      "global_end": 1279,
+      "capacity": 1280,
+      "max_chars": 512
+    },
+    {
+      "family": "BIG49",
+      "bucket": "association",
+      "global_start": 1280,
+      "global_end": 1599,
+      "capacity": 320,
+      "max_chars": 512
+    },
+    {
+      "family": "SMALL49",
+      "bucket": "history",
+      "global_start": 1600,
+      "global_end": 1855,
+      "local_start": 0,
+      "local_end": 255,
+      "capacity": 256,
+      "max_chars": 512
+    },
+    {
+      "family": "SMALL49",
+      "bucket": "active",
+      "global_start": 1856,
+      "global_end": 1919,
+      "local_start": 256,
+      "local_end": 319,
+      "capacity": 64,
+      "max_chars": 512
+    },
+    {
+      "family": "SMALL49",
+      "bucket": "workspace_micro",
+      "global_start": 1920,
+      "global_end": 1943,
+      "local_start": 320,
+      "local_end": 343,
+      "capacity": 24,
+      "max_chars": 64
+    },
+    {
+      "family": "SMALL49",
+      "bucket": "workspace_medium",
+      "global_start": 1944,
+      "global_end": 1983,
+      "local_start": 344,
+      "local_end": 383,
+      "capacity": 40,
+      "max_chars": 250
+    },
+    {
+      "family": "SMALL49",
+      "bucket": "workspace_large",
+      "global_start": 1984,
+      "global_end": 2047,
+      "local_start": 384,
+      "local_end": 447,
+      "capacity": 64,
+      "max_chars": 500
+    },
+    {
+      "family": "SMALL49",
+      "bucket": "bridge_macro",
+      "global_start": 2048,
+      "global_end": 2057,
+      "local_start": 448,
+      "local_end": 457,
+      "capacity": 10,
+      "max_chars": 1000
+    },
+    {
+      "family": "SMALL49",
+      "bucket": "bridge_projection",
+      "global_start": 2058,
+      "global_end": 2097,
+      "local_start": 458,
+      "local_end": 497,
+      "capacity": 40,
+      "max_chars": 500
+    },
+    {
+      "family": "SMALL49",
+      "bucket": "bridge_path",
+      "global_start": 2098,
+      "global_end": 2117,
+      "local_start": 498,
+      "local_end": 517,
+      "capacity": 20,
+      "max_chars": 250
+    },
+    {
+      "family": "SMALL49",
+      "bucket": "bridge_typed",
+      "global_start": 2118,
+      "global_end": 2177,
+      "local_start": 518,
+      "local_end": 577,
+      "capacity": 60,
+      "max_chars": 128
+    },
+    {
+      "family": "SMALL49",
+      "bucket": "bridge_pointer",
+      "global_start": 2178,
+      "global_end": 2207,
+      "local_start": 578,
+      "local_end": 607,
+      "capacity": 30,
+      "max_chars": 64
+    }
+  ]
+}

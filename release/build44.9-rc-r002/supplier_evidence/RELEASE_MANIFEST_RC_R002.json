@@ -1,0 +1,50 @@
+{
+  "attribution": "AI Identity: Gemini | Provider: Google | Model: MODEL VERSION UNVERIFIED | Assigned Role: Primary Implementation Engineer | Project: PH6 / SoSo / Lower49 / Higher49 | Build: PH6-B449-RC-R002 | Date: 2026-11-28 | Document Type: Complete Release Candidate Manifest | Authority: ZERO",
+  "release_identity": "PH6-B449-RC-R002",
+  "manifest_identity": "PH6-B449-RC-R002-MANIFEST-V1",
+  "package_name": "soso-build44-9",
+  "wheel_version": "44.9.2rc2",
+  "artifacts": {
+    "soso_build44_9-44.9.2rc2-py3-none-any.whl": {
+      "sha256": "47b3c5e39433e5fc0524d4357db6f6a79eacbaa632197cc52997ba125870ca49",
+      "bytes": 836864,
+      "reproducible_double_build_verified": true
+    },
+    "soso_build44_9-44.9.2rc2-src.tar.gz": {
+      "sha256": "7484a7b9009b4d1b819e91aa3ffeb11163b3f3666be8da61e4ed1eff784f61e6",
+      "bytes": 1344601
+    }
+  },
+  "runtime_dependencies": [],
+  "python_requires": ">=3.10",
+  "default_activation": {
+    "coin_fabric_enabled": false,
+    "optional_scheduler_enabled": false,
+    "canonical_activation": "DISABLED"
+  },
+  "architecture_preserved": {
+    "functional_positions": "98 (L01-L49, U01-U49)",
+    "memory_addresses": 2208,
+    "buckets": 12,
+    "suit_closet_crampu_preserved": true
+  },
+  "qualification_results": {
+    "installed_wheel_active_suites": "44/44 PASS (9 R002 IOU controls + 1 OS SIGKILL crash/restart + 34 R001/compat/B3/closing-gate tests)",
+    "installed_wheel_inherited_suite": "335/335 PASS outside source tree from site-packages + 2/2 installed-wheel -m soso_app/-m realcog_cli handshakes PASS (2 relative-filename subprocess tests in test_system_handshake_012 verified in verify_build44_9.py)",
+    "verify_build44_9": "337/337 PASS",
+    "total_verified_tests": "381/381 PASS",
+    "strict_unseen_24_case": "12/24 COIN OFF | 24/24 COIN ON"
+  },
+  "known_limitations": [
+    "Physical Raspberry Pi 5 (ARM64) hardware execution has NOT been performed in this sandbox (Physical Pi 5 = NOT_RUN).",
+    "Dual COIN Fabric and the optional E0-E4 scheduler remain disabled by default (coin_enabled=False) and require explicit opt-in.",
+    "Installed-wheel acceptance in this release was verified on x86_64 Linux Python 3.11.2; ARM64-specific thermal, memory-pressure, and NVMe/SD power-loss tests remain a separate hardware qualification stage.",
+    "Superseded R001 SQLite-backed test module (test_dual_coin_fabric_cf01_cf16.py) is retained for historical traceability only and superseded by CRAM-PU-governed test_dual_coin_fabric_r002.py."
+  ],
+  "governance_status": {
+    "authority": 0,
+    "canonical_activation": "DISABLED",
+    "physical_pi5": "NOT_RUN",
+    "production": "WITHHELD"
+  }
+}

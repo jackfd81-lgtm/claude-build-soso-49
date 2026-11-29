@@ -1,0 +1,10 @@
+{
+  "version": "42.0-task/1",
+  "operation": "select_discriminator",
+  "candidates": {
+    "H1": { "a_noise": 1, "z_signal": "match" },
+    "H2": { "a_noise": 2, "z_signal": "mismatch" },
+    "H3": { "a_noise": 3, "z_signal": "mismatch" }
+  },
+  "observed": {}
+}
