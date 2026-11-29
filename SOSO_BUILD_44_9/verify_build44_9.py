@@ -97,6 +97,11 @@ def main() -> int:
         "tests.test_build44_3_icr1_integration",
         "tests.test_build44_3_continuity_execution",
         "tests.test_build44_3_candidate",
+        # RC-R003: the Build 43 four-mode contract (26/26 on 44.1.0), the
+        # Stage A negative controls and the R003 regression tests are gated.
+        "tests.test_build43",
+        "tests.test_stage_a_negative_controls",
+        "tests.test_r003_corrective",
     ]
     loader = unittest.TestLoader()
     suite = unittest.TestSuite([loader.loadTestsFromName(name) for name in suite_names])

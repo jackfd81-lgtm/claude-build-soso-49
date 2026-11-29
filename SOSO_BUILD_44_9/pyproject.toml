@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "soso-build44-9"
-version = "44.9.2rc2"
-description = "Gemini's Build 44.9 — Complete Release Candidate R002 (PH6 / SoSo / Lower49 / Higher49)"
+version = "44.9.2rc3"
+description = "Gemini's Build 44.9 — Release Candidate R003 (corrective) (PH6 / SoSo / Lower49 / Higher49)"
 requires-python = ">=3.10"
 dependencies = []
 
